@@ -1,0 +1,66 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import AchadinhoBanner from '../components/AchadinhoBanner.astro';
+
+const { frontmatter } = Astro.props;
+const { title, description, pubDate, categoria, achadinho, achadinho2, tags } = frontmatter;
+
+const categoriaLabel: Record<string, string> = {
+  treinos: 'Treinos',
+  alimentacao: 'Alimentação',
+  suplementos: 'Suplementos',
+};
+
+const dataFormatada = new Date(pubDate).toLocaleDateString('pt-BR', {
+  day: '2-digit', month: 'long', year: 'numeric',
+});
+---
+<BaseLayout title={title} description={description}>
+  <p class="eyebrow">{categoriaLabel[categoria] ?? categoria}</p>
+  <h1>{title}</h1>
+  <p class="meta">Publicado em {dataFormatada}</p>
+
+  {achadinho && <AchadinhoBanner {...achadinho} />}
+
+  <article class="prose">
+    <slot />
+  </article>
+
+  {achadinho2 && <AchadinhoBanner {...achadinho2} />}
+
+  {tags?.length > 0 && (
+    <div class="tags">
+      {tags.map((t: string) => <span>#{t}</span>)}
+    </div>
+  )}
+</BaseLayout>
+
+<style>
+  .eyebrow {
+    font-size: 12px;
+    color: #5dcaa5;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    margin: 0 0 8px;
+  }
+  h1 { font-size: 24px; margin: 0 0 8px; }
+  .meta { font-size: 13px; color: #878787; margin: 0 0 24px; }
+  .prose :global(p) { font-size: 16px; margin-bottom: 16px; }
+  .prose :global(h2) { font-size: 19px; margin: 28px 0 12px; }
+  .prose :global(li) { font-size: 16px; margin-bottom: 6px; }
+  .tags {
+    display: flex;
+    gap: 8px;
+    margin-top: 28px;
+    border-top: 1px solid #2a2a2a;
+    padding-top: 20px;
+  }
+  .tags span {
+    background: #1a1a1a;
+    color: #b3b3b3;
+    font-size: 12px;
+    padding: 5px 10px;
+    border-radius: 8px;
+  }
+</style>

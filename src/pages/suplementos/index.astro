@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const posts = (await getCollection('suplementos')).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+---
+<BaseLayout title="Suplementos" description="O que vale a pena entre os suplementos mais buscados.">
+  <p class="eyebrow">Categoria</p>
+  <h1>Suplementos</h1>
+  {posts.map((post) => (
+    <a class="post-row" href={`/suplementos/${post.slug}`}>
+      <p class="post-title">{post.data.title}</p>
+      <p class="post-desc">{post.data.description}</p>
+    </a>
+  ))}
+</BaseLayout>
+
+<style>
+  .eyebrow { font-size: 12px; color: #5dcaa5; font-weight: 600; margin: 0 0 8px; }
+  h1 { font-size: 22px; margin: 0 0 20px; }
+  .post-row {
+    display: block;
+    padding: 14px 0;
+    border-bottom: 1px solid #2a2a2a;
+    text-decoration: none;
+    color: inherit;
+  }
+  .post-title { font-size: 15px; font-weight: 600; margin: 0 0 4px; color: #fff; }
+  .post-desc { font-size: 13px; color: #b3b3b3; margin: 0; }
+</style>

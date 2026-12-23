@@ -1,0 +1,61 @@
+---
+interface Props {
+  nome: string;
+  preco: string;
+  link: string;
+  icone?: string;
+}
+const { nome, preco, link, icone = 'ti-shopping-bag' } = Astro.props;
+---
+<div class="achadinho-banner">
+  <div class="icon-box">
+    <i class={`ti ${icone}`} aria-hidden="true"></i>
+  </div>
+  <div class="info">
+    <p class="label">Achadinho relacionado</p>
+    <p class="nome">{nome}</p>
+    <p class="preco">a partir de {preco}</p>
+  </div>
+  <a class="btn-oferta" href={link} target="_blank" rel="noopener sponsored">Ver oferta</a>
+</div>
+
+<style>
+  .achadinho-banner {
+    background: #161616;
+    border: 1px solid #2a2a2a;
+    border-radius: 12px;
+    padding: 14px;
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    margin: 24px 0;
+  }
+  .icon-box {
+    width: 56px;
+    height: 56px;
+    border-radius: 8px;
+    background: #202020;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 24px;
+    color: #878787;
+  }
+  .info { flex: 1; min-width: 0; }
+  .label { font-size: 11px; color: #878787; margin: 0 0 2px; }
+  .nome { font-size: 14px; font-weight: 600; margin: 0 0 2px; color: #fff; }
+  .preco { font-size: 13px; color: #b3b3b3; margin: 0; }
+  .btn-oferta {
+    background: transparent;
+    border: 1px solid #444;
+    padding: 7px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    white-space: nowrap;
+    color: #fff;
+    text-decoration: none;
+    flex-shrink: 0;
+  }
+  .btn-oferta:hover { border-color: #666; }
+</style>
