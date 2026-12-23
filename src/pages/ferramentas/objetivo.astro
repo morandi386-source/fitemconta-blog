@@ -1,0 +1,257 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const steps = [
+  {
+    field: 'objetivo',
+    options: [
+      { value: 'emagrecer', icon: '🔥', label: 'Emagrecer e perder gordura' },
+      { value: 'massa', icon: '💪', label: 'Ganhar massa muscular' },
+      { value: 'tonifica', icon: '✨', label: 'Tonificar e definir o corpo' },
+      { value: 'consistencia', icon: '🏠', label: 'Criar o hábito de treinar' },
+    ],
+  },
+  {
+    field: 'local',
+    options: [
+      { value: 'casa', icon: '🏠', label: 'Em casa' },
+      { value: 'academia', icon: '🏋️', label: 'Na academia' },
+      { value: 'ar_livre', icon: '🌳', label: 'Ao ar livre (parque, rua)' },
+    ],
+  },
+  {
+    field: 'nivel',
+    options: [
+      { value: 'iniciante', icon: '🌱', label: 'Iniciante, quase não treino' },
+      { value: 'as_vezes', icon: '🔄', label: 'Treino de vez em quando' },
+      { value: 'frequente', icon: '🔥', label: 'Treino com frequência' },
+    ],
+  },
+  {
+    field: 'foco',
+    options: [
+      { value: 'barriga', icon: '🔥', label: 'Barriga e cintura' },
+      { value: 'gluteo', icon: '🍑', label: 'Glúteo e pernas' },
+      { value: 'bracos', icon: '💪', label: 'Braços e costas' },
+      { value: 'corpo_todo', icon: '✨', label: 'Corpo todo, de forma geral' },
+    ],
+  },
+  {
+    field: 'idade',
+    options: [
+      { value: '18_29', icon: '🎈', label: '18 a 29 anos' },
+      { value: '30_39', icon: '🎯', label: '30 a 39 anos' },
+      { value: '40_49', icon: '⚡', label: '40 a 49 anos' },
+      { value: '50_mais', icon: '🌟', label: '50 anos ou mais' },
+    ],
+  },
+  {
+    field: 'tempo',
+    options: [
+      { value: 'curto', icon: '⏱️', label: 'Até 20 minutos por dia' },
+      { value: 'medio', icon: '⏰', label: '20 a 40 minutos por dia' },
+      { value: 'longo', icon: '🕐', label: 'Mais de 40 minutos por dia' },
+    ],
+  },
+];
+---
+<BaseLayout title="Qual é o seu objetivo?" description="Responda 6 perguntas rápidas pra gente montar um direcionamento sob medida pro seu treino e alimentação.">
+  <div class="tool-wrap">
+    <p class="eyebrow">Ferramenta</p>
+    <h1>Qual é o seu objetivo? 🎯</h1>
+    <p class="intro" id="subtitle">Responde 6 perguntas rápidas pra gente montar um direcionamento sob medida</p>
+
+    <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+
+    <div class="quiz-card">
+      {steps.map((step, i) => (
+        <div class={`step ${i === 0 ? 'active' : ''}`} id={`step-${i + 1}`} data-step={i + 1}>
+          {step.options.map((opt) => (
+            <div class="opt-card" data-field={step.field} data-value={opt.value}>
+              <span>{opt.icon}</span> {opt.label}
+            </div>
+          ))}
+          {i > 0 && (
+            <div class="nav-row">
+              <button class="btn-back" data-back={i}>← voltar</button>
+            </div>
+          )}
+        </div>
+      ))}
+
+      <div class="result" id="resultBox">
+        <div class="tag-row" id="tags"></div>
+        <h3 id="resTitle">—</h3>
+        <p id="resText">—</p>
+        <p id="resText2"></p>
+        <button class="btn-back" id="btnRestart" style="margin-top:12px;">↻ refazer o quiz</button>
+      </div>
+    </div>
+
+    <div class="cta-box">
+      <p>Quer o número exato de calorias pra esse objetivo?</p>
+      <a class="cta-link" href="/ferramentas/calculadora">Ver minha calculadora →</a>
+    </div>
+  </div>
+</BaseLayout>
+
+<script>
+  const answers: Record<string, string> = {};
+  const totalSteps = 6;
+  let current = 1;
+
+  function showStep(n: number) {
+    document.querySelectorAll('.step').forEach((el) => el.classList.remove('active'));
+    const el = document.getElementById(`step-${n}`);
+    if (el) el.classList.add('active');
+    current = n;
+    (document.getElementById('progressBar') as HTMLElement).style.width = (n / totalSteps) * 100 + '%';
+  }
+
+  document.querySelectorAll('.opt-card').forEach((card) => {
+    card.addEventListener('click', () => {
+      const field = (card as HTMLElement).dataset.field!;
+      const value = (card as HTMLElement).dataset.value!;
+      answers[field] = value;
+      if (current < totalSteps) {
+        showStep(current + 1);
+      } else {
+        finish();
+      }
+    });
+  });
+
+  document.querySelectorAll('.btn-back[data-back]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const back = parseInt((btn as HTMLElement).dataset.back!, 10);
+      showStep(back);
+    });
+  });
+
+  function finish() {
+    document.querySelectorAll('.step').forEach((el) => el.classList.remove('active'));
+    (document.getElementById('progressBar') as HTMLElement).style.width = '100%';
+    (document.getElementById('subtitle') as HTMLElement).textContent = 'Pronto! Aqui está seu direcionamento:';
+
+    const objetivoLabels: Record<string, string> = {
+      emagrecer: 'Emagrecer e perder gordura',
+      massa: 'Ganhar massa muscular',
+      tonifica: 'Tonificar e definir o corpo',
+      consistencia: 'Criar o hábito de treinar',
+    };
+
+    const titulos: Record<string, string> = {
+      emagrecer: 'Seu foco: emagrecimento com déficit calórico 🔥',
+      massa: 'Seu foco: ganho de massa muscular 💪',
+      tonifica: 'Seu foco: tonificação e definição ✨',
+      consistencia: 'Seu foco: construir o hábito 🏠',
+    };
+
+    const textos: Record<string, string> = {
+      emagrecer: 'O caminho mais sustentável é um déficit calórico moderado (300 a 500 kcal abaixo da manutenção) combinado com treino de força — isso preserva músculo enquanto a gordura cai. Evite cortes muito agressivos: eles costumam voltar com juros.',
+      massa: 'Você vai precisar de um pequeno superávit calórico (~300 kcal acima da manutenção) e treino de força progressivo, com descanso adequado entre os grupos musculares. Proteína suficiente é essencial aqui.',
+      tonifica: 'Um déficit leve (~200 kcal) combinado com treino de força e um pouco de cardio costuma dar o resultado "definido" que você busca, sem perder força ou massa.',
+      consistencia: 'Comece pequeno: 3 treinos curtos por semana já fazem diferença. O segredo não é intensidade, é repetição — construa o hábito antes de se preocupar com otimizar tudo.',
+    };
+
+    const tagsHtml = Object.entries(answers)
+      .map(([, value]) => `<span class="tag">${value.replace(/_/g, ' ')}</span>`)
+      .join('');
+
+    document.getElementById('tags')!.innerHTML = tagsHtml;
+    document.getElementById('resTitle')!.textContent = titulos[answers.objetivo] || 'Seu direcionamento';
+    document.getElementById('resText')!.textContent = textos[answers.objetivo] || '';
+
+    const tempoMsg: Record<string, string> = {
+      curto: 'Com até 20 min/dia, foque em treinos full-body de alta eficiência — nossa categoria Treinos tem opções rápidas.',
+      medio: 'Com 20-40 min/dia, dá pra dividir por grupo muscular ao longo da semana, como nos treinos da categoria Treinos.',
+      longo: 'Com mais de 40 min/dia, você pode incluir cardio extra além do treino de força — combine os dois pra melhores resultados.',
+    };
+    document.getElementById('resText2')!.textContent = tempoMsg[answers.tempo] || '';
+
+    document.getElementById('resultBox')!.classList.add('show');
+
+    try {
+      localStorage.setItem('fitemconta_objetivo', answers.objetivo);
+      localStorage.setItem('fitemconta_quiz', JSON.stringify(answers));
+    } catch (e) {}
+  }
+
+  document.getElementById('btnRestart')!.addEventListener('click', () => {
+    document.getElementById('resultBox')!.classList.remove('show');
+    (document.getElementById('subtitle') as HTMLElement).textContent = 'Responde 6 perguntas rápidas pra gente montar um direcionamento sob medida';
+    showStep(1);
+  });
+</script>
+
+<style>
+  .tool-wrap { max-width: 560px; margin: 0 auto; }
+  .eyebrow { font-size: 12px; color: #0f6e56; font-weight: 700; margin: 24px 0 8px; text-transform: uppercase; letter-spacing: 0.4px; text-align: center; }
+  h1 { font-size: 28px; margin: 0 0 8px; text-align: center; }
+  .intro { font-size: 15px; color: #666; margin: 0 0 20px; text-align: center; }
+
+  .progress { height: 6px; background: #ebebe6; border-radius: 100px; margin-bottom: 20px; overflow: hidden; }
+  .progress-bar { height: 100%; width: 16.66%; background: #1d9e75; transition: width 0.3s; }
+
+  .quiz-card {
+    background: #fff;
+    border: 1px solid #ebebe6;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+  }
+  .step { display: none; }
+  .step.active { display: block; }
+  .opt-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #f7f7f5;
+    border: 1px solid #e5e5e0;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    color: #1a1a1a;
+  }
+  .opt-card:hover { border-color: #0f6e56; background: #eef7f3; }
+  .opt-card span { font-size: 20px; }
+  .nav-row { margin-top: 8px; }
+  .btn-back {
+    background: none;
+    border: none;
+    color: #767676;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 8px 0;
+  }
+  .btn-back:hover { color: #0f6e56; }
+
+  .result { display: none; text-align: center; }
+  .result.show { display: block; }
+  .tag-row { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; margin-bottom: 14px; }
+  .tag {
+    background: #eef7f3;
+    color: #0f6e56;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 100px;
+    text-transform: capitalize;
+  }
+  .result h3 { font-size: 19px; margin: 0 0 10px; }
+  .result p { font-size: 14px; color: #555; line-height: 1.6; margin: 0 0 10px; text-align: left; }
+
+  .cta-box {
+    text-align: center;
+    background: #eef7f3;
+    border: 1px solid #cfe9de;
+    border-radius: 16px;
+    padding: 20px;
+  }
+  .cta-box p { font-size: 14px; color: #0f6e56; margin: 0 0 10px; font-weight: 600; }
+  .cta-link { color: #0f6e56; font-weight: 700; text-decoration: none; }
+</style>

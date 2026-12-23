@@ -1,0 +1,125 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const mitos = [
+  {
+    q: 'Cardio emagrece mais que musculação?',
+    a: 'Não necessariamente. Cardio gasta mais calorias na hora do treino, mas musculação preserva massa muscular, que mantém o metabolismo mais ativo no resto do dia. O ideal é combinar os dois.',
+  },
+  {
+    q: 'Treinar em jejum emagrece mais rápido?',
+    a: 'Não há evidência sólida de que treinar em jejum queime mais gordura no total do dia. O que importa mais é o déficit calórico ao longo da semana, não o estado alimentar durante o treino específico.',
+  },
+  {
+    q: 'Para de crescer se eu parar de treinar um tempo?',
+    a: 'Alguma perda de massa muscular acontece após semanas sem treino, mas o corpo tem "memória muscular" — recuperar o shape depois costuma ser mais rápido do que construir do zero.',
+  },
+  {
+    q: 'Suplemento é obrigatório pra ter resultado?',
+    a: 'Não. Suplementos ajudam a completar a dieta quando falta algo (como proteína), mas resultado vem de treino consistente e alimentação adequada primeiro. Comida de verdade resolve a maior parte do caminho.',
+  },
+  {
+    q: 'Treinar todo dia é melhor que descansar?',
+    a: 'Não. O músculo cresce e se recupera no descanso, não durante o treino. Treinar o mesmo grupo muscular sem descanso adequado pode atrapalhar resultado e aumentar risco de lesão.',
+  },
+  {
+    q: 'Mulher que treina força fica "masculinizada"?',
+    a: 'Não. Ganho de massa muscular expressivo depende de níveis hormonais que a maioria das mulheres não tem naturalmente. Treino de força em mulheres tende a gerar tonificação, não volume exagerado.',
+  },
+  {
+    q: 'Dá pra emagrecer só de uma parte do corpo (abdômen, por exemplo)?',
+    a: 'Não existe emagrecimento localizado. O corpo perde gordura de forma geral, numa ordem que varia de pessoa pra pessoa — abdominal fortalece o músculo, mas não "derrete" gordura só daquela área.',
+  },
+  {
+    q: 'Comer à noite engorda mais?',
+    a: 'O horário da refeição importa menos do que o total de calorias no dia. O que engorda é consumir mais calorias do que o corpo gasta, não o relógio em que você come.',
+  },
+];
+---
+<BaseLayout title="Mitos e verdades" description="Respostas rápidas pras dúvidas mais comuns sobre treino, alimentação e suplementos.">
+  <div class="faq-wrap">
+    <p class="eyebrow">FAQ</p>
+    <h1>Mitos e verdades ❓</h1>
+    <p class="intro">Respostas rápidas pras dúvidas mais comuns</p>
+
+    <div class="faq-list">
+      {mitos.map((item, i) => (
+        <div class="faq-item">
+          <button class="faq-q" data-idx={i}>
+            <span>{item.q}</span>
+            <i class="ti ti-chevron-down arrow" aria-hidden="true"></i>
+          </button>
+          <div class="faq-a"><p>{item.a}</p></div>
+        </div>
+      ))}
+    </div>
+
+    <div class="cta-box">
+      <p>Tem outra dúvida? Manda lá no canal que a gente responde.</p>
+      <a class="cta-link" href="https://whatsapp.com/channel/0029VbEgNwQ545uwYErsLw1z" target="_blank" rel="noopener">Ver o canal →</a>
+    </div>
+  </div>
+</BaseLayout>
+
+<script>
+  document.querySelectorAll('.faq-q').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const item = btn.parentElement!;
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach((el) => el.classList.remove('open'));
+      if (!wasOpen) item.classList.add('open');
+    });
+  });
+</script>
+
+<style>
+  .faq-wrap { max-width: 680px; margin: 0 auto; }
+  .eyebrow { font-size: 12px; color: #0f6e56; font-weight: 700; margin: 24px 0 8px; text-transform: uppercase; letter-spacing: 0.4px; text-align: center; }
+  h1 { font-size: 28px; margin: 0 0 8px; text-align: center; }
+  .intro { font-size: 15px; color: #666; margin: 0 0 28px; text-align: center; }
+
+  .faq-list { margin-bottom: 28px; }
+  .faq-item {
+    background: #fff;
+    border: 1px solid #ebebe6;
+    border-radius: 14px;
+    margin-bottom: 10px;
+    overflow: hidden;
+  }
+  .faq-q {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: none;
+    border: none;
+    font: inherit;
+    text-align: left;
+    padding: 18px 20px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 700;
+    color: #1a1a1a;
+  }
+  .arrow { transition: transform 0.2s; flex-shrink: 0; color: #767676; }
+  .faq-item.open .arrow { transform: rotate(180deg); }
+  .faq-a {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.25s ease;
+    padding: 0 20px;
+  }
+  .faq-item.open .faq-a { max-height: 300px; padding-bottom: 18px; }
+  .faq-a p { margin: 0; font-size: 14px; color: #555; line-height: 1.6; }
+
+  .cta-box {
+    text-align: center;
+    background: #eef7f3;
+    border: 1px solid #cfe9de;
+    border-radius: 16px;
+    padding: 20px;
+  }
+  .cta-box p { font-size: 14px; color: #0f6e56; margin: 0 0 10px; font-weight: 600; }
+  .cta-link { color: #0f6e56; font-weight: 700; text-decoration: none; }
+</style>

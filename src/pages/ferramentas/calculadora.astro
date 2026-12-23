@@ -1,0 +1,239 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Calculadora de calorias e macros" description="Estimativa do seu gasto calórico diário (TMB) e meta de proteína, carboidrato e gordura, ajustada ao seu objetivo.">
+  <div class="tool-wrap">
+    <p class="eyebrow">Ferramenta</p>
+    <h1>Calorias e macros 🧮</h1>
+    <p class="intro">Estimativa do seu gasto calórico diário (TMB) e meta de proteína, carboidrato e gordura.</p>
+
+    <div class="form-card">
+      <div class="row">
+        <div class="field">
+          <label for="peso">Peso (kg)</label>
+          <input type="number" id="peso" placeholder="Ex: 70" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="altura">Altura (cm)</label>
+          <input type="number" id="altura" placeholder="Ex: 170" inputmode="decimal">
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="idade">Idade</label>
+          <input type="number" id="idade" placeholder="Ex: 28" inputmode="numeric">
+        </div>
+        <div class="field">
+          <label for="sexo">Sexo</label>
+          <select id="sexo">
+            <option value="f">Feminino</option>
+            <option value="m">Masculino</option>
+          </select>
+        </div>
+      </div>
+      <div class="row">
+        <div class="field" style="flex:1;">
+          <label for="pesoAlvo">Peso que quer alcançar (kg) — opcional</label>
+          <input type="number" id="pesoAlvo" placeholder="Deixe em branco pra usar o peso ideal" inputmode="decimal">
+        </div>
+      </div>
+      <label class="chips-label">Nível de atividade</label>
+      <div class="chips" id="chips">
+        <div class="chip" data-fator="1.2">Sedentário</div>
+        <div class="chip selected" data-fator="1.375">Leve</div>
+        <div class="chip" data-fator="1.55">Moderado</div>
+        <div class="chip" data-fator="1.725">Intenso</div>
+      </div>
+      <button class="btn-main" id="btnCalc">Calcular</button>
+    </div>
+
+    <div class="result-card" id="resultBox">
+      <div class="result-tmb">
+        <div class="num" id="rTmb">—</div>
+        <div class="lbl" id="rTmbLbl">calorias/dia pra chegar no seu objetivo</div>
+      </div>
+      <div class="macro-grid">
+        <div class="macro-box"><div class="n" id="rProt">—</div><div class="l">Proteína (g)</div></div>
+        <div class="macro-box"><div class="n" id="rCarb">—</div><div class="l">Carbo (g)</div></div>
+        <div class="macro-box"><div class="n" id="rGord">—</div><div class="l">Gordura (g)</div></div>
+      </div>
+      <div class="manut-note" id="rManut"></div>
+      <div class="obj-note" id="rNota"></div>
+    </div>
+
+    <div class="cta-box">
+      <p>Ainda não sabe seu objetivo? Responda o quiz rápido.</p>
+      <a class="cta-link" href="/ferramentas/objetivo">Definir meu objetivo →</a>
+    </div>
+  </div>
+</BaseLayout>
+
+<script>
+  const chips = document.querySelectorAll('.chip');
+  chips.forEach((chip) => {
+    chip.addEventListener('click', () => {
+      chips.forEach((c) => c.classList.remove('selected'));
+      chip.classList.add('selected');
+    });
+  });
+
+  document.getElementById('btnCalc')!.addEventListener('click', () => {
+    const peso = parseFloat((document.getElementById('peso') as HTMLInputElement).value);
+    const alturaCm = parseFloat((document.getElementById('altura') as HTMLInputElement).value);
+    const idade = parseFloat((document.getElementById('idade') as HTMLInputElement).value);
+    const sexo = (document.getElementById('sexo') as HTMLSelectElement).value;
+    const pesoAlvoInput = parseFloat((document.getElementById('pesoAlvo') as HTMLInputElement).value);
+    const fatorEl = document.querySelector('.chip.selected') as HTMLElement | null;
+    const fator = fatorEl ? parseFloat(fatorEl.dataset.fator!) : 1.375;
+
+    if (!peso || !alturaCm || !idade || peso <= 0 || alturaCm <= 0 || idade <= 0) {
+      alert('Preenche peso, altura e idade certinho pra calcular.');
+      return;
+    }
+
+    function tmbCalc(pesoKg: number) {
+      if (sexo === 'm') return 10 * pesoKg + 6.25 * alturaCm - 5 * idade + 5;
+      return 10 * pesoKg + 6.25 * alturaCm - 5 * idade - 161;
+    }
+
+    const gastoTotal = Math.round(tmbCalc(peso) * fator);
+    const alturaM = alturaCm / 100;
+    const pesoIdealCalc = 22 * alturaM * alturaM;
+    const usandoAlvoCustom = pesoAlvoInput && pesoAlvoInput > 0;
+    const pesoIdeal = usandoAlvoCustom ? pesoAlvoInput : pesoIdealCalc;
+    const diffPeso = peso - pesoIdeal;
+    const gastoNoIdeal = Math.round(tmbCalc(pesoIdeal) * fator);
+
+    let objetivoSalvo: string | null = null;
+    try { objetivoSalvo = localStorage.getItem('fitemconta_objetivo'); } catch (e) {}
+
+    let calAlvo = gastoTotal;
+    let nota = '';
+    let lblTexto = '';
+    let manutTexto = '';
+    const quizPedeEmagrecer = objetivoSalvo === 'emagrecer';
+
+    if (quizPedeEmagrecer || usandoAlvoCustom) {
+      if (diffPeso > 0.5) {
+        const deficitBruto = gastoTotal - gastoNoIdeal;
+        const deficit = Math.min(1000, Math.max(300, deficitBruto));
+        calAlvo = Math.round(gastoTotal - deficit);
+        const origemPeso = usandoAlvoCustom ? 'o peso que você quer alcançar' : 'seu peso ideal (baseado em IMC 22)';
+        lblTexto = 'calorias/dia pra chegar em ' + Math.round(pesoIdeal) + ' kg';
+        nota = 'Faltam ' + diffPeso.toFixed(1) + ' kg pra ' + origemPeso + ' (' + Math.round(pesoIdeal) + ' kg). Esse valor já é a meta diária pra chegar lá, com déficit de ~' + deficit + ' kcal — seguro e sustentável.';
+      } else if (diffPeso < -0.5) {
+        calAlvo = gastoTotal;
+        lblTexto = 'calorias/dia pra manter o peso atual';
+        nota = 'O peso que você quer alcançar (' + Math.round(pesoIdeal) + ' kg) é maior que seu peso atual — isso não é emagrecimento. Se seu objetivo é ganhar peso/massa, usa a Calculadora de objetivo com a opção "Ganhar massa muscular".';
+      } else {
+        calAlvo = Math.round(gastoTotal - 300);
+        lblTexto = 'calorias/dia pra manter a forma';
+        nota = 'Você já está no peso que quer alcançar (ou bem perto) — esse déficit leve é só pra afinar, não pra uma perda grande.';
+      }
+      manutTexto = 'Sua manutenção atual (pra referência): <b>' + gastoTotal + ' kcal</b>';
+    } else if (objetivoSalvo === 'massa') {
+      calAlvo = Math.round(gastoTotal + 300);
+      lblTexto = 'calorias/dia pra ganhar massa';
+      nota = 'Esse é o valor pra chegar lá: aplicamos um superávit de ~300 kcal sobre sua manutenção atual.';
+      manutTexto = 'Sua manutenção atual (pra referência): <b>' + gastoTotal + ' kcal</b>';
+    } else if (objetivoSalvo === 'tonifica') {
+      calAlvo = Math.round(gastoTotal - 200);
+      lblTexto = 'calorias/dia pra tonificar';
+      nota = 'Esse é o valor pra chegar lá: aplicamos um déficit leve de ~200 kcal sobre sua manutenção atual.';
+      manutTexto = 'Sua manutenção atual (pra referência): <b>' + gastoTotal + ' kcal</b>';
+    } else {
+      lblTexto = 'calorias/dia pra manter o peso atual';
+      nota = 'Ainda não vimos seu objetivo — responda o quiz "Qual é o seu objetivo?" pra esse número virar uma meta de emagrecimento, ganho de massa ou tonificação, em vez de só manutenção.';
+      manutTexto = '';
+    }
+
+    const prot = Math.round((calAlvo * 0.3) / 4);
+    const gord = Math.round((calAlvo * 0.25) / 9);
+    const carb = Math.round((calAlvo * 0.45) / 4);
+
+    document.getElementById('rTmb')!.textContent = calAlvo + ' kcal';
+    document.getElementById('rTmbLbl')!.textContent = lblTexto;
+    document.getElementById('rProt')!.textContent = String(prot);
+    document.getElementById('rCarb')!.textContent = String(carb);
+    document.getElementById('rGord')!.textContent = String(gord);
+    document.getElementById('rManut')!.innerHTML = manutTexto;
+    document.getElementById('rNota')!.innerHTML = nota ? '<b>Nota:</b> ' + nota : '';
+    document.getElementById('resultBox')!.classList.add('show');
+    document.getElementById('resultBox')!.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+    try {
+      localStorage.setItem('fitemconta_macros', JSON.stringify({ peso, alturaCm, idade, sexo, fator, calAlvo, prot, carb, gord }));
+    } catch (e) {}
+  });
+</script>
+
+<style>
+  .tool-wrap { max-width: 620px; margin: 0 auto; }
+  .eyebrow { font-size: 12px; color: #0f6e56; font-weight: 700; margin: 24px 0 8px; text-transform: uppercase; letter-spacing: 0.4px; text-align: center; }
+  h1 { font-size: 28px; margin: 0 0 8px; text-align: center; }
+  .intro { font-size: 15px; color: #666; margin: 0 0 28px; text-align: center; }
+
+  .form-card, .result-card, .cta-box {
+    background: #fff;
+    border: 1px solid #ebebe6;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+  }
+  .row { display: flex; gap: 12px; margin-bottom: 14px; }
+  .field { flex: 1; }
+  .field label { display: block; font-size: 12px; color: #767676; font-weight: 700; margin-bottom: 6px; }
+  .field input, .field select {
+    width: 100%;
+    background: #f7f7f5;
+    border: 1px solid #e5e5e0;
+    border-radius: 10px;
+    padding: 12px;
+    color: #1a1a1a;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+  }
+  .field input:focus, .field select:focus { outline: none; border-color: #0f6e56; }
+  .chips-label { display: block; font-size: 12px; color: #767676; font-weight: 700; margin-bottom: 8px; }
+  .chips { display: flex; gap: 8px; margin-bottom: 18px; flex-wrap: wrap; }
+  .chip {
+    background: #f7f7f5;
+    border: 1px solid #e5e5e0;
+    border-radius: 10px;
+    padding: 9px 14px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    color: #666;
+  }
+  .chip.selected { border-color: #0f6e56; color: #0f6e56; background: #eef7f3; }
+  .btn-main {
+    width: 100%;
+    background: #1d9e75;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 14px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: 'Outfit', sans-serif;
+  }
+  .btn-main:hover { background: #167e5e; }
+
+  .result-card { display: none; text-align: center; }
+  .result-card.show { display: block; }
+  .result-tmb .num { font-size: 40px; font-weight: 900; margin-bottom: 4px; font-family: 'Outfit', sans-serif; color: #0f6e56; }
+  .result-tmb .lbl { font-size: 14px; color: #666; margin-bottom: 20px; }
+  .macro-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 16px; }
+  .macro-box { background: #f7f7f5; border-radius: 12px; padding: 14px 8px; }
+  .macro-box .n { font-size: 20px; font-weight: 800; color: #1a1a1a; }
+  .macro-box .l { font-size: 11px; color: #767676; margin-top: 2px; }
+  .manut-note { font-size: 13px; color: #666; margin-bottom: 10px; }
+  .obj-note { text-align: left; background: #f7f7f5; border-radius: 10px; padding: 14px; font-size: 13px; color: #555; line-height: 1.6; }
+
+  .cta-box { text-align: center; background: #eef7f3; border-color: #cfe9de; }
+  .cta-box p { font-size: 14px; color: #0f6e56; margin: 0 0 10px; font-weight: 600; }
+  .cta-link { color: #0f6e56; font-weight: 700; text-decoration: none; }
+</style>

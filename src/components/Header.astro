@@ -5,6 +5,10 @@ const navItems = [
   { href: '/suplementos', label: 'Suplementos' },
   { href: '/faq', label: 'FAQ' },
 ];
+const toolItems = [
+  { href: '/ferramentas/calculadora', label: 'Calculadora de calorias e macros', icon: 'ti-calculator' },
+  { href: '/ferramentas/objetivo', label: 'Qual é o seu objetivo?', icon: 'ti-target-arrow' },
+];
 ---
 <header class="site-header">
   <a href="/" class="logo">Fit em Conta</a>
@@ -12,6 +16,14 @@ const navItems = [
     {navItems.map((item) => (
       <a href={item.href}>{item.label}</a>
     ))}
+    <div class="dropdown">
+      <button class="dropdown-trigger">Ferramentas <i class="ti ti-chevron-down" aria-hidden="true"></i></button>
+      <div class="dropdown-menu">
+        {toolItems.map((item) => (
+          <a href={item.href}><i class={`ti ${item.icon}`} aria-hidden="true"></i> {item.label}</a>
+        ))}
+      </div>
+    </div>
   </nav>
   <a class="btn-canal" href="https://whatsapp.com/channel/0029VbEgNwQ545uwYErsLw1z" target="_blank" rel="noopener">
     <i class="ti ti-brand-whatsapp" aria-hidden="true"></i> Canal
@@ -64,6 +76,48 @@ const navItems = [
     align-items: center;
     gap: 6px;
   }
+  .dropdown { position: relative; }
+  .dropdown-trigger {
+    background: none;
+    border: none;
+    font: inherit;
+    color: #444;
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 0;
+  }
+  .dropdown-trigger:hover { color: #0f6e56; }
+  .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 28px;
+    left: 0;
+    background: #fff;
+    border: 1px solid #e5e5e0;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    min-width: 230px;
+    padding: 6px;
+    z-index: 20;
+  }
+  .dropdown:hover .dropdown-menu,
+  .dropdown:focus-within .dropdown-menu {
+    display: block;
+  }
+  .dropdown-menu a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 10px;
+    border-radius: 6px;
+    font-size: 13.5px;
+    white-space: nowrap;
+  }
+  .dropdown-menu a:hover { background: #f2f7f5; }
   @media (max-width: 640px) {
     .nav { display: none; }
   }
