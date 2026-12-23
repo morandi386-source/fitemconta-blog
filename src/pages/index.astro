@@ -1,36 +1,42 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import PostCard from '../components/PostCard.astro';
+import CategorySection from '../components/CategorySection.astro';
 import { getCollection } from 'astro:content';
 
-const treinos = await getCollection('treinos');
-const alimentacao = await getCollection('alimentacao');
-const suplementos = await getCollection('suplementos');
+const treinos = (await getCollection('treinos')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const alimentacao = (await getCollection('alimentacao')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const suplementos = (await getCollection('suplementos')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
-const todos = [...treinos, ...alimentacao, ...suplementos]
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
-  .slice(0, 12);
+const HERO_IMG = "https://d8j0ntlcm91z4.cloudfront.net/user_3HyibEUcOxFINCyibJvVlUIYGK7/hf_20261223_204219_52770ef5-0a20-48e8-a670-17506f8d6dee.png";
 ---
 <BaseLayout title="Fique fit gastando pouco" description="Treinos em casa, alimentação simples e achadinhos de verdade.">
-  <div class="hero">
+  <div class="hero" style={`background-image: linear-gradient(180deg, rgba(10,20,15,0.25), rgba(8,15,12,0.78) 75%), url(${HERO_IMG})`}>
     <p class="eyebrow">Treino e economia sem mistério</p>
     <h1>Fique fit gastando pouco</h1>
     <p class="sub">Treinos em casa, alimentação simples e achadinhos de verdade — sem academia, sem mistério</p>
   </div>
 
-  <p class="section-label">Últimos artigos</p>
-
-  <div class="grid">
-    {todos.map((post) => (
-      <PostCard
-        href={`/${post.collection}/${post.slug}`}
-        title={post.data.title}
-        description={post.data.description}
-        category={post.data.categoria}
-        date={post.data.pubDate.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}
-      />
-    ))}
-  </div>
+  <CategorySection
+    titulo="Treinos"
+    descricao="Exercícios para fazer em casa, sem equipamento"
+    href="/treinos"
+    color="#0f6e56"
+    posts={treinos}
+  />
+  <CategorySection
+    titulo="Alimentação"
+    descricao="Receitas e dicas práticas pro dia a dia"
+    href="/alimentacao"
+    color="#a0620f"
+    posts={alimentacao}
+  />
+  <CategorySection
+    titulo="Suplementos"
+    descricao="O que vale a pena e o que é mito"
+    href="/suplementos"
+    color="#1457a0"
+    posts={suplementos}
+  />
 
   <div class="cta">
     <div>
@@ -43,42 +49,37 @@ const todos = [...treinos, ...alimentacao, ...suplementos]
 
 <style>
   .hero {
-    background: linear-gradient(135deg, #0f6e56, #1d9e75);
-    border-radius: 18px;
-    padding: 48px 32px;
-    margin-bottom: 36px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 0 0 24px 24px;
+    margin: 0 -20px 40px;
+    padding: 90px 32px 56px;
     text-align: center;
     color: #fff;
   }
-  .eyebrow { font-size: 13px; color: #d7f5e9; font-weight: 700; margin: 0 0 10px; text-transform: uppercase; letter-spacing: 0.5px; }
-  h1 { font-size: 34px; margin: 0 0 12px; color: #fff; }
-  .sub { font-size: 16px; color: #e5f7ef; margin: 0; max-width: 520px; margin: 0 auto; }
-  .section-label { font-size: 13px; color: #767676; font-weight: 700; letter-spacing: 0.3px; margin: 0 0 16px; text-transform: uppercase; }
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
+  @media (min-width: 1120px) {
+    .hero { margin-left: calc(-50vw + 540px); margin-right: calc(-50vw + 540px); border-radius: 0 0 28px 28px; }
   }
-  @media (max-width: 900px) {
-    .grid { grid-template-columns: repeat(2, 1fr); }
-  }
+  .eyebrow { font-size: 13px; color: #a8f0d3; font-weight: 700; margin: 0 0 10px; text-transform: uppercase; letter-spacing: 0.6px; }
+  h1 { font-size: 38px; margin: 0 0 14px; color: #fff; text-shadow: 0 2px 12px rgba(0,0,0,0.3); }
+  .sub { font-size: 16px; color: #eef7f2; margin: 0 auto; max-width: 520px; }
   @media (max-width: 560px) {
-    .grid { grid-template-columns: 1fr; }
-    h1 { font-size: 26px; }
+    .hero { padding: 64px 20px 40px; }
+    h1 { font-size: 28px; }
   }
   .cta {
     background: #fff;
     border: 1px solid #ebebe6;
     border-radius: 14px;
     padding: 20px 24px;
-    margin-top: 36px;
+    margin-top: 12px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 16px;
     flex-wrap: wrap;
   }
-  .cta-title { font-size: 16px; font-weight: 700; margin: 0 0 3px; }
+  .cta-title { font-size: 16px; font-weight: 700; margin: 0 0 3px; font-family: 'Outfit', sans-serif; }
   .cta-sub { font-size: 14px; color: #666; margin: 0; }
   .cta-btn {
     background: #1d9e75; color: #fff; padding: 11px 20px; border-radius: 8px;

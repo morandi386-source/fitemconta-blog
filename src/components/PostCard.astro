@@ -23,11 +23,11 @@ const color = catColors[category] || '#1d9e75';
 const icon = catIcons[category] || 'ti-file-text';
 ---
 <a class="card" href={href}>
-  <div class="thumb" style={`background: linear-gradient(135deg, ${color}22, ${color}55)`}>
-    {image ? <img src={image} alt={title} /> : <i class={`ti ${icon}`} style={`color:${color}`} aria-hidden="true"></i>}
+  <div class="thumb" style={!image ? `background: linear-gradient(135deg, ${color}22, ${color}55)` : undefined}>
+    {image ? <img src={image} alt={title} loading="lazy" /> : <i class={`ti ${icon}`} style={`color:${color}`} aria-hidden="true"></i>}
+    <span class="cat-badge" style={`background:${color}`}>{category.charAt(0).toUpperCase() + category.slice(1)}</span>
   </div>
   <div class="body">
-    <span class="cat" style={`color:${color}`}>{category.charAt(0).toUpperCase() + category.slice(1)}</span>
     <h3>{title}</h3>
     <p>{description}</p>
     {date && <time>{date}</time>}
@@ -50,28 +50,40 @@ const icon = catIcons[category] || 'ti-file-text';
     box-shadow: 0 8px 24px rgba(0,0,0,0.08);
   }
   .thumb {
-    aspect-ratio: 16/10;
+    position: relative;
+    aspect-ratio: 4/3;
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 40px;
+    overflow: hidden;
   }
   .thumb img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    transition: transform 0.25s;
   }
-  .body { padding: 16px 18px 18px; }
-  .cat {
-    font-size: 11px;
-    font-weight: 700;
+  .card:hover .thumb img { transform: scale(1.05); }
+  .cat-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 800;
     text-transform: uppercase;
     letter-spacing: 0.4px;
+    padding: 4px 10px;
+    border-radius: 100px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.25);
   }
+  .body { padding: 16px 18px 18px; }
   h3 {
-    font-size: 16px;
-    margin: 6px 0 6px;
-    color: #1a1a1a;
+    font-family: 'Outfit', sans-serif;
+    font-size: 17px;
+    margin: 0 0 6px;
+    color: #161616;
     line-height: 1.35;
   }
   p {

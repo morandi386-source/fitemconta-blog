@@ -3,6 +3,7 @@ title: "Treino de pernas em casa: 6 exercícios sem equipamento"
 description: "Fortaleça pernas e glúteos com agachamentos, afundos e elevação de quadril — sem academia e sem gastar nada."
 pubDate: 2026-12-23
 categoria: "treinos"
+image: "https://d8j0ntlcm91z4.cloudfront.net/user_3HyibEUcOxFINCyibJvVlUIYGK7/hf_20261223_204236_fdddbf9a-1208-4225-ab83-d5291325e615.png"
 achadinho:
   nome: "Caneleira de peso ajustável"
   preco: "R$ 34,90"

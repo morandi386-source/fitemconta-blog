@@ -1,0 +1,67 @@
+---
+import PostCard from './PostCard.astro';
+
+interface Props {
+  titulo: string;
+  descricao: string;
+  href: string;
+  color: string;
+  posts: any[];
+}
+const { titulo, descricao, href, color, posts } = Astro.props;
+---
+<section class="cat-section">
+  <div class="cat-header">
+    <div>
+      <h2>{titulo}</h2>
+      <p>{descricao}</p>
+    </div>
+    <a class="vertudo" href={href} style={`color:${color}`}>Ver todos <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+  </div>
+  <div class="grid">
+    {posts.map((post) => (
+      <PostCard
+        href={`/${post.collection}/${post.slug}`}
+        title={post.data.title}
+        description={post.data.description}
+        category={post.data.categoria}
+        image={post.data.image}
+        date={post.data.pubDate.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}
+      />
+    ))}
+  </div>
+</section>
+
+<style>
+  .cat-section { margin-bottom: 48px; }
+  .cat-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 18px;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  h2 { font-size: 22px; margin: 0 0 4px; }
+  .cat-header p { font-size: 14px; color: #666; margin: 0; }
+  .vertudo {
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  @media (max-width: 900px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 560px) {
+    .grid { grid-template-columns: 1fr; }
+  }
+</style>

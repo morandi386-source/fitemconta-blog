@@ -5,6 +5,7 @@ const postSchema = z.object({
   description: z.string(),
   pubDate: z.date(),
   categoria: z.enum(['treinos', 'alimentacao', 'suplementos']),
+  image: z.string().optional(),
   achadinho: z
     .object({
       nome: z.string(),
