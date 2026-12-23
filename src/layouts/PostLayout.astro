@@ -10,55 +10,73 @@ const categoriaLabel: Record<string, string> = {
   alimentacao: 'Alimentação',
   suplementos: 'Suplementos',
 };
+const catColors: Record<string, string> = {
+  treinos: '#0f6e56',
+  alimentacao: '#854f0b',
+  suplementos: '#0c447c',
+};
+const color = catColors[categoria] || '#0f6e56';
 
 const dataFormatada = new Date(pubDate).toLocaleDateString('pt-BR', {
   day: '2-digit', month: 'long', year: 'numeric',
 });
 ---
 <BaseLayout title={title} description={description}>
-  <p class="eyebrow">{categoriaLabel[categoria] ?? categoria}</p>
-  <h1>{title}</h1>
-  <p class="meta">Publicado em {dataFormatada}</p>
+  <div class="article-wrap">
+    <p class="eyebrow" style={`color:${color}`}>{categoriaLabel[categoria] ?? categoria}</p>
+    <h1>{title}</h1>
+    <p class="meta">Publicado em {dataFormatada}</p>
 
-  {achadinho && <AchadinhoBanner {...achadinho} />}
+    {achadinho && <AchadinhoBanner {...achadinho} />}
 
-  <article class="prose">
-    <slot />
-  </article>
+    <article class="prose">
+      <slot />
+    </article>
 
-  {achadinho2 && <AchadinhoBanner {...achadinho2} />}
+    {achadinho2 && <AchadinhoBanner {...achadinho2} />}
 
-  {tags?.length > 0 && (
-    <div class="tags">
-      {tags.map((t: string) => <span>#{t}</span>)}
-    </div>
-  )}
+    {tags?.length > 0 && (
+      <div class="tags">
+        {tags.map((t: string) => <span>#{t}</span>)}
+      </div>
+    )}
+  </div>
 </BaseLayout>
 
 <style>
+  .article-wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    background: #fff;
+    border: 1px solid #ebebe6;
+    border-radius: 16px;
+    padding: 36px 40px 40px;
+  }
+  @media (max-width: 640px) {
+    .article-wrap { padding: 24px 20px 28px; border-radius: 12px; }
+  }
   .eyebrow {
     font-size: 12px;
-    color: #5dcaa5;
-    font-weight: 600;
+    font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 0.3px;
-    margin: 0 0 8px;
+    letter-spacing: 0.4px;
+    margin: 0 0 10px;
   }
-  h1 { font-size: 24px; margin: 0 0 8px; }
-  .meta { font-size: 13px; color: #878787; margin: 0 0 24px; }
-  .prose :global(p) { font-size: 16px; margin-bottom: 16px; }
-  .prose :global(h2) { font-size: 19px; margin: 28px 0 12px; }
-  .prose :global(li) { font-size: 16px; margin-bottom: 6px; }
+  h1 { font-size: 28px; margin: 0 0 10px; color: #1a1a1a; }
+  .meta { font-size: 13px; color: #888; margin: 0 0 26px; }
+  .prose :global(p) { font-size: 16px; margin-bottom: 16px; color: #2b2b2b; }
+  .prose :global(h2) { font-size: 20px; margin: 30px 0 14px; color: #1a1a1a; }
+  .prose :global(li) { font-size: 16px; margin-bottom: 8px; color: #2b2b2b; }
   .tags {
     display: flex;
     gap: 8px;
-    margin-top: 28px;
-    border-top: 1px solid #2a2a2a;
+    margin-top: 30px;
+    border-top: 1px solid #ebebe6;
     padding-top: 20px;
   }
   .tags span {
-    background: #1a1a1a;
-    color: #b3b3b3;
+    background: #f2f2ee;
+    color: #666;
     font-size: 12px;
     padding: 5px 10px;
     border-radius: 8px;

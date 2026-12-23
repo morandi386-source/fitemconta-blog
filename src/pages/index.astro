@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from '../components/PostCard.astro';
 import { getCollection } from 'astro:content';
 
 const treinos = await getCollection('treinos');
@@ -8,33 +9,28 @@ const suplementos = await getCollection('suplementos');
 
 const todos = [...treinos, ...alimentacao, ...suplementos]
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
-  .slice(0, 10);
-
-const categoriaLabel: Record<string, string> = {
-  treinos: 'Treinos',
-  alimentacao: 'Alimentação',
-  suplementos: 'Suplementos',
-};
+  .slice(0, 12);
 ---
 <BaseLayout title="Fique fit gastando pouco" description="Treinos em casa, alimentação simples e achadinhos de verdade.">
   <div class="hero">
     <p class="eyebrow">Treino e economia sem mistério</p>
     <h1>Fique fit gastando pouco</h1>
-    <p class="sub">Treinos em casa, alimentação simples e achadinhos de verdade</p>
+    <p class="sub">Treinos em casa, alimentação simples e achadinhos de verdade — sem academia, sem mistério</p>
   </div>
 
   <p class="section-label">Últimos artigos</p>
 
-  {todos.map((post) => (
-    <a class="post-row" href={`/${post.collection}/${post.slug}`}>
-      <div class="post-icon"><i class="ti ti-file-text" aria-hidden="true"></i></div>
-      <div>
-        <span class="post-cat">{categoriaLabel[post.data.categoria]}</span>
-        <p class="post-title">{post.data.title}</p>
-        <p class="post-desc">{post.data.description}</p>
-      </div>
-    </a>
-  ))}
+  <div class="grid">
+    {todos.map((post) => (
+      <PostCard
+        href={`/${post.collection}/${post.slug}`}
+        title={post.data.title}
+        description={post.data.description}
+        category={post.data.categoria}
+        date={post.data.pubDate.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}
+      />
+    ))}
+  </div>
 
   <div class="cta">
     <div>
@@ -47,48 +43,45 @@ const categoriaLabel: Record<string, string> = {
 
 <style>
   .hero {
-    background: #161616;
-    border-radius: 12px;
-    padding: 28px 24px;
-    margin-bottom: 28px;
+    background: linear-gradient(135deg, #0f6e56, #1d9e75);
+    border-radius: 18px;
+    padding: 48px 32px;
+    margin-bottom: 36px;
     text-align: center;
+    color: #fff;
   }
-  .eyebrow { font-size: 12px; color: #5dcaa5; font-weight: 600; margin: 0 0 8px; }
-  h1 { font-size: 24px; margin: 0 0 10px; }
-  .sub { font-size: 14px; color: #b3b3b3; margin: 0; }
-  .section-label { font-size: 12px; color: #878787; font-weight: 600; letter-spacing: 0.3px; margin: 0 0 14px; }
-  .post-row {
-    display: flex;
-    gap: 14px;
-    align-items: center;
-    padding: 14px 0;
-    border-bottom: 1px solid #2a2a2a;
-    text-decoration: none;
-    color: inherit;
+  .eyebrow { font-size: 13px; color: #d7f5e9; font-weight: 700; margin: 0 0 10px; text-transform: uppercase; letter-spacing: 0.5px; }
+  h1 { font-size: 34px; margin: 0 0 12px; color: #fff; }
+  .sub { font-size: 16px; color: #e5f7ef; margin: 0; max-width: 520px; margin: 0 auto; }
+  .section-label { font-size: 13px; color: #767676; font-weight: 700; letter-spacing: 0.3px; margin: 0 0 16px; text-transform: uppercase; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
   }
-  .post-icon {
-    width: 56px; height: 56px; border-radius: 10px;
-    background: #1a1a1a; display: flex; align-items: center; justify-content: center;
-    flex-shrink: 0; font-size: 22px; color: #878787;
+  @media (max-width: 900px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
   }
-  .post-cat { font-size: 11px; color: #5dcaa5; font-weight: 600; }
-  .post-title { font-size: 15px; font-weight: 600; margin: 4px 0; color: #fff; }
-  .post-desc { font-size: 13px; color: #b3b3b3; margin: 0; }
+  @media (max-width: 560px) {
+    .grid { grid-template-columns: 1fr; }
+    h1 { font-size: 26px; }
+  }
   .cta {
-    background: #161616;
-    border: 1px solid #2a2a2a;
-    border-radius: 12px;
-    padding: 16px;
-    margin-top: 24px;
+    background: #fff;
+    border: 1px solid #ebebe6;
+    border-radius: 14px;
+    padding: 20px 24px;
+    margin-top: 36px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 12px;
+    gap: 16px;
+    flex-wrap: wrap;
   }
-  .cta-title { font-size: 14px; font-weight: 600; margin: 0 0 3px; }
-  .cta-sub { font-size: 13px; color: #b3b3b3; margin: 0; }
+  .cta-title { font-size: 16px; font-weight: 700; margin: 0 0 3px; }
+  .cta-sub { font-size: 14px; color: #666; margin: 0; }
   .cta-btn {
-    background: #1d9e75; color: #fff; padding: 9px 16px; border-radius: 8px;
-    font-size: 13px; text-decoration: none; white-space: nowrap;
+    background: #1d9e75; color: #fff; padding: 11px 20px; border-radius: 8px;
+    font-size: 14px; font-weight: 600; text-decoration: none; white-space: nowrap;
   }
 </style>

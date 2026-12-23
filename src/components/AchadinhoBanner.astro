@@ -21,41 +21,42 @@ const { nome, preco, link, icone = 'ti-shopping-bag' } = Astro.props;
 
 <style>
   .achadinho-banner {
-    background: #161616;
-    border: 1px solid #2a2a2a;
+    background: #fdf7ec;
+    border: 1px solid #f0dfb8;
     border-radius: 12px;
-    padding: 14px;
+    padding: 16px;
     display: flex;
     gap: 14px;
     align-items: center;
-    margin: 24px 0;
+    margin: 26px 0;
   }
   .icon-box {
     width: 56px;
     height: 56px;
     border-radius: 8px;
-    background: #202020;
+    background: #faeeda;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
     font-size: 24px;
-    color: #878787;
+    color: #854f0b;
   }
   .info { flex: 1; min-width: 0; }
-  .label { font-size: 11px; color: #878787; margin: 0 0 2px; }
-  .nome { font-size: 14px; font-weight: 600; margin: 0 0 2px; color: #fff; }
-  .preco { font-size: 13px; color: #b3b3b3; margin: 0; }
+  .label { font-size: 11px; color: #a07525; margin: 0 0 2px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.3px; }
+  .nome { font-size: 14px; font-weight: 700; margin: 0 0 2px; color: #412402; }
+  .preco { font-size: 13px; color: #633806; margin: 0; }
   .btn-oferta {
-    background: transparent;
-    border: 1px solid #444;
-    padding: 7px 12px;
+    background: #ef9f27;
+    border: none;
+    padding: 9px 14px;
     border-radius: 8px;
     font-size: 13px;
+    font-weight: 600;
     white-space: nowrap;
-    color: #fff;
+    color: #412402;
     text-decoration: none;
     flex-shrink: 0;
   }
-  .btn-oferta:hover { border-color: #666; }
+  .btn-oferta:hover { background: #ba7517; color: #fff; }
 </style>
