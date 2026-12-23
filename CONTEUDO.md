@@ -1,0 +1,46 @@
+# Calendário editorial — Fit em Conta
+
+Meta: 20 artigos no total (3 já publicados + 17 novos), 1 por dia.
+Foco maior em Alimentação/Emagrecimento, mantendo Treinos e Suplementos como apoio.
+
+## Já publicados
+- [x] Treinos — Treino de pernas em casa: 6 exercícios sem equipamento
+- [x] Alimentação — Café da manhã com proteína (barato e rápido)
+- [x] Suplementos — Creatina vale a pena?
+
+## Fila (1 por dia, nesta ordem)
+
+### Alimentação / Emagrecimento (8 artigos)
+1. [ ] Déficit calórico explicado sem enrolação: o que realmente emagrece
+2. [ ] Como montar um prato fitness gastando pouco (feira vs mercado)
+3. [ ] Marmita da semana: monte 5 almoços por menos de R$ 15 cada
+4. [ ] Lanche da tarde que não sabota a dieta (opções doces e salgadas)
+5. [ ] Jantar leve pra quem treina à noite
+6. [ ] Erros de dieta que travam o emagrecimento (e como corrigir)
+7. [ ] Low carb funciona? O que a ciência diz sem modismo
+8. [ ] Como ler rótulo de alimento em 30 segundos (açúcar, sódio, gordura trans)
+
+### Treinos (5 artigos)
+9. [ ] Treino de braço e costas em casa (sem halteres pesados)
+10. [ ] Treino full-body em 20 minutos pra quem não tem tempo
+11. [ ] Como treinar abdômen sem dor nas costas
+12. [ ] Alongamento pós-treino: 5 movimentos pra não ficar travado
+13. [ ] Treino de academia para iniciantes: ficha de 3x na semana
+
+### Suplementos (4 artigos)
+14. [ ] Whey protein: qual tipo escolher e quanto tomar por dia
+15. [ ] Vale a pena tomar multivitamínico? Guia direto
+16. [ ] Cafeína/pré-treino: dose segura e quando evitar
+17. [ ] Colágeno: o que ele realmente faz (e o que é mito)
+
+## Padrão de cada artigo
+- Frontmatter: title, description, pubDate, categoria, image (opcional — revisar depois), achadinho/achadinho2 (afiliado natural ao tema), tags
+- Corpo: 400-700 palavras, linguagem direta, sem jargão, foco em quem tem pouco tempo/dinheiro
+- Sem CTA cruzado pra Calculadora/Quiz por enquanto (decisão do Rodrigo em 23/12)
+- 1 imagem de capa quando possível (gerar ou reusar estilo das já existentes)
+
+## Processo diário
+1. Escrever o artigo seguindo a ordem da fila acima
+2. Marcar o item como feito aqui neste arquivo
+3. Build local (`npm run build`) pra validar
+4. Commit + push (Netlify publica sozinho)
