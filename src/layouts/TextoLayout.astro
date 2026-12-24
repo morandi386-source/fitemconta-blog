@@ -1,0 +1,23 @@
+---
+import BaseLayout from './BaseLayout.astro';
+interface Props { title: string; description: string; atualizado: string }
+const { title, description, atualizado } = Astro.props;
+---
+<BaseLayout title={title} description={description}>
+  <article class="texto">
+    <h1>{title}</h1>
+    <p class="data">Atualizado em {atualizado}</p>
+    <slot />
+  </article>
+</BaseLayout>
+
+<style>
+  .texto { max-width: 720px; box-sizing: border-box; margin: 24px auto 0; background: #fff; border: 1px solid #ebebe6; border-radius: 16px; padding: 36px 40px 40px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; color: #1a1a1a; }
+  .data { font-size: 14px; color: #6b6b6b; margin: 0 0 26px; }
+  .texto :global(h2) { font-size: 20px; margin: 32px 0 10px; color: #0f6e56; }
+  .texto :global(p), .texto :global(li) { font-size: 16px; color: #2b2b2b; margin: 0 0 12px; }
+  .texto :global(ul) { padding-left: 22px; margin: 0 0 16px; }
+  .texto :global(li) { margin-bottom: 8px; }
+  @media (max-width: 640px) { .texto { padding: 24px 20px 28px; border-radius: 12px; } h1 { font-size: 27px; } }
+</style>

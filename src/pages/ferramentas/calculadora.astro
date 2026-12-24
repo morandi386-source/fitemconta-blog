@@ -167,7 +167,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     document.getElementById('resultBox')!.scrollIntoView({ behavior: 'smooth', block: 'center' });
 
     try {
-      localStorage.setItem('fitemconta_macros', JSON.stringify({ peso, alturaCm, idade, sexo, fator, calAlvo, prot, carb, gord }));
+      localStorage.removeItem('fitemconta_macros');
     } catch (e) {}
   });
 </script>

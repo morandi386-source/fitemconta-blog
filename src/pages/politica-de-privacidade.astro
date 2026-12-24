@@ -1,0 +1,74 @@
+---
+import TextoLayout from '../layouts/TextoLayout.astro';
+---
+<TextoLayout title="Política de Privacidade" description="Quais dados o Fit em Conta usa, para que servem e como apagar." atualizado="24 de dezembro de 2026">
+  <p>Esta página explica quais dados são usados quando você visita o Fit em Conta, para que servem e o que você pode fazer. Ela segue a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).</p>
+
+  <h2>Resumo</h2>
+  <ul>
+    <li>O site não tem cadastro, senha, comentários nem formulário de contato.</li>
+    <li>O que você digita na calculadora não é enviado para nós.</li>
+    <li>As respostas do quiz ficam só no seu navegador, e você pode apagá-las.</li>
+    <li>Não vendemos dados.</li>
+    <li>Alguns links levam a lojas e redes sociais, que têm regras próprias.</li>
+  </ul>
+
+  <h2>Calculadora</h2>
+  <p>Peso, altura, idade e sexo são usados apenas para fazer a conta, dentro do seu próprio aparelho. Esses números não são enviados nem guardados pelo site.</p>
+
+  <h2>Quiz de objetivo</h2>
+  <p>As respostas do quiz ficam guardadas no seu navegador, em um recurso chamado armazenamento local. Elas servem para a calculadora mostrar um resultado de acordo com o objetivo que você escolheu. Nós não temos acesso a elas.</p>
+  <p>Para apagar, use o botão abaixo ou limpe os dados do site nas configurações do navegador.</p>
+  <p><button type="button" id="apagar">Apagar minhas respostas do quiz</button> <span id="aviso" role="status"></span></p>
+
+  <h2>Dados técnicos da visita</h2>
+  <p>Como em qualquer site, o seu navegador informa dados técnicos para que a página abra: endereço IP, tipo de aparelho e navegador, data, hora e página visitada. Quem recebe esses dados são as empresas que fazem o site funcionar:</p>
+  <ul>
+    <li><strong>Netlify:</strong> hospeda o site</li>
+    <li><strong>Google Fonts e jsDelivr:</strong> fornecem as letras e os ícones</li>
+    <li><strong>Pexels, Mercado Livre e Amazon CloudFront:</strong> fornecem algumas das imagens</li>
+  </ul>
+  <p>Essas empresas podem guardar os dados em outros países e seguem as próprias políticas de privacidade. Usamos esses serviços para que o site abra, funcione e fique protegido, com base no legítimo interesse previsto na LGPD.</p>
+
+  <h2>Links de afiliado</h2>
+  <p>Os quadros "Achadinho relacionado" têm links de afiliado do Mercado Livre. Ao clicar, você sai do Fit em Conta, e a loja pode usar cookies para saber que a visita veio daqui. Se houver compra, podemos receber uma comissão.</p>
+  <p>Não recebemos seu nome, endereço nem dados de pagamento. A compra é feita diretamente com a loja.</p>
+
+  <h2>WhatsApp e Pinterest</h2>
+  <p>Os botões que levam ao canal do WhatsApp e ao Pinterest abrem esses serviços. A partir daí, valem as políticas de cada um.</p>
+
+  <h2>Cookies e anúncios</h2>
+  <p>Hoje o Fit em Conta não grava cookies próprios, não usa ferramenta de análise de visitas e não exibe anúncios de redes de publicidade.</p>
+  <p>Se passarmos a usar anúncios ou estatísticas de acesso, esta página será atualizada antes, com o nome do serviço, os cookies usados e como recusar.</p>
+
+  <h2>Seus direitos</h2>
+  <p>A LGPD garante o direito de saber se tratamos dados seus, pedir acesso, correção ou exclusão, e se opor ao uso. Como não temos cadastro, na maior parte dos casos não conseguimos ligar uma visita a uma pessoa. Mesmo assim, responderemos ao seu pedido.</p>
+  <p>Você também pode falar com a Autoridade Nacional de Proteção de Dados (ANPD), em <a href="https://www.gov.br/anpd" target="_blank" rel="noopener">gov.br/anpd</a>.</p>
+
+  <h2>Menores de idade</h2>
+  <p>O conteúdo é feito para adultos. Não pedimos dados de crianças e adolescentes. Menores de 18 anos devem usar o site com a orientação de um responsável.</p>
+
+  <h2>Contato</h2>
+  <p>Para dúvidas ou pedidos sobre privacidade, envie uma mensagem pelo <a href="https://pin.it/2UrZvptC9" target="_blank" rel="noopener">perfil do Fit em Conta no Pinterest</a>.</p>
+
+  <h2>Mudanças nesta política</h2>
+  <p>Quando algo mudar, o texto e a data no início da página serão atualizados.</p>
+</TextoLayout>
+
+<script>
+  document.getElementById('apagar')?.addEventListener('click', () => {
+    let texto = 'Pronto, respostas apagadas.';
+    try {
+      ['fitemconta_objetivo', 'fitemconta_quiz', 'fitemconta_macros'].forEach((k) => localStorage.removeItem(k));
+    } catch (e) {
+      texto = 'Seu navegador bloqueou a ação. Apague os dados do site nas configurações.';
+    }
+    document.getElementById('aviso')!.textContent = texto;
+  });
+</script>
+
+<style>
+  button { font: inherit; font-weight: 600; color: #0f6e56; background: #fff; border: 2px solid #1d9e75; border-radius: 9px; padding: 10px 18px; cursor: pointer; }
+  button:hover { background: #1d9e75; color: #fff; }
+  #aviso { margin-left: 10px; color: #0f6e56; font-weight: 600; }
+</style>
