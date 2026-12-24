@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://fitemconta.com',
+  // Trocar quando o domínio próprio for comprado
+  site: 'https://fitemconta-blog.netlify.app',
   integrations: [sitemap()],
 });

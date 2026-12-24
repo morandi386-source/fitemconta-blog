@@ -1,41 +1,33 @@
 # Calendário editorial — Fit em Conta
 
-Meta: 20 artigos no total (3 já publicados + 17 novos), 1 por dia.
-Foco maior em Alimentação/Emagrecimento, mantendo Treinos e Suplementos como apoio.
+Frequência: segunda (alimentação), quarta (treino), sexta (suplemento). Publicação automática por volta das 7h.
 
-## Já publicados
-- [x] Treinos — Treino de pernas em casa: 6 exercícios sem equipamento
-- [x] Alimentação — Café da manhã com proteína (barato e rápido)
-- [x] Suplementos — Creatina vale a pena?
+## Já publicados (6)
+Treino de pernas · Café da manhã com proteína · Creatina · Déficit calórico · Prato fitness · Marmita da semana
 
-## Fila (1 por dia, nesta ordem)
+## Fila (14)
+Título provisório | pergunta para o Rodrigo (a frase dele entra no post)
 
-### Alimentação / Emagrecimento (8 artigos)
-1. [x] Déficit calórico explicado sem enrolação: o que realmente emagrece
-2. [x] Como montar um prato fitness gastando pouco (feira vs mercado)
-3. [x] Marmita da semana: como preparar 5 almoços de uma vez (sem preço no título: varia por cidade)
-4. [ ] Lanche da tarde que não sabota a dieta (opções doces e salgadas)
-5. [ ] Jantar leve pra quem treina à noite
-6. [ ] Erros de dieta que travam o emagrecimento (e como corrigir)
-7. [ ] Low carb funciona? O que a ciência diz sem modismo
-8. [ ] Como ler rótulo de alimento em 30 segundos (açúcar, sódio, gordura trans)
-
-### Treinos (5 artigos)
-9. [ ] Treino de braço e costas em casa (sem halteres pesados)
-10. [ ] Treino full-body em 20 minutos pra quem não tem tempo
-11. [ ] Como treinar abdômen sem dor nas costas
-12. [ ] Alongamento pós-treino: 5 movimentos pra não ficar travado
-13. [ ] Treino de academia para iniciantes: ficha de 3x na semana
-
-### Suplementos (4 artigos)
-14. [ ] Whey protein: qual tipo escolher e quanto tomar por dia
-15. [ ] Vale a pena tomar multivitamínico? Guia direto
-16. [ ] Cafeína/pré-treino: dose segura e quando evitar
-17. [ ] Colágeno: o que ele realmente faz (e o que é mito)
+| Data | Post | Pergunta | Status |
+|---|---|---|---|
+| seg 28/12 | Lanche da tarde: opções doces e salgadas | O que você come quando bate fome no meio da tarde? | a escrever |
+| qua 30/12 | Treino de braço e costas em casa | Já comprou algo para treinar em casa? Usou? | a escrever |
+| sex 01/01 | Whey protein: tipos e quanto tomar | Já tomou whey? O que achou do gosto e do preço? | a escrever |
+| seg 04/01 | Jantar leve para quem treina à noite | O que tem no jantar da sua casa em dia de semana? | a escrever |
+| qua 06/01 | Treino de corpo todo em 20 minutos | Em que horário do dia você conseguiria 20 minutos? | a escrever |
+| sex 08/01 | Multivitamínico: quem precisa | Já tomou vitamina por conta própria? Por quê? | a escrever |
+| seg 11/01 | Dieta: o que costuma dificultar e como ajustar | Já tentou mudar a alimentação? O que foi mais difícil? | a escrever |
+| qua 13/01 | Abdômen: exercícios com mais conforto para a coluna | Sente dor nas costas por ficar sentado? | a escrever |
+| sex 15/01 | Cafeína e pré-treino: dose segura e quando evitar | Quantos cafés você toma por dia? | a escrever |
+| seg 18/01 | Low carb: o que as pesquisas mostram | Conhece alguém que cortou pão e arroz? Como foi? | a escrever |
+| qua 20/01 | Alongamento pós-treino: 5 movimentos | Onde você sente o corpo mais travado? | a escrever |
+| sex 22/01 | Colágeno: o que ele faz | Alguém da sua família toma colágeno? | a escrever |
+| seg 25/01 | Como ler rótulo de alimento | Você olha o rótulo no mercado? O que procura? | a escrever |
+| qua 27/01 | Academia para iniciantes: 3x na semana | Como foi sua primeira vez em uma academia? | a escrever |
 
 ## Padrão de cada artigo
 - Frontmatter: title, description, pubDate, categoria, image (opcional — revisar depois), achadinho/achadinho2 (afiliado natural ao tema), tags
-- Corpo: 400-700 palavras, linguagem direta, sem jargão, foco em quem tem pouco tempo/dinheiro
+- Corpo: 400-700 palavras, linguagem direta, sem jargão, foco em quem tem pouco tempo e dinheiro
 - Sem CTA cruzado pra Calculadora/Quiz por enquanto (decisão do Rodrigo em 23/12)
 - 1 imagem de capa quando possível (gerar ou reusar estilo das já existentes)
 
@@ -85,8 +77,9 @@ Fotos: conjunto https://http2.mlstatic.com/D_NQ_NP_700933-MLB102317230236_122025
 
 Não usar: relógio GPS (https://meli.la/1F76owo), anúncio pausado em 24/12.
 
-## Processo diário
-1. Escrever o artigo seguindo a ordem da fila acima
-2. Marcar o item como feito aqui neste arquivo
-3. Build local (`npm run build`) pra validar
-4. Commit + push (Netlify publica sozinho)
+## Processo semanal
+1. Perguntar ao Rodrigo a frase dele para os 3 posts do lote. Sem resposta, o post sai sem frase; nunca inventar experiência
+2. Escrever os 3 posts com foto (Pexels) e achadinho
+3. Rodrigo lê e aprova. Só depois da aprovação o post vai para o repositório, com pubDate no dia marcado
+4. O GitHub publica sozinho no dia (.github/workflows/publicar.yml). Post com data futura não aparece no site
+5. Preparar 2 ou 3 pins por post

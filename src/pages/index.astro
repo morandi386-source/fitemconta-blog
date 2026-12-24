@@ -2,15 +2,9 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
 import Sidebar from '../components/Sidebar.astro';
-import { getCollection } from 'astro:content';
+import { getPosts } from '../lib/posts';
 
-const treinos = (await getCollection('treinos'));
-const alimentacao = (await getCollection('alimentacao'));
-const suplementos = (await getCollection('suplementos'));
-
-const allPosts = [...treinos, ...alimentacao, ...suplementos].sort(
-  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
-);
+const allPosts = await getPosts('treinos', 'alimentacao', 'suplementos');
 
 const HERO_IMG = "https://d8j0ntlcm91z4.cloudfront.net/user_3HyibEUcOxFINCyibJvVlUIYGK7/hf_20261223_204219_52770ef5-0a20-48e8-a670-17506f8d6dee.png";
 ---

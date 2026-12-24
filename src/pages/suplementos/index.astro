@@ -1,11 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
-import { getCollection } from 'astro:content';
+import { getPosts } from '../../lib/posts';
 
-const posts = (await getCollection('suplementos')).sort(
-  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
-);
+const posts = await getPosts('suplementos');
 ---
 <BaseLayout title="Suplementos" description="O que vale a pena e o que é mito entre os suplementos mais comuns.">
   <p class="eyebrow">Categoria</p>

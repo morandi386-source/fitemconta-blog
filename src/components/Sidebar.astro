@@ -1,18 +1,13 @@
 ---
-import { getCollection } from 'astro:content';
+import { getPosts } from '../lib/posts';
 
 interface Props {
   excludeSlug?: string;
 }
 const { excludeSlug } = Astro.props;
 
-const treinos = await getCollection('treinos');
-const alimentacao = await getCollection('alimentacao');
-const suplementos = await getCollection('suplementos');
-
-const allPosts = [...treinos, ...alimentacao, ...suplementos]
+const allPosts = (await getPosts('treinos', 'alimentacao', 'suplementos'))
   .filter((p) => `${p.collection}/${p.slug}` !== excludeSlug)
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
   .slice(0, 5);
 
 const catIcons: Record<string, string> = {

@@ -1,11 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
-import { getCollection } from 'astro:content';
+import { getPosts } from '../../lib/posts';
 
-const posts = (await getCollection('alimentacao')).sort(
-  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
-);
+const posts = await getPosts('alimentacao');
 ---
 <BaseLayout title="Alimentação" description="Receitas e refeições simples, baratas e com proteína.">
   <p class="eyebrow">Categoria</p>

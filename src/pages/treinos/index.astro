@@ -1,11 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
-import { getCollection } from 'astro:content';
+import { getPosts } from '../../lib/posts';
 
-const posts = (await getCollection('treinos')).sort(
-  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
-);
+const posts = await getPosts('treinos');
 ---
 <BaseLayout title="Treinos" description="Treinos em casa sem equipamento, por grupo muscular.">
   <p class="eyebrow">Categoria</p>
