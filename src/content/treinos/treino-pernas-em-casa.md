@@ -28,6 +28,12 @@ Este treino usa só o peso do corpo e trabalha coxas, glúteos e panturrilhas. L
 5. **Elevação de panturrilha:** 4 séries x 20 repetições
 6. **Agachamento com salto:** 3 séries x 12 repetições
 
+## Veja como fazer o agachamento
+
+O vídeo mostra o movimento de frente e de lado, e os músculos que trabalham.
+
+<video class="exercicio" controls muted playsinline preload="none" width="720" height="1280" poster="/video/agachamento.jpg" aria-label="Animação do agachamento: pés na largura dos ombros, quadril para trás, costas retas e calcanhares no chão"><source src="/video/agachamento.mp4" type="video/mp4"></video>
+
 ## Como organizar o treino
 
 Complete todas as séries de um exercício antes de passar para o próximo, com 30 a 45 segundos de descanso entre elas. Se está começando, faça 2 séries de cada e aumente aos poucos.
