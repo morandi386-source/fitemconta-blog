@@ -74,9 +74,14 @@ Peso é assunto sensível, com o mesmo cuidado de temas como raça e orientaçã
 | Tapete de yoga EVA | https://meli.la/1vN8zcE | treino de pernas, alongamento, abdômen |
 | Kit 5 elásticos | https://meli.la/2XLRdnr | braço e costas, full-body |
 | Halteres ajustáveis 15 kg | https://meli.la/1Z7pEMB | braço e costas, academia |
+| Kit 4 camisetas dry-fit Sandrini | https://meli.la/1t2RThX | full-body, academia |
+| Conjunto feminino legging e top | https://meli.la/1JJiQYK | full-body, abdômen, alongamento |
 | Tênis de corrida Fila | https://meli.la/1XpCm7z | livre |
 | Tênis Olympikus feminino | https://meli.la/2X9cDzj | livre |
 | Tênis Olympikus masculino | https://meli.la/2WBNGuv | livre |
+
+Fotos: camisetas https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-O-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada.webp
+Fotos: conjunto https://http2.mlstatic.com/D_NQ_NP_700933-MLB102317230236_122025-O-conjunto-academia-feminino-legging-e-top-zero-transparncia.webp
 
 Não usar: relógio GPS (https://meli.la/1F76owo), anúncio pausado em 24/12.
 
