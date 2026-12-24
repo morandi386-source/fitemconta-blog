@@ -4,11 +4,6 @@ description: "O que é déficit calórico, como funciona e por que o resultado m
 pubDate: 2026-12-24
 categoria: "alimentacao"
 image: "https://images.pexels.com/photos/5622211/pexels-photo-5622211.jpeg?auto=compress&cs=tinysrgb&w=1200"
-achadinho:
-  nome: "Balança digital de cozinha"
-  preco: "R$ 29,90"
-  link: "https://meli.la/exemplo-balanca-cozinha"
-  icone: "ti-scale"
 tags: ["alimentacao", "emagrecimento", "deficit-calorico"]
 ---
 

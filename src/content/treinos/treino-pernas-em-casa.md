@@ -5,15 +5,15 @@ pubDate: 2026-12-23
 categoria: "treinos"
 image: "/img/treino-pernas.jpg"
 achadinho:
-  nome: "Caneleira de peso ajustável"
-  preco: "R$ 34,90"
-  link: "https://meli.la/exemplo-caneleira"
-  icone: "ti-shoe"
-achadinho2:
-  nome: "Tapete de yoga EVA 170x55"
-  preco: "R$ 42,00"
-  link: "https://meli.la/exemplo-tapete"
+  nome: "Tapete de yoga EVA 170x55 cm, com alça"
+  link: "https://meli.la/1vN8zcE"
+  imagem: "/img/achados/tapete.jpg"
   icone: "ti-stretching"
+achadinho2:
+  nome: "Kit com 5 elásticos de treino, intensidades diferentes"
+  link: "https://meli.la/2XLRdnr"
+  imagem: "/img/achados/faixa_elastica.jpg"
+  icone: "ti-barbell"
 tags: ["treino", "pernas", "casa"]
 ---
 

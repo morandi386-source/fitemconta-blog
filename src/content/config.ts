@@ -9,16 +9,18 @@ const postSchema = z.object({
   achadinho: z
     .object({
       nome: z.string(),
-      preco: z.string(),
-      link: z.string().url(),
+      imagem: z.string().optional(),
+      // Bloqueia links de exemplo: o site nem compila com eles
+      link: z.string().url().refine((l) => !l.includes('exemplo'), 'Use o link de afiliado real'),
       icone: z.string().default('ti-shopping-bag'),
     })
     .optional(),
   achadinho2: z
     .object({
       nome: z.string(),
-      preco: z.string(),
-      link: z.string().url(),
+      imagem: z.string().optional(),
+      // Bloqueia links de exemplo: o site nem compila com eles
+      link: z.string().url().refine((l) => !l.includes('exemplo'), 'Use o link de afiliado real'),
       icone: z.string().default('ti-shopping-bag'),
     })
     .optional(),

@@ -61,6 +61,12 @@ Peso é assunto sensível, com o mesmo cuidado de temas como raça e orientaçã
 - Incluir um detalhe prático de quem faz (medida, tempo, erro comum)
 - Sem emojis em sequência nem frases soltas de suspense
 
+## Achadinhos
+- Só links de afiliado reais (perfil FIT em CONTA, Mercado Livre). Nunca link de exemplo
+- Com foto do produto e sem preço fixo, porque o preço muda
+- Produto ligado ao assunto do post. Sem produto adequado, o post sai sem achadinho
+- Faltam links: balança de cozinha (déficit calórico), caneleira de peso (treino de pernas), potes de marmita
+
 ## Processo diário
 1. Escrever o artigo seguindo a ordem da fila acima
 2. Marcar o item como feito aqui neste arquivo
