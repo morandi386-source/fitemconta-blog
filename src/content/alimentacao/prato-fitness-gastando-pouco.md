@@ -3,6 +3,7 @@ title: "Como montar um prato fitness gastando pouco: feira ou mercado?"
 description: "A divisão simples do prato, as proteínas que mais rendem e o que vale comprar na feira ou no mercado."
 pubDate: 2026-12-24
 categoria: "alimentacao"
+image: "https://images.pexels.com/photos/34472662/pexels-photo-34472662.jpeg?auto=compress&cs=tinysrgb&w=1200"
 tags: ["alimentacao", "economia", "marmita"]
 ---
 

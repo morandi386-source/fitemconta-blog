@@ -3,6 +3,7 @@ title: "Déficit calórico explicado sem enrolação: o que realmente emagrece"
 description: "Entenda de forma simples o que é déficit calórico, por que é a base de todo emagrecimento e como aplicar isso sem passar fome."
 pubDate: 2026-12-24
 categoria: "alimentacao"
+image: "https://images.pexels.com/photos/5622211/pexels-photo-5622211.jpeg?auto=compress&cs=tinysrgb&w=1200"
 achadinho:
   nome: "Balança digital de cozinha"
   preco: "R$ 29,90"
