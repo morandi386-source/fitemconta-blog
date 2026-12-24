@@ -22,6 +22,7 @@ const HERO_IMG = "https://d8j0ntlcm91z4.cloudfront.net/user_3HyibEUcOxFINCyibJvV
   </div>
 
   <div class="page-grid">
+    <Sidebar />
     <section class="feed">
       <p class="feed-label">Últimas publicações</p>
       <div class="grid">
@@ -37,7 +38,6 @@ const HERO_IMG = "https://d8j0ntlcm91z4.cloudfront.net/user_3HyibEUcOxFINCyibJvV
         ))}
       </div>
     </section>
-    <Sidebar />
   </div>
 
   <div class="cta">
@@ -77,26 +77,26 @@ const HERO_IMG = "https://d8j0ntlcm91z4.cloudfront.net/user_3HyibEUcOxFINCyibJvV
   }
   .page-grid {
     display: grid;
-    grid-template-columns: 1fr 300px;
-    gap: 32px;
+    grid-template-columns: 340px 1fr;
+    gap: 40px;
     align-items: start;
-    margin-bottom: 36px;
+    margin-bottom: 40px;
   }
   @media (max-width: 900px) {
     .page-grid { grid-template-columns: 1fr; }
   }
   .feed-label {
-    font-size: 13px;
+    font-size: 16px;
     font-weight: 700;
     color: #767676;
     text-transform: uppercase;
     letter-spacing: 0.6px;
-    margin: 0 0 18px;
+    margin: 0 0 22px;
   }
   .grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
+    gap: 28px;
   }
   @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
   .cta {
