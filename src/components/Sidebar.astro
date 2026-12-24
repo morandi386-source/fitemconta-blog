@@ -1,0 +1,106 @@
+---
+import { getCollection } from 'astro:content';
+
+interface Props {
+  excludeSlug?: string;
+}
+const { excludeSlug } = Astro.props;
+
+const treinos = await getCollection('treinos');
+const alimentacao = await getCollection('alimentacao');
+const suplementos = await getCollection('suplementos');
+
+const allPosts = [...treinos, ...alimentacao, ...suplementos]
+  .filter((p) => `${p.collection}/${p.slug}` !== excludeSlug)
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .slice(0, 5);
+
+const socialLinks = [
+  { href: 'https://instagram.com/fitemconta', icon: 'ti-brand-instagram', bg: '#111' },
+  { href: 'https://facebook.com/fitemconta', icon: 'ti-brand-facebook', bg: '#1877f2' },
+  { href: 'https://youtube.com/@fitemconta', icon: 'ti-brand-youtube', bg: '#ff0000' },
+  { href: 'https://tiktok.com/@fitemconta', icon: 'ti-brand-tiktok', bg: '#444' },
+  { href: 'https://pinterest.com/fitemconta', icon: 'ti-brand-pinterest', bg: '#e60023' },
+];
+---
+<aside class="sidebar">
+  <div class="social-row">
+    {socialLinks.map((s) => (
+      <a href={s.href} target="_blank" rel="noopener" style={`background:${s.bg}`} aria-label="Rede social">
+        <i class={`ti ${s.icon}`} aria-hidden="true"></i>
+      </a>
+    ))}
+  </div>
+
+  <div class="recent-box">
+    <h2>Últimos posts</h2>
+    <ul>
+      {allPosts.map((post) => (
+        <li>
+          <a href={`/${post.collection}/${post.slug}`}>
+            {post.data.image && <img src={post.data.image} alt={post.data.title} loading="lazy" />}
+            <span>{post.data.title}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</aside>
+
+<style>
+  .sidebar { display: flex; flex-direction: column; gap: 20px; }
+  .social-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .social-row a {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 19px;
+  }
+  .recent-box {
+    background: #f5f7f6;
+    border-radius: 14px;
+    padding: 22px 20px;
+  }
+  .recent-box h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 20px;
+    margin: 0 0 16px;
+    color: #161616;
+  }
+  .recent-box ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .recent-box li a {
+    display: flex;
+    gap: 12px;
+    text-decoration: none;
+    align-items: flex-start;
+  }
+  .recent-box img {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+  }
+  .recent-box span {
+    font-size: 14px;
+    color: #0f6e56;
+    line-height: 1.4;
+    font-weight: 500;
+  }
+  .recent-box li a:hover span { text-decoration: underline; }
+</style>

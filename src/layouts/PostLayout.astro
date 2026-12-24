@@ -1,9 +1,11 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 import AchadinhoBanner from '../components/AchadinhoBanner.astro';
+import Sidebar from '../components/Sidebar.astro';
 
-const { frontmatter } = Astro.props;
+const { frontmatter, slug } = Astro.props;
 const { title, description, pubDate, categoria, achadinho, achadinho2, tags, image } = frontmatter;
+const currentSlug = slug ? `${categoria}/${slug}` : undefined;
 
 const categoriaLabel: Record<string, string> = {
   treinos: 'Treinos',
@@ -22,42 +24,54 @@ const dataFormatada = new Date(pubDate).toLocaleDateString('pt-BR', {
 });
 ---
 <BaseLayout title={title} description={description}>
-  {image && <img class="cover" src={image} alt={title} />}
-  <div class="article-wrap">
-    <p class="eyebrow" style={`color:${color}`}>{categoriaLabel[categoria] ?? categoria}</p>
-    <h1>{title}</h1>
-    <p class="meta">Publicado em {dataFormatada}</p>
+  <div class="page-grid">
+    <div class="main-col">
+      {image && <img class="cover" src={image} alt={title} />}
+      <div class="article-wrap">
+        <p class="eyebrow" style={`color:${color}`}>{categoriaLabel[categoria] ?? categoria}</p>
+        <h1>{title}</h1>
+        <p class="meta">Publicado em {dataFormatada}</p>
 
-    {achadinho && <AchadinhoBanner {...achadinho} />}
+        {achadinho && <AchadinhoBanner {...achadinho} />}
 
-    <article class="prose">
-      <slot />
-    </article>
+        <article class="prose">
+          <slot />
+        </article>
 
-    {achadinho2 && <AchadinhoBanner {...achadinho2} />}
+        {achadinho2 && <AchadinhoBanner {...achadinho2} />}
 
-    {tags?.length > 0 && (
-      <div class="tags">
-        {tags.map((t: string) => <span>#{t}</span>)}
+        {tags?.length > 0 && (
+          <div class="tags">
+            {tags.map((t: string) => <span>#{t}</span>)}
+          </div>
+        )}
       </div>
-    )}
+    </div>
+    <Sidebar excludeSlug={currentSlug} />
   </div>
 </BaseLayout>
 
 <style>
+  .page-grid {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 32px;
+    align-items: start;
+    margin-top: 24px;
+  }
+  .main-col { min-width: 0; }
+  @media (max-width: 900px) {
+    .page-grid { grid-template-columns: 1fr; }
+  }
   .cover {
     display: block;
     width: 100%;
-    max-width: 720px;
-    margin: 0 auto;
     aspect-ratio: 16/9;
     object-fit: cover;
     border-radius: 16px;
-    margin-top: 24px;
   }
   .article-wrap {
-    max-width: 720px;
-    margin: 24px auto 0;
+    margin-top: 24px;
     background: #fff;
     border: 1px solid #ebebe6;
     border-radius: 16px;
