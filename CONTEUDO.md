@@ -10,9 +10,9 @@ Título provisório | pergunta para o Rodrigo (a frase dele entra no post)
 
 | Data | Post | Pergunta | Status |
 |---|---|---|---|
-| seg 28/12 | Lanche da tarde: opções doces e salgadas | O que você come quando bate fome no meio da tarde? | a escrever |
-| qua 30/12 | Treino de braço e costas em casa | Já comprou algo para treinar em casa? Usou? | a escrever |
-| sex 01/01 | Whey protein: tipos e quanto tomar | Já tomou whey? O que achou do gosto e do preço? | a escrever |
+| seg 28/12 | Lanche da tarde: opções doces e salgadas | O que você come quando bate fome no meio da tarde? | agendado |
+| qua 30/12 | Treino de braço e costas em casa | Já comprou algo para treinar em casa? Usou? | agendado |
+| sex 01/01 | Whey protein: tipos e quanto tomar | Já tomou whey? O que achou do gosto e do preço? | agendado |
 | seg 04/01 | Jantar leve para quem treina à noite | O que tem no jantar da sua casa em dia de semana? | a escrever |
 | qua 06/01 | Treino de corpo todo em 20 minutos | Em que horário do dia você conseguiria 20 minutos? | a escrever |
 | sex 08/01 | Multivitamínico: quem precisa | Já tomou vitamina por conta própria? Por quê? | a escrever |
