@@ -27,7 +27,8 @@ Título provisório | pergunta para o Rodrigo (a frase dele entra no post)
 
 ## Padrão de cada artigo
 - Frontmatter: title, description, pubDate, categoria, image (opcional — revisar depois), achadinho/achadinho2 (afiliado natural ao tema), tags
-- Corpo: 400-700 palavras, linguagem direta, sem jargão, foco em quem tem pouco tempo e dinheiro
+- Corpo: 800-1.100 palavras, ensinando de verdade: por que acontece, passo a passo, exemplo com números, erros comuns e como adaptar (pedido do Rodrigo em 24/12)
+- Linguagem direta, sem jargão, foco em quem tem pouco tempo e dinheiro
 - Sem CTA cruzado pra Calculadora/Quiz por enquanto (decisão do Rodrigo em 23/12)
 - 1 imagem de capa quando possível (gerar ou reusar estilo das já existentes)
 
