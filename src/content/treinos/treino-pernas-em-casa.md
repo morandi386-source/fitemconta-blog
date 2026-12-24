@@ -1,6 +1,6 @@
 ---
-title: "Treino de pernas em casa: 6 exercícios sem equipamento"
-description: "Fortaleça pernas e glúteos com agachamentos, afundos e elevação de quadril, sem equipamento."
+title: "Treino de pernas em casa: 6 exercícios sem equipamento, com vídeo"
+description: "Vídeo e passo a passo de cada exercício, erros comuns, versões mais leves e um plano de 4 semanas."
 pubDate: 2026-12-23
 categoria: "treinos"
 image: "/img/treino-pernas.jpg"
@@ -17,31 +17,167 @@ achadinho2:
 tags: ["treino", "pernas", "casa"]
 ---
 
-Este treino usa só o peso do corpo e trabalha coxas, glúteos e panturrilhas. Leva de 20 a 30 minutos e cabe na sala de casa.
+Este treino usa só o peso do corpo e trabalha coxas, glúteos e panturrilhas. Cabe na sala de casa: basta um espaço do tamanho de um tapete.
 
-## Os exercícios
+Cada exercício tem um vídeo curto, com a parte que mais trabalha em laranja, e uma versão mais leve para quem está começando.
 
-1. **Agachamento:** 4 séries x 15 repetições
-2. **Afundo:** 3 séries x 12 por perna
-3. **Elevação de quadril (hip thrust):** 4 séries x 15-20 repetições
-4. **Agachamento sumô:** 3 séries x 15 repetições
-5. **Elevação de panturrilha:** 4 séries x 20 repetições
-6. **Agachamento com salto:** 3 séries x 12 repetições
+## Antes de começar: 4 minutos de aquecimento
 
-## Veja como fazer o agachamento
+1. Marche no lugar por 1 minuto, levantando os joelhos
+2. Gire o quadril, 10 vezes para cada lado
+3. Faça 10 agachamentos curtos, sem pressa
+4. Suba e desça na ponta dos pés, 15 vezes
 
-O vídeo mostra o movimento de frente e de lado, e os músculos que trabalham.
+O aquecimento prepara as articulações e deixa o movimento mais solto. Em dias frios, faça duas vezes.
 
-<video class="exercicio" controls muted playsinline preload="none" width="720" height="1280" poster="/video/agachamento.jpg" aria-label="Animação do agachamento: pés na largura dos ombros, quadril para trás, costas retas e calcanhares no chão"><source src="/video/agachamento.mp4" type="video/mp4"></video>
+## Os 6 exercícios
+
+<div class="exercicios">
+
+<div class="ex">
+
+<video controls muted playsinline preload="none" width="640" height="800" poster="/video/agachamento.jpg" aria-label="Boneco animado agachando de frente e de lado"><source src="/video/agachamento.mp4" type="video/mp4"></video>
+
+### 1. Agachamento
+
+**4 séries de 15**
+
+1. Pés na largura dos ombros, pontas um pouco para fora
+2. Leve o quadril para trás, como se fosse sentar
+3. Desça até onde conseguir manter as costas retas
+4. Empurre o chão e suba
+
+**Erro comum:** tirar o calcanhar do chão. Se isso acontece, desça um pouco menos.
+
+**Mais leve:** coloque uma cadeira atrás, sente e levante.
+
+</div>
+
+<div class="ex">
+
+<video controls muted playsinline preload="none" width="640" height="800" poster="/video/afundo.jpg" aria-label="Boneco animado dando um passo à frente e descendo"><source src="/video/afundo.mp4" type="video/mp4"></video>
+
+### 2. Afundo
+
+**3 séries de 12 por perna**
+
+1. Dê um passo largo à frente
+2. Dobre os dois joelhos até perto de 90 graus
+3. Mantenha o tronco reto e o calcanhar da frente no chão
+4. Suba, faça todas as repetições e troque a perna
+
+**Erro comum:** dar um passo curto, que joga o joelho muito para a frente e tira o equilíbrio.
+
+**Mais leve:** apoie a mão na parede e desça só metade.
+
+</div>
+
+<div class="ex">
+
+<video controls muted playsinline preload="none" width="640" height="800" poster="/video/elevacao-de-quadril.jpg" aria-label="Boneco animado deitado de costas subindo o quadril"><source src="/video/elevacao-de-quadril.mp4" type="video/mp4"></video>
+
+### 3. Elevação de quadril
+
+**4 séries de 15 a 20**
+
+1. Deite de costas, joelhos dobrados e pés no chão
+2. Aperte os glúteos e suba o quadril
+3. Pare quando ombros, quadril e joelhos formarem uma linha
+4. Segure um segundo e desça devagar
+
+**Erro comum:** subir demais e arquear as costas. A força deve vir dos glúteos.
+
+**Mais leve:** suba só metade e faça 10 repetições.
+
+</div>
+
+<div class="ex">
+
+<video controls muted playsinline preload="none" width="640" height="800" poster="/video/agachamento-sumo.jpg" aria-label="Boneco animado agachando com os pés bem afastados"><source src="/video/agachamento-sumo.mp4" type="video/mp4"></video>
+
+### 4. Agachamento sumô
+
+**3 séries de 15**
+
+1. Afaste os pés além da largura dos ombros, pontas para fora
+2. Desça com o peito aberto
+3. Leve os joelhos na direção da ponta dos pés
+4. Suba apertando os glúteos
+
+**Erro comum:** deixar os joelhos caírem para dentro. Se acontecer, aproxime um pouco os pés.
+
+**Mais leve:** desça só até onde for confortável.
+
+</div>
+
+<div class="ex">
+
+<video controls muted playsinline preload="none" width="640" height="800" poster="/video/panturrilha.jpg" aria-label="Boneco animado subindo na ponta dos pés"><source src="/video/panturrilha.mp4" type="video/mp4"></video>
+
+### 5. Elevação de panturrilha
+
+**4 séries de 20**
+
+1. Pés na largura do quadril
+2. Suba na ponta dos pés, o mais alto que conseguir
+3. Segure um segundo
+4. Desça contando até três
+
+**Erro comum:** usar impulso e descer rápido. A descida lenta também trabalha o músculo.
+
+**Mais leve:** apoie as mãos na parede ou no encosto de uma cadeira firme.
+
+</div>
+
+<div class="ex">
+
+<video controls muted playsinline preload="none" width="640" height="800" poster="/video/agachamento-com-salto.jpg" aria-label="Boneco animado agachando, saltando e pousando com os joelhos dobrados"><source src="/video/agachamento-com-salto.mp4" type="video/mp4"></video>
+
+### 6. Agachamento com salto
+
+**3 séries de 12**
+
+1. Desça como no agachamento comum
+2. Salte com a força das pernas
+3. Caia na ponta dos pés, depois apoie o calcanhar
+4. Dobre os joelhos ao pousar e emende a próxima
+
+**Erro comum:** cair com as pernas esticadas. O pouso deve ser macio e fazer pouco barulho.
+
+**Mais leve:** troque por agachamento comum e suba rápido, sem sair do chão.
+
+</div>
+
+</div>
 
 ## Como organizar o treino
 
-Complete todas as séries de um exercício antes de passar para o próximo, com 30 a 45 segundos de descanso entre elas. Se está começando, faça 2 séries de cada e aumente aos poucos.
+Complete todas as séries de um exercício antes de passar para o próximo, com 30 a 45 segundos de descanso entre elas. O treino completo tem 21 séries e leva cerca de 40 minutos.
 
-## Adaptações
+Se esse tempo não cabe no seu dia, divida:
 
-- **Agachamento:** use uma cadeira atrás de você, sente e levante
-- **Afundo:** apoie a mão na parede ou diminua a descida
-- **Agachamento com salto:** troque pelo agachamento comum se você tem dor no joelho, está começando ou prefere evitar impacto
+- **Dia A:** agachamento, afundo e panturrilha
+- **Dia B:** elevação de quadril, agachamento sumô e panturrilha
 
-Pare se sentir dor nas articulações, tontura ou falta de ar fora do normal. Se você tem lesão ou alguma condição de saúde, fale com um médico antes de começar.
+Deixe pelo menos um dia de descanso entre dois treinos de perna.
+
+## Plano para as 4 primeiras semanas
+
+| Semana | O que fazer |
+|---|---|
+| 1 | 2 séries de cada, na versão mais leve, sem salto |
+| 2 | 2 séries de cada, na versão normal, sem salto |
+| 3 | 3 séries de cada, ainda sem salto |
+| 4 | As séries completas. Inclua o salto só se não tiver dor no joelho |
+
+Se uma semana for difícil, repita antes de avançar. Cada pessoa evolui em um ritmo.
+
+## Como saber se está na medida
+
+As três últimas repetições de cada série devem ser difíceis, mas com o movimento ainda correto. Se terminar com folga, desça mais devagar ou use uma caneleira de peso. Se o corpo começar a balançar, pare a série ali.
+
+## Quando parar
+
+Sentir a musculatura cansada, ou dolorida no dia seguinte, é comum. Pare se tiver dor aguda no joelho, no quadril ou nas costas, tontura ou falta de ar fora do normal.
+
+*Este conteúdo é informativo e não substitui a orientação de um profissional de educação física. Se você tem lesão, está grávida, tem alguma condição de saúde ou está parado há muito tempo, fale com um médico antes de começar.*

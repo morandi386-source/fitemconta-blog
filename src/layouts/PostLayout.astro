@@ -46,6 +46,34 @@ const dataFormatada = new Date(pubDate).toLocaleDateString('pt-BR', {
   </div>
 </BaseLayout>
 
+<script>
+  // Vídeos de exercício: botão de play no lugar da barra, que cobriria os pés
+  document.querySelectorAll<HTMLVideoElement>('.ex video').forEach((v) => {
+    const nome = v.closest('.ex')?.querySelector('h3')?.textContent ?? 'exercício';
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'play';
+    const caixa = document.createElement('div');
+    caixa.className = 'video-caixa';
+    v.before(caixa);
+    caixa.append(v, b);
+    v.controls = false;
+    v.loop = true;
+    const estado = () => {
+      caixa.classList.toggle('tocando', !v.paused);
+      b.setAttribute('aria-label', (v.paused ? 'Ver vídeo: ' : 'Pausar vídeo: ') + nome);
+    };
+    estado();
+    v.addEventListener('play', estado);
+    v.addEventListener('pause', estado);
+    b.addEventListener('click', () => {
+      if (!v.paused) return v.pause();
+      document.querySelectorAll<HTMLVideoElement>('.ex video').forEach((o) => o !== v && o.pause());
+      v.play();
+    });
+  });
+</script>
+
 <style>
   .main-col {
     max-width: 720px;
@@ -79,7 +107,17 @@ const dataFormatada = new Date(pubDate).toLocaleDateString('pt-BR', {
   .meta { font-size: 13px; color: #888; margin: 0 0 26px; }
   .prose :global(p) { font-size: 16px; margin-bottom: 16px; color: #2b2b2b; }
   .prose :global(h2) { font-size: 20px; margin: 30px 0 14px; color: #1a1a1a; }
-  .prose :global(video.exercicio) { display: block; width: 100%; max-width: 340px; height: auto; margin: 8px auto 28px; border-radius: 16px; background: #0f2f26; }
+  .prose :global(.exercicios) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 24px; margin: 18px 0 34px; }
+  .prose :global(.ex video) { display: block; width: 100%; height: auto; aspect-ratio: 4/5; border-radius: 14px; background: #14382d; }
+  .prose :global(.video-caixa) { position: relative; }
+  .prose :global(.play) { position: absolute; inset: 0; width: 100%; border: 0; border-radius: 14px; background: none; cursor: pointer; }
+  .prose :global(.play:focus-visible) { outline: 3px solid #1d9e75; outline-offset: 3px; }
+  .prose :global(.play)::after { content: ''; position: absolute; left: 14px; top: 14px; width: 54px; height: 54px; border-radius: 50%; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230f6e56'%3E%3Cpath d='M8 5v14l11-7z'/%3E%3C/svg%3E") center/32px no-repeat; box-shadow: 0 2px 10px rgba(0,0,0,.3); }
+  .prose :global(.tocando .play)::after { opacity: 0; }
+  .prose :global(.ex h3) { margin: 14px 0 2px; line-height: 1.3; }
+  .prose :global(.ex p), .prose :global(.ex li) { font-size: 15px; line-height: 1.55; margin-bottom: 8px; }
+  .prose :global(.ex ol) { padding-left: 20px; margin: 0 0 12px; }
+  @media (max-width: 640px) { .prose :global(.exercicios) { grid-template-columns: minmax(0, 1fr); } }
   .prose :global(h3) { font-size: 18px; margin: 26px 0 8px; color: #0f6e56; }
   .prose :global(table) { width: 100%; border-collapse: collapse; margin: 18px 0 22px; font-size: 15px; line-height: 1.5; }
   .prose :global(th), .prose :global(td) { border: 1px solid #e0e6e2; padding: 9px 12px; text-align: left; vertical-align: top; }
