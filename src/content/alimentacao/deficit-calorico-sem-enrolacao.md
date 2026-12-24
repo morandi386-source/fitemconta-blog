@@ -4,6 +4,11 @@ description: "O que é déficit calórico, como funciona e por que o resultado m
 pubDate: 2026-12-24
 categoria: "alimentacao"
 image: "https://images.pexels.com/photos/5622211/pexels-photo-5622211.jpeg?auto=compress&cs=tinysrgb&w=1200"
+achadinho:
+  nome: "Balança digital de cozinha, até 10 kg"
+  link: "https://meli.la/2GY3Lba"
+  imagem: "https://http2.mlstatic.com/D_NQ_NP_903976-MLA109751277529_032026-O.webp"
+  icone: "ti-scale"
 tags: ["alimentacao", "emagrecimento", "deficit-calorico"]
 ---
 

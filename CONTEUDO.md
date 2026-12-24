@@ -65,7 +65,20 @@ Peso é assunto sensível, com o mesmo cuidado de temas como raça e orientaçã
 - Só links de afiliado reais (perfil FIT em CONTA, Mercado Livre). Nunca link de exemplo
 - Com foto do produto e sem preço fixo, porque o preço muda
 - Produto ligado ao assunto do post. Sem produto adequado, o post sai sem achadinho
-- Faltam links: balança de cozinha (déficit calórico), caneleira de peso (treino de pernas), potes de marmita
+
+| Produto | Link | Uso |
+|---|---|---|
+| Balança de cozinha Davely 10 kg | https://meli.la/2GY3Lba | déficit calórico |
+| Kit 10 potes de vidro 640 ml | https://meli.la/1Rp3JEB | prato fitness, marmita |
+| Kit caneleiras de peso 0,5/1/2 kg | https://meli.la/12kFaJT | treino de pernas |
+| Tapete de yoga EVA | https://meli.la/1vN8zcE | treino de pernas, alongamento, abdômen |
+| Kit 5 elásticos | https://meli.la/2XLRdnr | braço e costas, full-body |
+| Halteres ajustáveis 15 kg | https://meli.la/1Z7pEMB | braço e costas, academia |
+| Tênis de corrida Fila | https://meli.la/1XpCm7z | livre |
+| Tênis Olympikus feminino | https://meli.la/2X9cDzj | livre |
+| Tênis Olympikus masculino | https://meli.la/2WBNGuv | livre |
+
+Não usar: relógio GPS (https://meli.la/1F76owo), anúncio pausado em 24/12.
 
 ## Processo diário
 1. Escrever o artigo seguindo a ordem da fila acima

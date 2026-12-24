@@ -4,6 +4,11 @@ description: "A divisão simples do prato, as proteínas que mais rendem e o que
 pubDate: 2026-12-24
 categoria: "alimentacao"
 image: "https://images.pexels.com/photos/34472662/pexels-photo-34472662.jpeg?auto=compress&cs=tinysrgb&w=1200"
+achadinho:
+  nome: "Kit com 10 potes de vidro de 640 ml, com tampa"
+  link: "https://meli.la/1Rp3JEB"
+  imagem: "https://http2.mlstatic.com/D_NQ_NP_628438-MLA116953128816_092026-O.webp"
+  icone: "ti-bowl"
 tags: ["alimentacao", "economia", "marmita"]
 ---
 

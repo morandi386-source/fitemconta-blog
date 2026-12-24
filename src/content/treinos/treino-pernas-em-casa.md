@@ -10,9 +10,9 @@ achadinho:
   imagem: "/img/achados/tapete.jpg"
   icone: "ti-stretching"
 achadinho2:
-  nome: "Kit com 5 elásticos de treino, intensidades diferentes"
-  link: "https://meli.la/2XLRdnr"
-  imagem: "/img/achados/faixa_elastica.jpg"
+  nome: "Kit de caneleiras de peso: 0,5 kg, 1 kg e 2 kg"
+  link: "https://meli.la/12kFaJT"
+  imagem: "https://http2.mlstatic.com/D_NQ_NP_990070-MLA99502405000_112025-O.webp"
   icone: "ti-barbell"
 tags: ["treino", "pernas", "casa"]
 ---
