@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
+import Sidebar from '../components/Sidebar.astro';
 import { getCollection } from 'astro:content';
 
 const treinos = (await getCollection('treinos'));
@@ -20,21 +21,24 @@ const HERO_IMG = "https://d8j0ntlcm91z4.cloudfront.net/user_3HyibEUcOxFINCyibJvV
     <p class="sub">Treinos em casa, alimentação simples e achadinhos de verdade — sem academia, sem mistério</p>
   </div>
 
-  <section class="feed">
-    <p class="feed-label">Últimas publicações</p>
-    <div class="grid">
-      {allPosts.map((post) => (
-        <PostCard
-          href={`/${post.collection}/${post.slug}`}
-          title={post.data.title}
-          description={post.data.description}
-          category={post.data.categoria}
-          image={post.data.image}
-          date={post.data.pubDate.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}
-        />
-      ))}
-    </div>
-  </section>
+  <div class="page-grid">
+    <section class="feed">
+      <p class="feed-label">Últimas publicações</p>
+      <div class="grid">
+        {allPosts.map((post) => (
+          <PostCard
+            href={`/${post.collection}/${post.slug}`}
+            title={post.data.title}
+            description={post.data.description}
+            category={post.data.categoria}
+            image={post.data.image}
+            date={post.data.pubDate.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}
+          />
+        ))}
+      </div>
+    </section>
+    <Sidebar />
+  </div>
 
   <div class="cta">
     <div>
@@ -71,7 +75,16 @@ const HERO_IMG = "https://d8j0ntlcm91z4.cloudfront.net/user_3HyibEUcOxFINCyibJvV
     h1 { font-size: 36px; }
     .sub { font-size: 16px; }
   }
-  .feed { margin-bottom: 36px; }
+  .page-grid {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 32px;
+    align-items: start;
+    margin-bottom: 36px;
+  }
+  @media (max-width: 900px) {
+    .page-grid { grid-template-columns: 1fr; }
+  }
   .feed-label {
     font-size: 13px;
     font-weight: 700;
@@ -82,10 +95,9 @@ const HERO_IMG = "https://d8j0ntlcm91z4.cloudfront.net/user_3HyibEUcOxFINCyibJvV
   }
   .grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 20px;
   }
-  @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
   .cta {
     background: #fff;
