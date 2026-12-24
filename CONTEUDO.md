@@ -39,6 +39,12 @@ Foco maior em Alimentação/Emagrecimento, mantendo Treinos e Suplementos como a
 - Sem CTA cruzado pra Calculadora/Quiz por enquanto (decisão do Rodrigo em 23/12)
 - 1 imagem de capa quando possível (gerar ou reusar estilo das já existentes)
 
+## Tom dos textos (decisão do Rodrigo em 24/12)
+- Ir direto à informação, com frases simples e exemplos práticos
+- Não usar: "não é X, é Y", "o segredo é", "sem mistério", "sem enrolação", "de verdade", "o resto é detalhe"
+- Não usar travessão no meio da frase
+- Não fechar com lição de moral ou resumo de efeito; terminar na última informação útil
+
 ## Processo diário
 1. Escrever o artigo seguindo a ordem da fila acima
 2. Marcar o item como feito aqui neste arquivo

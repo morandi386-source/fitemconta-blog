@@ -7,14 +7,18 @@ image: "https://d8j0ntlcm91z4.cloudfront.net/user_3HyibEUcOxFINCyibJvVlUIYGK7/hf
 tags: ["alimentacao", "proteina", "cafe-da-manha"]
 ---
 
-Começar o dia com proteína ajuda na saciedade e na recuperação muscular — e não precisa ser caro nem complicado.
+Incluir proteína no café da manhã ajuda a segurar a fome até o almoço e contribui para a recuperação dos músculos. Veja cinco opções com ingredientes fáceis de achar.
 
 ## As opções
 
-1. **Ovos mexidos com aveia** — 2 ovos + 2 colheres de aveia
-2. **Vitamina de banana com whey ou leite em pó** — rápida e prática
+1. **Ovos mexidos com aveia:** 2 ovos e 2 colheres de sopa de aveia
+2. **Vitamina de banana:** 1 banana, leite e 1 dose de whey ou 2 colheres de leite em pó
 3. **Pão integral com ovo e queijo cottage**
 4. **Iogurte natural com granola caseira**
 5. **Tapioca com frango desfiado**
 
-Qualquer uma dessas opções entrega entre 15-25g de proteína e custa menos de R$ 5 por porção.
+## Para economizar tempo
+
+Deixe o frango desfiado pronto na geladeira por até três dias, ou congele em porções pequenas. A granola caseira dura semanas em pote fechado.
+
+As opções com ovo, frango ou whey são as que têm mais proteína. Se escolher o iogurte, acrescente uma colher de leite em pó para reforçar.

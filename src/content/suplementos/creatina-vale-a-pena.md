@@ -7,14 +7,14 @@ image: "https://d8j0ntlcm91z4.cloudfront.net/user_3HyibEUcOxFINCyibJvVlUIYGK7/hf
 tags: ["suplementos", "creatina"]
 ---
 
-A creatina é um dos suplementos mais estudados do mercado, com décadas de pesquisa confirmando sua segurança e eficácia para ganho de força e massa muscular.
+A creatina é um dos suplementos mais estudados. As pesquisas mostram que ela ajuda no ganho de força e de massa muscular e que é segura para adultos saudáveis.
 
 ## Dose recomendada
 
-A dose de manutenção fica entre 3 e 5g por dia, tomada em dose única — não é necessário fazer ciclos ou pausas.
+A dose de manutenção fica entre 3 e 5g por dia, de uma vez só. Não é preciso fazer ciclos ou pausas.
 
 ## Vale a pena?
 
-Para quem treina com regularidade e busca ganho de força, sim. É um dos suplementos com melhor custo-benefício do mercado.
+Vale para quem treina força com regularidade. Para quem não treina, o efeito é pequeno.
 
-Antes de começar qualquer suplementação, o ideal é passar por um médico ou nutricionista, principalmente se você toma outros medicamentos ou tem alguma condição de saúde.
+Antes de começar, converse com um médico ou nutricionista, principalmente se você toma outros medicamentos ou tem alguma condição de saúde.

@@ -14,7 +14,7 @@ const { title, description, wide = false } = Astro.props;
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{title} — Fit em Conta</title>
+  <title>{title} | Fit em Conta</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
   <meta property="og:title" content={title} />
@@ -59,7 +59,7 @@ const { title, description, wide = false } = Astro.props;
     <slot />
   </main>
   <footer>
-    <p>Fit em Conta — treinos em casa, alimentação simples e achadinhos de verdade.</p>
+    <p>Fit em Conta: treinos em casa, alimentação simples e achadinhos.</p>
     <p><a href="/politica-de-privacidade">Política de privacidade</a> · <a href="/termos">Termos de uso</a></p>
   </footer>
 </body>

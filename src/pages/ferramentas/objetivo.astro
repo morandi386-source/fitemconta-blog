@@ -148,10 +148,10 @@ const steps = [
     };
 
     const textos: Record<string, string> = {
-      emagrecer: 'O caminho mais sustentável é um déficit calórico moderado (300 a 500 kcal abaixo da manutenção) combinado com treino de força — isso preserva músculo enquanto a gordura cai. Evite cortes muito agressivos: eles costumam voltar com juros.',
+      emagrecer: 'O caminho mais sustentável é um déficit calórico moderado (300 a 500 kcal abaixo da manutenção) combinado com treino de força, que ajuda a preservar o músculo. Evite cortes muito agressivos, porque são difíceis de manter.',
       massa: 'Você vai precisar de um pequeno superávit calórico (~300 kcal acima da manutenção) e treino de força progressivo, com descanso adequado entre os grupos musculares. Proteína suficiente é essencial aqui.',
       tonifica: 'Um déficit leve (~200 kcal) combinado com treino de força e um pouco de cardio costuma dar o resultado "definido" que você busca, sem perder força ou massa.',
-      consistencia: 'Comece pequeno: 3 treinos curtos por semana já fazem diferença. O segredo não é intensidade, é repetição — construa o hábito antes de se preocupar com otimizar tudo.',
+      consistencia: 'Comece pequeno: 3 treinos curtos por semana já fazem diferença. Crie o hábito primeiro e aumente a intensidade aos poucos.',
     };
 
     const tagsHtml = Object.entries(answers)
@@ -163,9 +163,9 @@ const steps = [
     document.getElementById('resText')!.textContent = textos[answers.objetivo] || '';
 
     const tempoMsg: Record<string, string> = {
-      curto: 'Com até 20 min/dia, foque em treinos full-body de alta eficiência — nossa categoria Treinos tem opções rápidas.',
+      curto: 'Com até 20 min/dia, foque em treinos full-body. Nossa categoria Treinos tem opções rápidas.',
       medio: 'Com 20-40 min/dia, dá pra dividir por grupo muscular ao longo da semana, como nos treinos da categoria Treinos.',
-      longo: 'Com mais de 40 min/dia, você pode incluir cardio extra além do treino de força — combine os dois pra melhores resultados.',
+      longo: 'Com mais de 40 min/dia, você pode incluir cardio extra além do treino de força.',
     };
     document.getElementById('resText2')!.textContent = tempoMsg[answers.tempo] || '';
 
