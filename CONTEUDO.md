@@ -45,6 +45,13 @@ Foco maior em Alimentação/Emagrecimento, mantendo Treinos e Suplementos como a
 - Não usar travessão no meio da frase
 - Não fechar com lição de moral ou resumo de efeito; terminar na última informação útil
 
+## Checagem antes de publicar (lição do post do LinkedIn, 24/12)
+- Conferir em fonte confiável toda regra, número ou promessa
+- Dizer para quem vale e quando não vale
+- Cuidado com "simples", "fácil", "rápido" e "basta": usar só se for verdade para quem está começando
+- Incluir um detalhe prático de quem faz (medida, tempo, erro comum)
+- Sem emojis em sequência nem frases soltas de suspense
+
 ## Processo diário
 1. Escrever o artigo seguindo a ordem da fila acima
 2. Marcar o item como feito aqui neste arquivo
