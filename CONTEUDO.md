@@ -13,7 +13,7 @@ Foco maior em Alimentação/Emagrecimento, mantendo Treinos e Suplementos como a
 ### Alimentação / Emagrecimento (8 artigos)
 1. [x] Déficit calórico explicado sem enrolação: o que realmente emagrece
 2. [x] Como montar um prato fitness gastando pouco (feira vs mercado)
-3. [ ] Marmita da semana: monte 5 almoços por menos de R$ 15 cada
+3. [x] Marmita da semana: como preparar 5 almoços de uma vez (sem preço no título: varia por cidade)
 4. [ ] Lanche da tarde que não sabota a dieta (opções doces e salgadas)
 5. [ ] Jantar leve pra quem treina à noite
 6. [ ] Erros de dieta que travam o emagrecimento (e como corrigir)
