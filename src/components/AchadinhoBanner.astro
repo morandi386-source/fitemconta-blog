@@ -14,7 +14,6 @@ const { nome, imagem, link, icone = 'ti-shopping-bag' } = Astro.props;
   <div class="info">
     <p class="label">Achadinho relacionado</p>
     <p class="nome">{nome}</p>
-    <p class="aviso">Link de afiliado: podemos receber comissão, sem custo extra para você.</p>
   </div>
   <a class="btn-oferta" href={link} target="_blank" rel="noopener sponsored">Ver preço</a>
 </div>
@@ -47,7 +46,6 @@ const { nome, imagem, link, icone = 'ti-shopping-bag' } = Astro.props;
   .info { flex: 1; min-width: 0; }
   .label { font-size: 11px; color: #a07525; margin: 0 0 2px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.3px; }
   .nome { font-size: 16px; line-height: 1.35; font-weight: 700; margin: 0 0 2px; color: #412402; }
-  .aviso { font-size: 12px; color: #7a5a1e; margin: 4px 0 0; line-height: 1.4; }
   @media (max-width: 560px) {
     .achadinho-banner { flex-wrap: wrap; }
     .btn-oferta { box-sizing: border-box; width: 100%; text-align: center; padding: 12px; }
