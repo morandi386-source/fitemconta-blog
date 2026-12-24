@@ -1,11 +1,15 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import CategorySection from '../components/CategorySection.astro';
+import PostCard from '../components/PostCard.astro';
 import { getCollection } from 'astro:content';
 
-const treinos = (await getCollection('treinos')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
-const alimentacao = (await getCollection('alimentacao')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
-const suplementos = (await getCollection('suplementos')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const treinos = (await getCollection('treinos'));
+const alimentacao = (await getCollection('alimentacao'));
+const suplementos = (await getCollection('suplementos'));
+
+const allPosts = [...treinos, ...alimentacao, ...suplementos].sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
 
 const HERO_IMG = "https://d8j0ntlcm91z4.cloudfront.net/user_3HyibEUcOxFINCyibJvVlUIYGK7/hf_20261223_204219_52770ef5-0a20-48e8-a670-17506f8d6dee.png";
 ---
@@ -16,27 +20,21 @@ const HERO_IMG = "https://d8j0ntlcm91z4.cloudfront.net/user_3HyibEUcOxFINCyibJvV
     <p class="sub">Treinos em casa, alimentação simples e achadinhos de verdade — sem academia, sem mistério</p>
   </div>
 
-  <CategorySection
-    titulo="Treinos"
-    descricao="Exercícios para fazer em casa, sem equipamento"
-    href="/treinos"
-    color="#0f6e56"
-    posts={treinos}
-  />
-  <CategorySection
-    titulo="Alimentação"
-    descricao="Receitas e dicas práticas pro dia a dia"
-    href="/alimentacao"
-    color="#a0620f"
-    posts={alimentacao}
-  />
-  <CategorySection
-    titulo="Suplementos"
-    descricao="O que vale a pena e o que é mito"
-    href="/suplementos"
-    color="#1457a0"
-    posts={suplementos}
-  />
+  <section class="feed">
+    <p class="feed-label">Últimas publicações</p>
+    <div class="grid">
+      {allPosts.map((post) => (
+        <PostCard
+          href={`/${post.collection}/${post.slug}`}
+          title={post.data.title}
+          description={post.data.description}
+          category={post.data.categoria}
+          image={post.data.image}
+          date={post.data.pubDate.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}
+        />
+      ))}
+    </div>
+  </section>
 
   <div class="cta">
     <div>
@@ -73,6 +71,22 @@ const HERO_IMG = "https://d8j0ntlcm91z4.cloudfront.net/user_3HyibEUcOxFINCyibJvV
     h1 { font-size: 36px; }
     .sub { font-size: 16px; }
   }
+  .feed { margin-bottom: 36px; }
+  .feed-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #767676;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin: 0 0 18px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
   .cta {
     background: #fff;
     border: 1px solid #ebebe6;
