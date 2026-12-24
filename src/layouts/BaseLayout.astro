@@ -4,8 +4,10 @@ import Header from '../components/Header.astro';
 interface Props {
   title: string;
   description: string;
+  /** Usa a largura toda da tela (home) em vez da coluna central */
+  wide?: boolean;
 }
-const { title, description } = Astro.props;
+const { title, description, wide = false } = Astro.props;
 ---
 <!doctype html>
 <html lang="pt-BR">
@@ -37,6 +39,7 @@ const { title, description } = Astro.props;
       margin: 0 auto;
       padding: 0 20px 60px;
     }
+    main.wide { max-width: none; padding: 0; }
     .header-wrap { background: #fff; border-bottom: 1px solid #e5e5e0; }
     a { color: #0f6e56; }
     h1, h2, h3 { font-family: 'Outfit', sans-serif; font-weight: 700; line-height: 1.25; }
@@ -52,7 +55,7 @@ const { title, description } = Astro.props;
 </head>
 <body>
   <Header />
-  <main>
+  <main class:list={{ wide }}>
     <slot />
   </main>
   <footer>

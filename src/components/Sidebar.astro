@@ -15,6 +15,12 @@ const allPosts = [...treinos, ...alimentacao, ...suplementos]
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
   .slice(0, 5);
 
+const catIcons: Record<string, string> = {
+  treinos: 'ti-barbell',
+  alimentacao: 'ti-salad',
+  suplementos: 'ti-pill',
+};
+
 const socialLinks = [
   { href: 'https://pin.it/2UrZvptC9', icon: 'ti-brand-pinterest', bg: '#e60023' },
 ];
@@ -34,7 +40,9 @@ const socialLinks = [
       {allPosts.map((post) => (
         <li>
           <a href={`/${post.collection}/${post.slug}`}>
-            {post.data.image && <img src={post.data.image} alt={post.data.title} loading="lazy" />}
+            {post.data.image
+              ? <img src={post.data.image} alt="" loading="lazy" />
+              : <div class="no-img"><i class={`ti ${catIcons[post.collection]}`} aria-hidden="true"></i></div>}
             <span>{post.data.title}</span>
           </a>
         </li>
@@ -61,9 +69,7 @@ const socialLinks = [
     font-size: 32px;
   }
   .recent-box {
-    background: #f5f7f6;
-    border-radius: 18px;
-    padding: 34px 30px;
+    padding: 0;
   }
   .recent-box h2 {
     font-family: 'Outfit', sans-serif;
@@ -85,7 +91,15 @@ const socialLinks = [
     text-decoration: none;
     align-items: flex-start;
   }
-  .recent-box img {
+  .recent-box .no-img {
+    background: #f3dfc4;
+    color: #ba7517;
+    font-size: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .recent-box img, .recent-box .no-img {
     width: 100px;
     height: 100px;
     object-fit: cover;

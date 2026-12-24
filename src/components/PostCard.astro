@@ -6,8 +6,10 @@ interface Props {
   category: string;
   date?: string;
   image?: string;
+  /** grande = cards da home; lista = horizontal, páginas de categoria */
+  size?: 'normal' | 'grande' | 'lista';
 }
-const { href, title, description, category, date, image } = Astro.props;
+const { href, title, description, category, date, image, size = 'normal' } = Astro.props;
 
 const catColors: Record<string, string> = {
   treinos: '#1d9e75',
@@ -19,13 +21,18 @@ const catIcons: Record<string, string> = {
   alimentacao: 'ti-salad',
   suplementos: 'ti-pill',
 };
+const catLabels: Record<string, string> = {
+  treinos: 'Treinos',
+  alimentacao: 'Alimentação',
+  suplementos: 'Suplementos',
+};
 const color = catColors[category] || '#1d9e75';
 const icon = catIcons[category] || 'ti-file-text';
 ---
-<a class="card" href={href}>
+<a class:list={["card", size]} href={href}>
   <div class="thumb" style={!image ? `background: linear-gradient(135deg, ${color}22, ${color}55)` : undefined}>
     {image ? <img src={image} alt={title} loading="lazy" /> : <i class={`ti ${icon}`} style={`color:${color}`} aria-hidden="true"></i>}
-    <span class="cat-badge" style={`background:${color}`}>{category.charAt(0).toUpperCase() + category.slice(1)}</span>
+    <span class="cat-badge" style={`background:${color}`}>{catLabels[category] ?? category}</span>
   </div>
   <div class="body">
     <h3>{title}</h3>
@@ -101,5 +108,24 @@ const icon = catIcons[category] || 'ti-file-text';
     font-size: 13px;
     color: #999;
     margin-top: 12px;
+  }
+  .grande .thumb { aspect-ratio: 16/10; }
+  .grande .body { padding: 24px 26px 26px; }
+  .grande h3 { font-size: 26px; line-height: 1.25; }
+  .grande p { font-size: 17px; }
+  .grande time { font-size: 15px; }
+  .grande .cat-badge { font-size: 13px; }
+  @media (max-width: 640px) { .grande h3 { font-size: 22px; } .grande p { font-size: 16px; } }
+
+  .lista { display: grid; grid-template-columns: 42% 1fr; align-items: center; }
+  .lista .thumb { aspect-ratio: 16/10; }
+  .lista .body { padding: 28px 36px; }
+  .lista h3 { font-size: 26px; line-height: 1.25; }
+  .lista p { font-size: 17px; }
+  .lista time { font-size: 14px; }
+  @media (max-width: 640px) {
+    .lista { grid-template-columns: 1fr; }
+    .lista .body { padding: 20px 22px 22px; }
+    .lista h3 { font-size: 22px; }
   }
 </style>

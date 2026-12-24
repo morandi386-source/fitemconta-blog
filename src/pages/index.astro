@@ -14,7 +14,7 @@ const allPosts = [...treinos, ...alimentacao, ...suplementos].sort(
 
 const HERO_IMG = "https://d8j0ntlcm91z4.cloudfront.net/user_3HyibEUcOxFINCyibJvVlUIYGK7/hf_20261223_204219_52770ef5-0a20-48e8-a670-17506f8d6dee.png";
 ---
-<BaseLayout title="Fique fit gastando pouco" description="Treinos em casa, alimentação simples e achadinhos de verdade.">
+<BaseLayout title="Fique fit gastando pouco" description="Treinos em casa, alimentação simples e achadinhos de verdade." wide>
   <div class="hero" style={`background-image: linear-gradient(180deg, rgba(10,20,15,0.25), rgba(8,15,12,0.78) 75%), url(${HERO_IMG})`}>
     <p class="eyebrow">Treino e economia sem mistério</p>
     <h1>Fique fit gastando pouco</h1>
@@ -22,12 +22,13 @@ const HERO_IMG = "https://d8j0ntlcm91z4.cloudfront.net/user_3HyibEUcOxFINCyibJvV
   </div>
 
   <div class="page-grid">
-    <Sidebar />
+    <div class="side"><Sidebar /></div>
     <section class="feed">
       <p class="feed-label">Últimas publicações</p>
       <div class="grid">
         {allPosts.map((post) => (
           <PostCard
+            size="grande"
             href={`/${post.collection}/${post.slug}`}
             title={post.data.title}
             description={post.data.description}
@@ -37,74 +38,72 @@ const HERO_IMG = "https://d8j0ntlcm91z4.cloudfront.net/user_3HyibEUcOxFINCyibJvV
           />
         ))}
       </div>
+      <div class="cta">
+        <div>
+          <p class="cta-title">Achadinhos da semana</p>
+          <p class="cta-sub">Ofertas de fitness selecionadas, todo dia no WhatsApp</p>
+        </div>
+        <a class="cta-btn" href="https://whatsapp.com/channel/0029VbEgNwQ545uwYErsLw1z" target="_blank" rel="noopener">Entrar no canal</a>
+      </div>
     </section>
   </div>
 
-  <div class="cta">
-    <div>
-      <p class="cta-title">Achadinhos da semana</p>
-      <p class="cta-sub">Ofertas de fitness selecionadas, todo dia no WhatsApp</p>
-    </div>
-    <a class="cta-btn" href="https://whatsapp.com/channel/0029VbEgNwQ545uwYErsLw1z" target="_blank" rel="noopener">Entrar no canal</a>
-  </div>
 </BaseLayout>
 
 <style>
   .hero {
     background-size: cover;
-    background-position: center 30%;
-    border-radius: 0 0 24px 24px;
-    margin: 0 -20px 40px;
-    min-height: 68vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
-    padding: 56px 48px;
-    text-align: left;
+    background-position: center 22%;
+    padding: 90px 48px 56px;
     color: #fff;
   }
-  @media (min-width: 1120px) {
-    .hero { margin-left: calc(-50vw + 540px); margin-right: calc(-50vw + 540px); border-radius: 0 0 28px 28px; }
-  }
-  .eyebrow { font-size: 15px; color: #a8f0d3; font-weight: 700; margin: 0 0 16px; text-transform: uppercase; letter-spacing: 0.8px; }
-  h1 { font-size: 64px; line-height: 1.05; margin: 0 0 20px; color: #fff; text-shadow: 0 2px 16px rgba(0,0,0,0.35); max-width: 720px; }
-  .sub { font-size: 19px; color: #eef7f2; margin: 0; max-width: 540px; line-height: 1.5; }
-  @media (max-width: 760px) {
-    .hero { min-height: 56vh; padding: 40px 24px; align-items: flex-start; text-align: left; }
-    h1 { font-size: 36px; }
-    .sub { font-size: 16px; }
-  }
+  .eyebrow { font-size: 15px; color: #a8f0d3; font-weight: 700; margin: 0 0 12px; text-transform: uppercase; letter-spacing: 0.8px; }
+  h1 { font-size: 56px; line-height: 1.05; margin: 0 0 16px; color: #fff; text-shadow: 0 2px 16px rgba(0,0,0,0.35); }
+  .sub { font-size: 19px; color: #eef7f2; margin: 0; line-height: 1.5; }
+
+  /* Sidebar colada na borda esquerda da tela; feed ocupa o resto */
   .page-grid {
     display: grid;
-    grid-template-columns: 400px 1fr;
-    gap: 40px;
-    align-items: start;
-    margin-bottom: 40px;
+    grid-template-columns: clamp(360px, 24vw, 460px) minmax(0, 1fr);
   }
-  @media (max-width: 900px) {
-    .page-grid { grid-template-columns: 1fr; }
+  .side {
+    background: #eef3f0;
+    border-right: 1px solid #e0e6e2;
+    padding: 40px 28px 48px 48px;
   }
+  .feed { padding: 40px 48px 56px; }
   .feed-label {
     font-size: 16px;
     font-weight: 700;
-    color: #767676;
+    color: #6b6b6b;
     text-transform: uppercase;
     letter-spacing: 0.6px;
     margin: 0 0 22px;
   }
   .grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 28px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 36px;
   }
-  @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
+  @media (min-width: 2200px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (max-width: 1000px) {
+    .page-grid { grid-template-columns: minmax(0, 1fr); }
+    .side { order: 2; border-right: 0; padding: 36px 24px 44px; }
+    .feed { padding: 32px 24px 40px; }
+    .hero { padding: 64px 24px 40px; }
+    h1 { font-size: 44px; }
+  }
+  @media (max-width: 640px) {
+    .grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+    h1 { font-size: 36px; }
+    .sub { font-size: 16px; }
+  }
   .cta {
     background: #fff;
     border: 1px solid #ebebe6;
     border-radius: 14px;
     padding: 20px 24px;
-    margin-top: 12px;
+    margin-top: 36px;
     display: flex;
     align-items: center;
     justify-content: space-between;
