@@ -8,6 +8,12 @@ interface Props {
   wide?: boolean;
 }
 const { title, description, wide = false } = Astro.props;
+
+// Botão Voltar: destino usado quando a pessoa chegou direto por um link (WhatsApp, Google...)
+const partes = Astro.url.pathname.split('/').filter(Boolean);
+const isHome = partes.length === 0;
+const categorias = ['treinos', 'alimentacao', 'suplementos'];
+const voltarPara = partes.length > 1 && categorias.includes(partes[0]) ? `/${partes[0]}` : '/';
 ---
 <!doctype html>
 <html lang="pt-BR">
@@ -43,6 +49,22 @@ const { title, description, wide = false } = Astro.props;
     .header-wrap { background: #fff; border-bottom: 1px solid #e5e5e0; }
     a { color: #0f6e56; }
     h1, h2, h3 { font-family: 'Outfit', sans-serif; font-weight: 700; line-height: 1.25; }
+    .voltar-wrap { margin-top: 36px; text-align: center; }
+    .voltar {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 28px;
+      border: 2px solid #1d9e75;
+      border-radius: 9px;
+      background: #fff;
+      color: #0f6e56;
+      font-size: 17px;
+      font-weight: 600;
+      line-height: 1.2;
+      text-decoration: none;
+    }
+    .voltar:hover { background: #1d9e75; color: #fff; }
     footer {
       max-width: 1080px;
       margin: 0 auto;
@@ -57,10 +79,24 @@ const { title, description, wide = false } = Astro.props;
   <Header />
   <main class:list={{ wide }}>
     <slot />
+    {!isHome && (
+      <div class="voltar-wrap">
+        <a class="voltar" href={voltarPara}><i class="ti ti-arrow-left" aria-hidden="true"></i> Voltar</a>
+      </div>
+    )}
   </main>
   <footer>
     <p>Fit em Conta: treinos em casa, alimentação simples e achadinhos.</p>
     <p><a href="/politica-de-privacidade">Política de privacidade</a> · <a href="/termos">Termos de uso</a></p>
   </footer>
+  <script>
+    // Se veio de outra página do site, volta exatamente para onde estava
+    document.querySelector('.voltar')?.addEventListener('click', (e) => {
+      if (document.referrer.startsWith(location.origin + '/') && history.length > 1) {
+        e.preventDefault();
+        history.back();
+      }
+    });
+  </script>
 </body>
 </html>
