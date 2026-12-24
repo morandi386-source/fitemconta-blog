@@ -11,7 +11,7 @@ Foco maior em Alimentação/Emagrecimento, mantendo Treinos e Suplementos como a
 ## Fila (1 por dia, nesta ordem)
 
 ### Alimentação / Emagrecimento (8 artigos)
-1. [ ] Déficit calórico explicado sem enrolação: o que realmente emagrece
+1. [x] Déficit calórico explicado sem enrolação: o que realmente emagrece
 2. [ ] Como montar um prato fitness gastando pouco (feira vs mercado)
 3. [ ] Marmita da semana: monte 5 almoços por menos de R$ 15 cada
 4. [ ] Lanche da tarde que não sabota a dieta (opções doces e salgadas)
