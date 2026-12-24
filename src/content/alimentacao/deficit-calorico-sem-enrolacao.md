@@ -1,6 +1,6 @@
 ---
-title: "Déficit calórico: o que é e como usar para emagrecer"
-description: "O que é déficit calórico, quanto reduzir por dia e os erros que mais atrapalham."
+title: "Déficit calórico: o que é e como funciona"
+description: "O que é déficit calórico, como funciona e por que o resultado muda de pessoa para pessoa."
 pubDate: 2026-12-24
 categoria: "alimentacao"
 image: "https://images.pexels.com/photos/5622211/pexels-photo-5622211.jpeg?auto=compress&cs=tinysrgb&w=1200"
@@ -12,31 +12,35 @@ achadinho:
 tags: ["alimentacao", "emagrecimento", "deficit-calorico"]
 ---
 
-Para emagrecer, você precisa consumir menos calorias do que gasta. Essa diferença se chama déficit calórico. Neste artigo você vê quanto reduzir por dia e quais erros costumam atrapalhar.
+Déficit calórico é quando a comida do dia tem menos energia do que o corpo gasta. Quem está tentando emagrecer ouve muito esse termo, e aqui você vê o que ele significa.
 
-## O que é déficit calórico
+## Como funciona
 
-O corpo gasta calorias o dia todo para respirar, fazer a digestão e manter a temperatura. A isso se soma o que você gasta andando, trabalhando e treinando. Quando a comida do dia fornece menos energia do que esse total, o corpo usa as reservas de gordura para completar.
+O corpo gasta calorias o dia todo para respirar, fazer a digestão e manter a temperatura. A isso se soma o que você gasta andando, trabalhando e treinando. Se a comida fornece menos do que esse total, o corpo usa parte das reservas para completar.
 
-Exemplo: se você gasta 2.200 calorias por dia e come 1.800, seu déficit é de 400.
+Exemplo: se uma pessoa gasta 2.200 calorias por dia e come 1.800, o déficit é de 400.
 
-## Quanto reduzir por dia
+## Por que o resultado varia
 
-Para a maioria das pessoas, uma redução de **300 a 500 calorias por dia** funciona bem. Nesse ritmo, a perda costuma ficar entre 0,3 e 0,5 kg por semana.
+Duas pessoas podem comer igual e ter resultados bem diferentes. Idade, sono, estresse, hormônios, remédios, genética e rotina de trabalho interferem. O peso também oscila de um dia para o outro por causa de água, sal e ciclo menstrual.
 
-Cortes maiores aumentam a fome, o cansaço e a perda de músculo, e são mais difíceis de manter.
+Por isso, desconfie de quem promete uma quantidade de quilos em um prazo. Se o seu ritmo for diferente do de um amigo, isso não quer dizer que você está fazendo algo errado.
 
-## Erros comuns
+## Quanto reduzir
 
-1. **Cortar demais:** a fome aumenta e fica fácil exagerar no fim de semana
-2. **Esquecer das bebidas e dos molhos:** suco, refrigerante, azeite e maionese também têm calorias
-3. **Comer mais porque treinou:** um treino de 30 minutos gasta menos do que muita gente imagina
-4. **Medir a comida no olho:** uma balança de cozinha ajuda a acertar as porções, principalmente no começo
+Uma redução moderada, de **300 a 500 calorias por dia**, é usada com frequência como ponto de partida para adultos. Ela não serve para todo mundo. Cortes grandes aumentam a fome, o cansaço e a perda de músculo.
 
-## Como calcular o seu número
+Se você tem diabetes, pressão alta ou outra condição de saúde, ou pensa em uma mudança grande, faça esse plano com um médico ou nutricionista. O posto de saúde (UBS) oferece esse atendimento de graça.
 
-Primeiro, descubra quantas calorias você gasta por dia para manter o peso atual. Esse valor depende de peso, altura, idade e nível de atividade. Depois, subtraia de 300 a 500.
+## O que ajuda no dia a dia
 
-Acompanhe o peso por duas ou três semanas. Se ele não mudar, reduza mais 100 calorias ou aumente um pouco a atividade física.
+1. **Lembrar das bebidas e dos molhos:** suco, refrigerante, azeite e maionese também entram na conta
+2. **Manter a proteína e os vegetais:** eles ajudam a segurar a fome
+3. **Usar uma balança de cozinha no começo:** ajuda a conhecer as porções, mas não é obrigatória
+4. **Mudar uma coisa de cada vez:** trocar o refrigerante do almoço por água já é um começo
 
-*Este conteúdo é informativo. Se você tem alguma condição de saúde, está grávida ou já teve transtorno alimentar, procure um médico ou nutricionista antes de reduzir calorias.*
+## Além da balança
+
+Dormir melhor, subir uma escada com menos cansaço e ter mais disposição também são resultados, e podem aparecer antes de qualquer mudança no peso.
+
+*Este conteúdo é informativo. Não reduza calorias por conta própria se você é menor de 18 anos, está grávida ou amamentando, ou tem ou já teve transtorno alimentar. Procure um profissional de saúde.*

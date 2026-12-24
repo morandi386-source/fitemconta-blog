@@ -31,3 +31,11 @@ Este treino usa só o peso do corpo e trabalha coxas, glúteos e panturrilhas. L
 ## Como organizar o treino
 
 Complete todas as séries de um exercício antes de passar para o próximo, com 30 a 45 segundos de descanso entre elas. Se está começando, faça 2 séries de cada e aumente aos poucos.
+
+## Adaptações
+
+- **Agachamento:** use uma cadeira atrás de você, sente e levante
+- **Afundo:** apoie a mão na parede ou diminua a descida
+- **Agachamento com salto:** troque pelo agachamento comum se você tem dor no joelho, está começando ou prefere evitar impacto
+
+Pare se sentir dor nas articulações, tontura ou falta de ar fora do normal. Se você tem lesão ou alguma condição de saúde, fale com um médico antes de começar.

@@ -19,7 +19,7 @@ Divida o prato assim:
 
 Acrescente uma concha média de feijão, que tem carboidrato, proteína e fibra. Junto com o arroz, ele fornece uma proteína completa.
 
-Para emagrecer, aumente os vegetais, que têm poucas calorias. Para ganhar massa, aumente um pouco o carboidrato e a proteína.
+Essa divisão é uma referência. As quantidades mudam conforme a fome, a rotina e o objetivo de cada pessoa.
 
 ## Proteínas que rendem mais
 

@@ -45,6 +45,15 @@ Foco maior em Alimentação/Emagrecimento, mantendo Treinos e Suplementos como a
 - Não usar travessão no meio da frase
 - Não fechar com lição de moral ou resumo de efeito; terminar na última informação útil
 
+## Respeito com quem lê (decisão do Rodrigo em 24/12)
+Peso é assunto sensível, com o mesmo cuidado de temas como raça e orientação sexual.
+- Não dizer que emagrecer é fácil, simples ou rápido, nem prometer quilos em um prazo
+- Não tratar peso como culpa, preguiça ou falta de esforço
+- Não usar "peso ideal", "antes e depois" ou comparação entre corpos
+- Nada que discrimine ou faça piada por corpo, raça, gênero, orientação sexual, idade ou deficiência
+- Lembrar que cada corpo responde de um jeito e indicar profissional de saúde quando couber
+- Em treino, sempre oferecer adaptação
+
 ## Checagem antes de publicar (lição do post do LinkedIn, 24/12)
 - Conferir em fonte confiável toda regra, número ou promessa
 - Dizer para quem vale e quando não vale

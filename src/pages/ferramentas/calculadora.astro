@@ -34,7 +34,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       <div class="row">
         <div class="field" style="flex:1;">
           <label for="pesoAlvo">Peso que quer alcançar (kg, opcional)</label>
-          <input type="number" id="pesoAlvo" placeholder="Deixe em branco pra usar o peso ideal" inputmode="decimal">
+          <input type="number" id="pesoAlvo" placeholder="Pode deixar em branco" inputmode="decimal">
         </div>
       </div>
       <label class="chips-label">Nível de atividade</label>
@@ -50,7 +50,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     <div class="result-card" id="resultBox">
       <div class="result-tmb">
         <div class="num" id="rTmb">—</div>
-        <div class="lbl" id="rTmbLbl">calorias/dia pra chegar no seu objetivo</div>
+        <div class="lbl" id="rTmbLbl">calorias por dia</div>
       </div>
       <div class="macro-grid">
         <div class="macro-box"><div class="n" id="rProt">—</div><div class="l">Proteína (g)</div></div>
@@ -87,7 +87,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     const fator = fatorEl ? parseFloat(fatorEl.dataset.fator!) : 1.375;
 
     if (!peso || !alturaCm || !idade || peso <= 0 || alturaCm <= 0 || idade <= 0) {
-      alert('Preenche peso, altura e idade certinho pra calcular.');
+      alert('Preencha peso, altura e idade para calcular.');
       return;
     }
 
@@ -98,11 +98,11 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 
     const gastoTotal = Math.round(tmbCalc(peso) * fator);
     const alturaM = alturaCm / 100;
-    const pesoIdealCalc = 22 * alturaM * alturaM;
-    const usandoAlvoCustom = pesoAlvoInput && pesoAlvoInput > 0;
-    const pesoIdeal = usandoAlvoCustom ? pesoAlvoInput : pesoIdealCalc;
-    const diffPeso = peso - pesoIdeal;
-    const gastoNoIdeal = Math.round(tmbCalc(pesoIdeal) * fator);
+    const imc = peso / (alturaM * alturaM);
+    const temAlvo = pesoAlvoInput > 0;
+    const imcAlvo = temAlvo ? pesoAlvoInput / (alturaM * alturaM) : null;
+    // Nunca sugerir menos que isso sem acompanhamento profissional
+    const minimo = sexo === 'm' ? 1500 : 1200;
 
     let objetivoSalvo: string | null = null;
     try { objetivoSalvo = localStorage.getItem('fitemconta_objetivo'); } catch (e) {}
@@ -113,37 +113,42 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     let manutTexto = '';
     const quizPedeEmagrecer = objetivoSalvo === 'emagrecer';
 
-    if (quizPedeEmagrecer || usandoAlvoCustom) {
-      if (diffPeso > 0.5) {
-        const deficitBruto = gastoTotal - gastoNoIdeal;
-        const deficit = Math.min(1000, Math.max(300, deficitBruto));
-        calAlvo = Math.round(gastoTotal - deficit);
-        const origemPeso = usandoAlvoCustom ? 'o peso que você quer alcançar' : 'seu peso ideal (baseado em IMC 22)';
-        lblTexto = 'calorias/dia pra chegar em ' + Math.round(pesoIdeal) + ' kg';
-        nota = 'Faltam ' + diffPeso.toFixed(1) + ' kg pra ' + origemPeso + ' (' + Math.round(pesoIdeal) + ' kg). Esse valor já é a meta diária pra chegar lá, com déficit de ~' + deficit + ' kcal.';
-      } else if (diffPeso < -0.5) {
-        calAlvo = gastoTotal;
-        lblTexto = 'calorias/dia pra manter o peso atual';
-        nota = 'O peso que você quer alcançar (' + Math.round(pesoIdeal) + ' kg) é maior que seu peso atual. Se seu objetivo é ganhar peso/massa, usa a Calculadora de objetivo com a opção "Ganhar massa muscular".';
-      } else {
-        calAlvo = Math.round(gastoTotal - 300);
-        lblTexto = 'calorias/dia pra manter a forma';
-        nota = 'Você já está no peso que quer alcançar (ou bem perto). Esse déficit leve serve só para um ajuste pequeno.';
-      }
-      manutTexto = 'Sua manutenção atual (pra referência): <b>' + gastoTotal + ' kcal</b>';
+    const querReduzir = temAlvo ? pesoAlvoInput < peso - 0.5 : quizPedeEmagrecer;
+    const referencia = 'Estimativa para manter o peso atual: <b>' + gastoTotal + ' kcal</b>';
+
+    if (idade < 18) {
+      lblTexto = 'calorias por dia (estimativa para manter)';
+      nota = 'Antes dos 18 anos o corpo ainda está em desenvolvimento, por isso não sugerimos redução de calorias. Converse com um pediatra ou nutricionista.';
+    } else if (querReduzir && (imc < 18.5 || (imcAlvo !== null && imcAlvo < 18.5))) {
+      lblTexto = 'calorias por dia para manter o peso atual';
+      nota = 'Para essa altura, não sugerimos redução de calorias. Um médico ou nutricionista pode avaliar o que faz sentido para você.';
+    } else if (querReduzir) {
+      const deficit = Math.min(500, Math.max(300, Math.round(gastoTotal * 0.15)));
+      calAlvo = Math.min(gastoTotal, Math.max(minimo, gastoTotal - deficit));
+      lblTexto = 'calorias por dia, com redução moderada';
+      nota = 'Este número é um ponto de partida. O resultado e o ritmo mudam de pessoa para pessoa e dependem também de sono, hormônios, remédios e rotina. Um médico ou nutricionista pode ajustar o plano para você, e o posto de saúde (UBS) é uma opção gratuita.';
+      manutTexto = referencia;
+    } else if (temAlvo && pesoAlvoInput > peso + 0.5) {
+      calAlvo = gastoTotal + 300;
+      lblTexto = 'calorias por dia para ganhar peso aos poucos';
+      nota = 'Somamos cerca de 300 kcal à estimativa de manutenção. O ritmo muda de pessoa para pessoa.';
+      manutTexto = referencia;
+    } else if (temAlvo) {
+      lblTexto = 'calorias por dia para manter o peso atual';
+      nota = 'Esta é uma estimativa. Ajuste conforme a sua fome, a sua energia e a orientação do seu médico ou nutricionista.';
     } else if (objetivoSalvo === 'massa') {
       calAlvo = Math.round(gastoTotal + 300);
       lblTexto = 'calorias/dia pra ganhar massa';
-      nota = 'Esse é o valor pra chegar lá: aplicamos um superávit de ~300 kcal sobre sua manutenção atual.';
-      manutTexto = 'Sua manutenção atual (pra referência): <b>' + gastoTotal + ' kcal</b>';
+      nota = 'Somamos cerca de 300 kcal à estimativa de manutenção. O ritmo do ganho muda de pessoa para pessoa.';
+      manutTexto = 'Estimativa para manter o peso atual: <b>' + gastoTotal + ' kcal</b>';
     } else if (objetivoSalvo === 'tonifica') {
-      calAlvo = Math.round(gastoTotal - 200);
+      calAlvo = imc < 18.5 ? gastoTotal : Math.min(gastoTotal, Math.max(minimo, gastoTotal - 200));
       lblTexto = 'calorias/dia pra tonificar';
-      nota = 'Esse é o valor pra chegar lá: aplicamos um déficit leve de ~200 kcal sobre sua manutenção atual.';
-      manutTexto = 'Sua manutenção atual (pra referência): <b>' + gastoTotal + ' kcal</b>';
+      nota = 'Este número é um ponto de partida e pode precisar de ajuste. O treino de força tem papel importante nesse objetivo.';
+      manutTexto = 'Estimativa para manter o peso atual: <b>' + gastoTotal + ' kcal</b>';
     } else {
       lblTexto = 'calorias/dia pra manter o peso atual';
-      nota = 'Ainda não sabemos seu objetivo. Responda o quiz "Qual é o seu objetivo?" pra esse número virar uma meta de emagrecimento, ganho de massa ou tonificação.';
+      nota = 'Ainda não sabemos seu objetivo. Responda o quiz "Qual é o seu objetivo?" para receber uma estimativa ligada a ele.';
       manutTexto = '';
     }
 
