@@ -1,7 +1,7 @@
 name: Publicar post do dia
 on:
   schedule:
-    - cron: '47 9 * * *' # 6h47 em Brasília; só publica se houver post com a data do dia
+    - cron: '47 9-17/2 * * *' # tenta às 6h47, 8h47, 10h47, 12h47 e 14h47 (Brasília); o GitHub atrasa; só publica se houver post com a data do dia
   workflow_dispatch:
 permissions:
   contents: write
