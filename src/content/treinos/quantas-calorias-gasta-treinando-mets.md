@@ -1,7 +1,7 @@
 ---
 title: "Quantas calorias você gasta treinando? Entenda os METs e faça a conta"
 description: "O que é MET, como transformar esse número em calorias, uma tabela com atividades comuns e por que o resultado é só uma estimativa."
-pubDate: 2027-01-03
+pubDate: 2027-01-04
 categoria: "treinos"
 image: "https://images.pexels.com/photos/8846529/pexels-photo-8846529.jpeg?auto=compress&cs=tinysrgb&w=1200"
 tags: ["treinos", "calorias", "METs"]
