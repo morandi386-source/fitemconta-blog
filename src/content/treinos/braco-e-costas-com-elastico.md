@@ -44,6 +44,12 @@ Faça este teste: escolha um elástico e tente 12 repetições. As três última
 
 ## Os exercícios
 
+<div class="exercicios">
+
+<div class="ex">
+
+<video controls playsinline preload="none" width="540" height="960" poster="/video/remada-sentada.jpg" aria-label="Boneco animado sentado fazendo a remada com elástico"><source src="/video/remada-sentada.mp4" type="video/mp4"></video>
+
 ### 1. Remada sentada (costas)
 
 **3 séries de 12 repetições**
@@ -56,6 +62,12 @@ Faça este teste: escolha um elástico e tente 12 repetições. As três última
 
 **Erro comum:** jogar o tronco para trás. Quem se move são os braços. Confira se o elástico está bem preso no meio da sola, para não escapar em direção ao rosto.
 
+</div>
+
+<div class="ex">
+
+<video controls playsinline preload="none" width="540" height="960" poster="/video/abertura-no-peito.jpg" aria-label="Boneco animado, visto de costas, abrindo o elástico na altura do peito"><source src="/video/abertura-no-peito.mp4" type="video/mp4"></video>
+
 ### 2. Abertura na altura do peito (parte alta das costas)
 
 **3 séries de 12 repetições**
@@ -65,6 +77,12 @@ Faça este teste: escolha um elástico e tente 12 repetições. As três última
 3. Segure um segundo e volte devagar
 
 **Erro comum:** subir os ombros em direção às orelhas. Mantenha os ombros baixos e use um elástico leve.
+
+</div>
+
+<div class="ex">
+
+<video controls playsinline preload="none" width="540" height="960" poster="/video/rosca-com-elastico.jpg" aria-label="Boneco animado fazendo a rosca com elástico"><source src="/video/rosca-com-elastico.mp4" type="video/mp4"></video>
 
 ### 3. Rosca (parte da frente do braço)
 
@@ -77,6 +95,12 @@ Faça este teste: escolha um elástico e tente 12 repetições. As três última
 
 **Erro comum:** levar os cotovelos para a frente. Deixe-os colados na cintura.
 
+</div>
+
+<div class="ex">
+
+<video controls playsinline preload="none" width="540" height="960" poster="/video/triceps-acima-da-cabeca.jpg" aria-label="Boneco animado fazendo o tríceps acima da cabeça com elástico"><source src="/video/triceps-acima-da-cabeca.mp4" type="video/mp4"></video>
+
 ### 4. Tríceps acima da cabeça (parte de trás do braço)
 
 **3 séries de 10 repetições em cada braço**
@@ -86,6 +110,12 @@ Faça este teste: escolha um elástico e tente 12 repetições. As três última
 3. Estique o braço de cima e volte devagar
 
 **Erro comum:** abrir o cotovelo para o lado. Se incomodar o ombro, troque por empurrar o elástico para baixo, com ele preso no alto de uma porta por um suporte próprio.
+
+</div>
+
+<div class="ex">
+
+<video controls playsinline preload="none" width="540" height="960" poster="/video/flexao.jpg" aria-label="Boneco animado fazendo flexão com os joelhos apoiados"><source src="/video/flexao.mp4" type="video/mp4"></video>
 
 ### 5. Flexão (peito, ombro e tríceps)
 
@@ -99,6 +129,10 @@ Escolha a versão que você consegue fazer com o corpo reto:
 - **No chão, com os pés apoiados**
 
 **Erro comum:** deixar o quadril cair. Contraia a barriga e o bumbum durante o movimento.
+
+</div>
+
+</div>
 
 ## Descanso e tempo total
 
