@@ -66,7 +66,7 @@ Faça este teste: escolha um elástico e tente 12 repetições. As três última
 
 <div class="ex">
 
-<video controls playsinline preload="none" width="540" height="960" poster="/video/abertura-no-peito.jpg" aria-label="Boneco animado, visto de costas, abrindo o elástico na altura do peito"><source src="/video/abertura-no-peito.mp4" type="video/mp4"></video>
+<video controls playsinline preload="none" width="540" height="960" poster="/video/abertura-no-peito.jpg" aria-label="Boneco animado abrindo o elástico na altura do peito, visto de frente e depois de costas"><source src="/video/abertura-no-peito.mp4" type="video/mp4"></video>
 
 ### 2. Abertura na altura do peito (parte alta das costas)
 
