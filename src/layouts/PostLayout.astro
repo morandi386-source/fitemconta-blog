@@ -108,11 +108,11 @@ const dataFormatada = new Date(pubDate).toLocaleDateString('pt-BR', {
   .prose :global(p) { font-size: 16px; margin-bottom: 16px; color: #2b2b2b; }
   .prose :global(h2) { font-size: 20px; margin: 30px 0 14px; color: #1a1a1a; }
   .prose :global(.exercicios) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 24px; margin: 18px 0 34px; }
-  .prose :global(.ex video) { display: block; width: 100%; height: auto; aspect-ratio: 4/5; border-radius: 14px; background: #14382d; }
+  .prose :global(.ex video) { display: block; width: 100%; height: auto; aspect-ratio: 9/16; border-radius: 14px; background: #14382d; }
   .prose :global(.video-caixa) { position: relative; }
   .prose :global(.play) { position: absolute; inset: 0; width: 100%; border: 0; border-radius: 14px; background: none; cursor: pointer; }
   .prose :global(.play:focus-visible) { outline: 3px solid #1d9e75; outline-offset: 3px; }
-  .prose :global(.play)::after { content: ''; position: absolute; left: 14px; top: 14px; width: 54px; height: 54px; border-radius: 50%; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230f6e56'%3E%3Cpath d='M8 5v14l11-7z'/%3E%3C/svg%3E") center/32px no-repeat; box-shadow: 0 2px 10px rgba(0,0,0,.3); }
+  .prose :global(.play)::after { content: ''; position: absolute; right: 14px; bottom: 14px; width: 54px; height: 54px; border-radius: 50%; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230f6e56'%3E%3Cpath d='M8 5v14l11-7z'/%3E%3C/svg%3E") center/32px no-repeat; box-shadow: 0 2px 10px rgba(0,0,0,.3); }
   .prose :global(.tocando .play)::after { opacity: 0; }
   .prose :global(.ex h3) { margin: 14px 0 2px; line-height: 1.3; }
   .prose :global(.ex p), .prose :global(.ex li) { font-size: 15px; line-height: 1.55; margin-bottom: 8px; }

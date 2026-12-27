@@ -36,7 +36,7 @@ O aquecimento prepara as articulações e deixa o movimento mais solto. Em dias 
 
 <div class="ex">
 
-<video controls muted playsinline preload="none" width="640" height="800" poster="/video/agachamento.jpg" aria-label="Boneco animado agachando de frente e de lado"><source src="/video/agachamento.mp4" type="video/mp4"></video>
+<video controls playsinline preload="none" width="540" height="960" poster="/video/agachamento.jpg" aria-label="Boneco animado agachando de frente e de lado"><source src="/video/agachamento.mp4" type="video/mp4"></video>
 
 ### 1. Agachamento
 
@@ -55,7 +55,7 @@ O aquecimento prepara as articulações e deixa o movimento mais solto. Em dias 
 
 <div class="ex">
 
-<video controls muted playsinline preload="none" width="640" height="800" poster="/video/afundo.jpg" aria-label="Boneco animado dando um passo à frente e descendo"><source src="/video/afundo.mp4" type="video/mp4"></video>
+<video controls playsinline preload="none" width="540" height="960" poster="/video/afundo.jpg" aria-label="Boneco animado dando um passo à frente e descendo"><source src="/video/afundo.mp4" type="video/mp4"></video>
 
 ### 2. Afundo
 
@@ -74,7 +74,7 @@ O aquecimento prepara as articulações e deixa o movimento mais solto. Em dias 
 
 <div class="ex">
 
-<video controls muted playsinline preload="none" width="640" height="800" poster="/video/elevacao-de-quadril.jpg" aria-label="Boneco animado deitado de costas subindo o quadril"><source src="/video/elevacao-de-quadril.mp4" type="video/mp4"></video>
+<video controls playsinline preload="none" width="540" height="960" poster="/video/elevacao-de-quadril.jpg" aria-label="Boneco animado deitado de costas subindo o quadril"><source src="/video/elevacao-de-quadril.mp4" type="video/mp4"></video>
 
 ### 3. Elevação de quadril
 
@@ -93,7 +93,7 @@ O aquecimento prepara as articulações e deixa o movimento mais solto. Em dias 
 
 <div class="ex">
 
-<video controls muted playsinline preload="none" width="640" height="800" poster="/video/agachamento-sumo.jpg" aria-label="Boneco animado agachando com os pés bem afastados"><source src="/video/agachamento-sumo.mp4" type="video/mp4"></video>
+<video controls playsinline preload="none" width="540" height="960" poster="/video/agachamento-sumo.jpg" aria-label="Boneco animado agachando com os pés bem afastados"><source src="/video/agachamento-sumo.mp4" type="video/mp4"></video>
 
 ### 4. Agachamento sumô
 
@@ -112,7 +112,7 @@ O aquecimento prepara as articulações e deixa o movimento mais solto. Em dias 
 
 <div class="ex">
 
-<video controls muted playsinline preload="none" width="640" height="800" poster="/video/panturrilha.jpg" aria-label="Boneco animado subindo na ponta dos pés"><source src="/video/panturrilha.mp4" type="video/mp4"></video>
+<video controls playsinline preload="none" width="540" height="960" poster="/video/panturrilha.jpg" aria-label="Boneco animado subindo na ponta dos pés"><source src="/video/panturrilha.mp4" type="video/mp4"></video>
 
 ### 5. Elevação de panturrilha
 
@@ -131,7 +131,7 @@ O aquecimento prepara as articulações e deixa o movimento mais solto. Em dias 
 
 <div class="ex">
 
-<video controls muted playsinline preload="none" width="640" height="800" poster="/video/agachamento-com-salto.jpg" aria-label="Boneco animado agachando, saltando e pousando com os joelhos dobrados"><source src="/video/agachamento-com-salto.mp4" type="video/mp4"></video>
+<video controls playsinline preload="none" width="540" height="960" poster="/video/agachamento-com-salto.jpg" aria-label="Boneco animado agachando, saltando e pousando com os joelhos dobrados"><source src="/video/agachamento-com-salto.mp4" type="video/mp4"></video>
 
 ### 6. Agachamento com salto
 
