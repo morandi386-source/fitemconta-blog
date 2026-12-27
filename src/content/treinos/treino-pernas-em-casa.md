@@ -31,7 +31,7 @@ Uma observação importante: nenhum exercício queima gordura só de uma região
 
 ## Quantas calorias esse treino gasta
 
-Fica entre 150 e 200 kcal, em média, para um treino completo de cerca de 40 minutos. É uma estimativa feita com o valor que o Compêndio de Atividades Físicas dá para exercícios com o peso do corpo em esforço moderado, como agachamentos e afundos: 3,8 METs. A conta é simples: METs × seu peso em kg × horas de treino.
+Fica entre 150 e 200 kcal, em média, para um treino completo de cerca de 40 minutos. É uma estimativa feita com o valor que o Compêndio de Atividades Físicas dá para exercícios com o peso do corpo em esforço moderado, como agachamentos e afundos: 3,8 METs. MET é uma medida de intensidade: 1 MET é o gasto do corpo em repouso, então 3,8 METs significa gastar cerca de 3,8 vezes mais energia do que parado. A conta é simples: METs × seu peso em kg × horas de treino.
 
 | Seu peso | Gasto estimado em 40 minutos |
 |---|---|
