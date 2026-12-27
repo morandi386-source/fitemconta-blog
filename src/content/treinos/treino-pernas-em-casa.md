@@ -1,6 +1,6 @@
 ---
 title: "Treino de pernas em casa: 6 exercícios sem equipamento, com vídeo"
-description: "Vídeo e passo a passo de cada exercício, erros comuns, versões mais leves e um plano de 4 semanas."
+description: "Por que treinar pernas, quantas calorias o treino gasta, vídeo e passo a passo de cada exercício, versões mais leves e um plano de 4 semanas."
 pubDate: 2026-12-23
 categoria: "treinos"
 image: "/img/treino-pernas.jpg"
@@ -20,6 +20,26 @@ tags: ["treino", "pernas", "casa"]
 Este treino usa só o peso do corpo e trabalha coxas, glúteos e panturrilhas. Cabe na sala de casa: basta um espaço do tamanho de um tapete.
 
 Cada exercício tem um vídeo curto, com a parte que mais trabalha em laranja, e uma versão mais leve para quem está começando.
+
+## Por que treinar pernas
+
+As pernas têm os maiores músculos do corpo: coxas, glúteos e panturrilhas. A Organização Mundial da Saúde recomenda que adultos façam exercícios de fortalecimento muscular, envolvendo os principais grupos de músculos, em dois ou mais dias por semana. Um treino de pernas em casa já cumpre boa parte disso.
+
+Na prática, pernas mais fortes ajudam em coisas do dia a dia: subir escada sem se cansar, levantar do sofá, carregar a compra, passar mais tempo em pé sem incômodo. Também dão base para outras atividades, como caminhar, correr ou pedalar.
+
+Uma observação importante: nenhum exercício queima gordura só de uma região do corpo. Treinar pernas fortalece os músculos delas. Mudança no peso depende do conjunto, que inclui alimentação, sono e regularidade.
+
+## Quantas calorias esse treino gasta
+
+Fica entre 150 e 200 kcal, em média, para um treino completo de cerca de 40 minutos. É uma estimativa feita com o valor que o Compêndio de Atividades Físicas dá para exercícios com o peso do corpo em esforço moderado, como agachamentos e afundos: 3,8 METs. A conta é simples: METs × seu peso em kg × horas de treino.
+
+| Seu peso | Gasto estimado em 40 minutos |
+|---|---|
+| 60 kg | cerca de 150 kcal |
+| 70 kg | cerca de 175 kcal |
+| 80 kg | cerca de 200 kcal |
+
+Use o número como referência e não como regra. O gasto real muda com a sua idade, com a intensidade e com o tempo de descanso entre as séries. Com pausas longas, ele tende a ser menor. Por isso, o treino vale mais pela força que ele constrói do que pelas calorias. Não compense o treino comendo menos nem use essa conta para montar dieta.
 
 ## Antes de começar: 4 minutos de aquecimento
 
@@ -179,5 +199,7 @@ As três últimas repetições de cada série devem ser difíceis, mas com o mov
 ## Quando parar
 
 Sentir a musculatura cansada, ou dolorida no dia seguinte, é comum. Pare se tiver dor aguda no joelho, no quadril ou nas costas, tontura ou falta de ar fora do normal.
+
+**Fontes:** [Diretrizes de atividade física da OMS, 2020](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity) · [Compêndio de Atividades Físicas, código 02022](https://pacompendium.com/conditioning-exercise)
 
 *Este conteúdo é informativo e não substitui a orientação de um profissional de educação física. Se você tem lesão, está grávida, tem alguma condição de saúde ou está parado há muito tempo, fale com um médico antes de começar.*
