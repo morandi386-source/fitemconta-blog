@@ -3,7 +3,13 @@ title: "Lanche da tarde: como montar e 10 ideias doces e salgadas"
 description: "Por que a fome aperta no meio da tarde, como combinar os alimentos e o que levar para o trabalho."
 pubDate: 2026-12-28
 categoria: "alimentacao"
+
 image: "https://images.pexels.com/photos/11182247/pexels-photo-11182247.jpeg?auto=compress&cs=tinysrgb&w=1200"
+achadinho:
+  nome: "Kit com 10 potes de vidro de 640 ml, com tampa"
+  link: "https://meli.la/1Rp3JEB"
+  imagem: "https://http2.mlstatic.com/D_NQ_NP_628438-MLA116953128816_092026-O.webp"
+  icone: "ti-bowl"
 tags: ["alimentacao", "lanches", "economia"]
 ---
 

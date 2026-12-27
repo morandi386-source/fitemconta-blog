@@ -4,6 +4,11 @@ description: "O que é MET, como transformar esse número em calorias, uma tabel
 pubDate: 2027-01-04
 categoria: "treinos"
 image: "https://images.pexels.com/photos/8846529/pexels-photo-8846529.jpeg?auto=compress&cs=tinysrgb&w=1200"
+achadinho:
+  nome: "Tênis masculino esportivo Fila Progress Lite, para treino e caminhada"
+  link: "https://meli.la/1XpCm7z"
+  imagem: "https://http2.mlstatic.com/D_NQ_NP_918034-MLA115589511509_082026-O-tenis-masculino-esportivo-fila-progress-lite-treino-academia.webp"
+  icone: "ti-run"
 tags: ["treinos", "calorias", "METs"]
 ---
 
