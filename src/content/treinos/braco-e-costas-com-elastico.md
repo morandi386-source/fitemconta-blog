@@ -48,13 +48,13 @@ Faça este teste: escolha um elástico e tente 12 repetições. As três última
 
 <div class="ex">
 
-<video controls playsinline preload="none" width="540" height="960" poster="/video/remada-sentada.jpg" aria-label="Boneco animado sentado fazendo a remada com elástico"><source src="/video/remada-sentada.mp4" type="video/mp4"></video>
+<video controls playsinline preload="none" width="540" height="960" poster="/video/remada-sentada.jpg" aria-label="Boneco animado fazendo a remada com elástico"><source src="/video/remada-sentada.mp4" type="video/mp4"></video>
 
-### 1. Remada sentada (costas)
+### 1. Remada (costas)
 
 **3 séries de 12 repetições**
 
-1. Sente no chão com as pernas esticadas e os joelhos um pouco dobrados
+1. Sente no chão com as pernas esticadas
 2. Passe o elástico pela sola dos pés e segure uma ponta em cada mão
 3. Com as costas retas, puxe os cotovelos para trás, rente ao corpo
 4. Aproxime as escápulas, os ossos das costas, e segure um segundo
@@ -90,7 +90,7 @@ Faça este teste: escolha um elástico e tente 12 repetições. As três última
 
 1. Pise no meio do elástico com os pés na largura do quadril
 2. Segure as pontas com as palmas para cima
-3. Dobre os cotovelos e leve as mãos até os ombros
+3. Mantendo os cotovelos colados na cintura, dobre só os antebraços e leve as mãos até os ombros
 4. Desça contando até três, sem soltar
 
 **Erro comum:** levar os cotovelos para a frente. Deixe-os colados na cintura.
@@ -107,7 +107,7 @@ Faça este teste: escolha um elástico e tente 12 repetições. As três última
 
 1. Segure uma ponta atrás das costas, na altura da cintura
 2. Com a outra mão, pegue o elástico atrás da cabeça, com o cotovelo apontando para cima
-3. Estique o braço de cima e volte devagar
+3. Mantendo o braço parado, estique o antebraço para cima e volte devagar
 
 **Erro comum:** abrir o cotovelo para o lado. Se incomodar o ombro, troque por empurrar o elástico para baixo, com ele preso no alto de uma porta por um suporte próprio.
 
