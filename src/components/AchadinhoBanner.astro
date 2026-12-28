@@ -15,7 +15,7 @@ const { nome, imagem, link, icone = 'ti-shopping-bag' } = Astro.props;
     <p class="label">Achadinho relacionado</p>
     <p class="nome">{nome}</p>
   </div>
-  <a class="btn-oferta" href={link} target="_blank" rel="noopener sponsored">Ver preço</a>
+  <a class="btn-oferta" href={link} target="_blank" rel="noopener sponsored" aria-label={`Ver ${nome} no Mercado Livre`}>Ver no Mercado Livre</a>
 </div>
 
 <style>

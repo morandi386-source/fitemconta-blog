@@ -32,15 +32,44 @@ const leiaTambem = [
   ...todos.filter((p) => p.collection === categoria),
   ...todos.filter((p) => p.collection !== categoria),
 ].slice(0, 3);
+const site = 'https://fitemconta.com';
+const urlPost = `${site}${caminhoAtual}`;
+const imgAbs = image ? (image.startsWith('http') ? image : `${site}${image}`) : undefined;
+const dataISO = new Date(pubDate).toISOString();
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: title,
+    description,
+    datePublished: dataISO,
+    dateModified: dataISO,
+    inLanguage: 'pt-BR',
+    mainEntityOfPage: urlPost,
+    ...(imgAbs ? { image: [imgAbs] } : {}),
+    author: { '@type': 'Organization', name: 'Fit em Conta', url: `${site}/sobre` },
+    publisher: { '@type': 'Organization', name: 'Fit em Conta', url: site },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Início', item: `${site}/` },
+      { '@type': 'ListItem', position: 2, name: categoriaLabel[categoria] ?? categoria, item: `${site}/${categoria}` },
+      { '@type': 'ListItem', position: 3, name: title },
+    ],
+  },
+];
 ---
 <BaseLayout title={title} description={description} image={image} wide>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <div class="post-grid">
   <div class="main-col">
     {image && <img class="cover" src={image} alt={title} />}
     <div class="article-wrap">
       <p class="eyebrow" style={`color:${color}`}>{categoriaLabel[categoria] ?? categoria}</p>
       <h1>{title}</h1>
-      <p class="meta">Publicado em {dataFormatada}</p>
+      <p class="meta">Publicado em {dataFormatada} · <a href="/sobre">Como fazemos os textos</a></p>
 
       {achadinho && <AchadinhoBanner {...achadinho} />}
 
