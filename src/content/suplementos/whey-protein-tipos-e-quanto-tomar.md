@@ -4,6 +4,16 @@ description: "O que é o whey, como calcular a proteína do seu dia e como compa
 pubDate: 2027-01-01
 categoria: "suplementos"
 image: "https://images.pexels.com/photos/12625114/pexels-photo-12625114.jpeg?auto=compress&cs=tinysrgb&w=1200"
+achadinho:
+  nome: "Whey protein concentrado Dux, pote de 900 g, sabor baunilha, 20 g de proteína por porção"
+  link: "https://meli.la/1CJ9w7t"
+  imagem: "https://http2.mlstatic.com/D_NQ_NP_654188-MLA99851239987_112025-O.webp"
+  icone: "ti-flask"
+achadinho2:
+  nome: "Coqueteleira shaker de 600 ml, sem BPA"
+  link: "https://meli.la/1Ahe3tf"
+  imagem: "https://http2.mlstatic.com/D_NQ_NP_925399-MLA113613466361_062026-O.webp"
+  icone: "ti-bottle"
 tags: ["suplementos", "whey", "proteina"]
 ---
 
