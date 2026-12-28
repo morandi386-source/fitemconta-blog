@@ -202,6 +202,11 @@ Fotos: conjunto https://http2.mlstatic.com/D_NQ_NP_700933-MLB102317230236_122025
 
 Não usar: relógio GPS (https://meli.la/1F76owo), anúncio pausado em 24/12.
 
+### Mais achadinhos nos posts (decisão do Rodrigo em 28/12/2026)
+- Todo post novo leva **2 produtos de afiliado** dentro do texto (`achadinho` e `achadinho2`), com link real do perfil de afiliado.
+- Além disso, a **coluna lateral** de cada post mostra até 3 produtos da mesma categoria, sozinha, a partir de `src/data/achadinhos.ts`. Para entrar um produto novo, basta acrescentar uma linha lá (só com link real `meli.la` gerado e salvo em "Minhas recomendações").
+- Não repetir no lateral o produto que já aparece dentro do post (o site já evita isso).
+
 ## Vídeos de exercício
 - Boneco próprio do Fit em Conta, gerado em código. Pasta video-tools: r2.c desenha, ex.py tem as poses, film.py monta
 - Um vídeo por exercício, 2 por linha no post. Versão do site: 640x800, sem título. Versão para Pinterest: 1080x1920, com título e chamada

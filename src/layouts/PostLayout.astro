@@ -1,6 +1,7 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 import AchadinhoBanner from '../components/AchadinhoBanner.astro';
+import PostLateral from '../components/PostLateral.astro';
 import { getPosts } from '../lib/posts';
 
 const { frontmatter } = Astro.props;
@@ -19,8 +20,9 @@ const catColors: Record<string, string> = {
 const color = catColors[categoria] || '#0f6e56';
 
 const dataFormatada = new Date(pubDate).toLocaleDateString('pt-BR', {
-  day: '2-digit', month: 'long', year: 'numeric',
+  day: '2-digit', month: 'long', year: 'numeric', timeZone: 'UTC',
 });
+const linksNoPost = [achadinho?.link, achadinho2?.link].filter(Boolean) as string[];
 
 // "Leia também": até 3 outros posts já publicados, começando pela mesma categoria
 const caminhoAtual = Astro.url.pathname.replace(/\/$/, '');
@@ -31,7 +33,8 @@ const leiaTambem = [
   ...todos.filter((p) => p.collection !== categoria),
 ].slice(0, 3);
 ---
-<BaseLayout title={title} description={description} image={image}>
+<BaseLayout title={title} description={description} image={image} wide>
+  <div class="post-grid">
   <div class="main-col">
     {image && <img class="cover" src={image} alt={title} />}
     <div class="article-wrap">
@@ -65,6 +68,8 @@ const leiaTambem = [
       )}
     </div>
   </div>
+  <PostLateral categoria={categoria} caminho={caminhoAtual} linksNoPost={linksNoPost} />
+  </div>
 </BaseLayout>
 
 <script>
@@ -96,9 +101,20 @@ const leiaTambem = [
 </script>
 
 <style>
-  .main-col {
-    max-width: 720px;
+  .post-grid {
+    max-width: 1180px;
     margin: 24px auto 0;
+    padding: 0 20px 20px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 28px;
+    align-items: start;
+  }
+  .main-col { min-width: 0; }
+  .post-grid > :global(.lateral) { position: sticky; top: 20px; }
+  @media (max-width: 1020px) {
+    .post-grid { grid-template-columns: minmax(0, 1fr); max-width: 760px; }
+    .post-grid > :global(.lateral) { position: static; }
   }
   .cover {
     display: block;
@@ -112,7 +128,7 @@ const leiaTambem = [
     background: #fff;
     border: 1px solid #ebebe6;
     border-radius: 16px;
-    padding: 36px 40px 40px;
+    padding: 40px 48px 44px;
   }
   @media (max-width: 640px) {
     .article-wrap { padding: 24px 20px 28px; border-radius: 12px; }

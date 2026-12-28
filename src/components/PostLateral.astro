@@ -1,0 +1,92 @@
+---
+import { getPosts } from '../lib/posts';
+import { produtos } from '../data/achadinhos';
+
+interface Props {
+  categoria: string;
+  /** Caminho do post aberto (ex.: /treinos/meu-post) e links já mostrados dentro dele */
+  caminho: string;
+  linksNoPost: string[];
+}
+const { categoria, caminho, linksNoPost } = Astro.props;
+
+// Até 3 produtos da mesma categoria que ainda não aparecem dentro do post; completa com produtos gerais
+const livres = produtos.filter((p) => !linksNoPost.includes(p.link));
+const sugeridos = [
+  ...livres.filter((p) => p.categorias[0] === categoria),
+  ...livres.filter((p) => p.categorias[0] !== categoria && p.categorias.includes(categoria)),
+].slice(0, 3);
+
+const recentes = (await getPosts('treinos', 'alimentacao', 'suplementos'))
+  .filter((p) => `/${p.collection}/${p.slug}` !== caminho)
+  .slice(0, 4);
+const icones: Record<string, string> = { treinos: 'ti-barbell', alimentacao: 'ti-salad', suplementos: 'ti-pill' };
+---
+<aside class="lateral">
+  {sugeridos.length > 0 && (
+    <section class="caixa">
+      <h2>Achadinhos</h2>
+      <ul class="produtos">
+        {sugeridos.map((p) => (
+          <li>
+            <a href={p.link} target="_blank" rel="noopener sponsored">
+              <span class="foto">
+                {p.imagem ? <img src={p.imagem} alt="" loading="lazy" /> : <i class={`ti ${p.icone}`} aria-hidden="true"></i>}
+              </span>
+              <span class="texto">
+                <span class="nome">{p.nome}</span>
+                <span class="ver">Ver preço</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <section class="caixa">
+    <h2>Ferramentas grátis</h2>
+    <ul class="ferramentas">
+      <li><a href="/ferramentas/calculadora"><i class="ti ti-calculator" aria-hidden="true"></i> Calculadora de calorias e macros</a></li>
+      <li><a href="/ferramentas/objetivo"><i class="ti ti-target-arrow" aria-hidden="true"></i> Qual é o seu objetivo?</a></li>
+    </ul>
+  </section>
+
+  {recentes.length > 0 && (
+    <section class="caixa">
+      <h2>Últimos posts</h2>
+      <ul class="recentes">
+        {recentes.map((p) => (
+          <li>
+            <a href={`/${p.collection}/${p.slug}`}>
+              <i class={`ti ${icones[p.collection]}`} aria-hidden="true"></i>
+              <span>{p.data.title}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+</aside>
+
+<style>
+  .lateral { display: flex; flex-direction: column; gap: 18px; }
+  .caixa { background: #fff; border: 1px solid #ebebe6; border-radius: 16px; padding: 20px 20px 18px; }
+  .caixa h2 { font-family: 'Outfit', sans-serif; font-size: 17px; margin: 0 0 14px; color: #161616; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  .produtos { display: flex; flex-direction: column; gap: 12px; }
+  .produtos a { display: flex; gap: 12px; align-items: center; text-decoration: none; background: #fdf7ec; border: 1px solid #f0dfb8; border-radius: 12px; padding: 10px; }
+  .produtos a:hover { border-color: #e6c273; }
+  .foto { width: 64px; height: 64px; flex-shrink: 0; border-radius: 8px; background: #f8ecd4; display: flex; align-items: center; justify-content: center; overflow: hidden; color: #ba7517; font-size: 28px; }
+  .foto img { width: 100%; height: 100%; object-fit: cover; }
+  .texto { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .nome { font-size: 13.5px; line-height: 1.35; color: #3b2a07; font-weight: 600; }
+  .ver { font-size: 12px; font-weight: 700; color: #854f0b; }
+  .ferramentas { display: flex; flex-direction: column; gap: 10px; }
+  .ferramentas a { display: flex; gap: 10px; align-items: center; text-decoration: none; color: #0f6e56; font-size: 14.5px; font-weight: 500; line-height: 1.35; }
+  .ferramentas i { font-size: 20px; flex-shrink: 0; }
+  .recentes { display: flex; flex-direction: column; gap: 12px; }
+  .recentes a { display: flex; gap: 10px; align-items: flex-start; text-decoration: none; color: #1a1a1a; font-size: 14.5px; line-height: 1.4; font-weight: 500; }
+  .recentes a:hover span { color: #0f6e56; text-decoration: underline; }
+  .recentes i { color: #1d9e75; font-size: 18px; margin-top: 1px; flex-shrink: 0; }
+</style>
