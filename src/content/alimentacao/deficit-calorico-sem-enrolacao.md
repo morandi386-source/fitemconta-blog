@@ -32,12 +32,12 @@ Uma redução moderada, de **300 a 500 calorias por dia**, é usada com frequên
 
 Se você tem diabetes, pressão alta ou outra condição de saúde, ou pensa em uma mudança grande, faça esse plano com um médico ou nutricionista. O posto de saúde (UBS) oferece esse atendimento de graça.
 
-## O que ajuda no dia a dia
+## Hábitos que ajudam
 
 1. **Lembrar das bebidas e dos molhos:** suco, refrigerante, azeite e maionese também entram na conta
 2. **Manter a proteína e os vegetais:** eles ajudam a segurar a fome
 3. **Usar uma balança de cozinha no começo:** ajuda a conhecer as porções, mas não é obrigatória
-4. **Mudar uma coisa de cada vez:** trocar o refrigerante do almoço por água já é um começo
+4. **Mudar um hábito por vez:** trocar o refrigerante do almoço por água já é um começo
 
 ## Além da balança
 

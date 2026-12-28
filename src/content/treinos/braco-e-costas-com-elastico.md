@@ -25,7 +25,7 @@ Neste post você aprende como o elástico funciona, como fazer cada exercício e
 
 Com um halter, o peso é o mesmo do começo ao fim do movimento. Com o elástico, a resistência cresce conforme ele estica: o começo é mais leve e o final é mais pesado.
 
-Isso muda duas coisas na prática:
+Na prática, isso vira duas regras:
 
 - **O final do movimento é a parte mais importante.** Segure um segundo ali antes de voltar.
 - **A volta precisa ser devagar.** Se você solta de uma vez, o elástico puxa seu braço e o músculo quase não trabalha. Conte até três na volta.
