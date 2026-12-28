@@ -25,7 +25,9 @@ Cada exercício tem um vídeo curto, com a parte que mais trabalha em laranja, e
 
 As pernas têm os maiores músculos do corpo: coxas, glúteos e panturrilhas. A Organização Mundial da Saúde recomenda que adultos façam exercícios de fortalecimento muscular, envolvendo os principais grupos de músculos, em dois ou mais dias por semana. Um treino de pernas em casa já cumpre boa parte disso.
 
-Na prática, pernas mais fortes ajudam em coisas do dia a dia: subir escada sem se cansar, levantar do sofá, carregar a compra, passar mais tempo em pé sem incômodo. Também dão base para outras atividades, como caminhar, correr ou pedalar.
+Você usa as pernas o dia inteiro sem perceber. Cada degrau de escada, cada vez que levanta do sofá ou agacha para pegar algo no chão, cada sacola do mercado carregada até a porta de casa pede coxas, glúteos e panturrilhas. Com esses músculos fortes, o movimento sai com menos esforço. Com eles fracos, é ali que o cansaço aparece primeiro, e a escada começa a parecer mais longa do que é.
+
+Os exercícios deste treino repetem justamente esses gestos: o agachamento é sentar e levantar, o afundo é subir um degrau, e a panturrilha é ficar na ponta dos pés para alcançar a prateleira de cima. Quem caminha, corre ou pedala também ganha, porque as mesmas pernas sustentam o corpo a cada passada ou pedalada.
 
 Uma observação importante: nenhum exercício queima gordura só de uma região do corpo. Treinar pernas fortalece os músculos delas. Mudança no peso depende do conjunto, que inclui alimentação, sono e regularidade.
 

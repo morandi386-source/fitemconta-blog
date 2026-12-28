@@ -47,6 +47,13 @@ Peso é assunto sensível, com o mesmo cuidado de temas como raça e orientaçã
 - Lembrar que cada corpo responde de um jeito e indicar profissional de saúde quando couber
 - Em treino, sempre oferecer adaptação
 
+## Frases fracas não entram (decisão do Rodrigo em 27/12)
+Frase genérica "mata" o post. Antes de publicar, reler procurando e reescrevendo:
+- Lista solta de benefícios que serviria para qualquer assunto ("ajuda no dia a dia: subir escada, levantar do sofá, carregar compras")
+- Frases vagas como "melhora a saúde", "traz mais disposição", "é importante para o corpo", "fundamental", "essencial"
+- Qualquer frase que caberia, sem mudar nada, em outro post
+Como escrever no lugar: uma cena concreta que o leitor reconhece, ligada ao exercício ou ao alimento do post (o agachamento é sentar e levantar; o afundo é subir um degrau). Sem número, fonte ou exemplo real, a frase é cortada.
+
 ## Checagem antes de publicar (lição do post do LinkedIn, 24/12)
 - Conferir em fonte confiável toda regra, número ou promessa
 - Dizer para quem vale e quando não vale
