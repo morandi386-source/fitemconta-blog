@@ -1,5 +1,121 @@
 # Calendário editorial — Fit em Conta
 
+# Política editorial (aprovada pelo Rodrigo em 27/12/2026)
+Regras de tudo o que se escreve e publica. Valem acima das seções abaixo quando houver conflito.
+
+## 1. Tom e estilo
+
+**Fazemos**
+- Ir direto à informação, com frases simples e exemplos práticos
+- Dar nome ao que se quer dizer: a escada, o sofá, a sacola do mercado
+- Terminar o post na última informação útil
+
+**Não fazemos**
+- Frases genéricas que caberiam em qualquer post ("melhora a saúde", "traz mais disposição", "fundamental", "essencial")
+- Palavras vazias: "coisas", "diversos", "vários motivos" sem listar, "dia a dia" sem dizer o quê
+- Fórmulas prontas: "não é X, é Y", "o segredo é", "sem mistério", "sem enrolação", "de verdade", "o resto é detalhe"
+- Travessão no meio da frase
+- Lição de moral ou resumo de efeito no fim
+
+## 2. Informação e fontes
+
+**Fazemos**
+- Conferir em fonte confiável (OMS, Ministério da Saúde, sociedades médicas, Compêndio de Atividades Físicas, estudos publicados) toda regra, número ou promessa
+- Dizer para quem vale e quando não vale
+- Chamar de estimativa o que é estimativa, e explicar de onde vem a conta
+- Listar as fontes no fim do post quando houver número, regra ou recomendação
+
+**Não fazemos**
+- Inventar número, estudo ou porcentagem
+- Repetir número de memória sem conferir
+
+## 3. Peso e corpo (assunto sensível)
+
+**Fazemos**
+- Lembrar que cada corpo responde de um jeito
+- Indicar profissional de saúde quando couber
+- Em treino, oferecer sempre a versão mais leve e dizer quando parar
+
+**Não fazemos**
+- Dizer que emagrecer é fácil, simples ou rápido
+- Prometer quilos ou prazo
+- Tratar peso como culpa, preguiça ou falta de esforço
+- Usar "peso ideal", "antes e depois" ou comparar corpos
+- Piadas ou comentários sobre corpo, raça, gênero, orientação sexual, idade ou deficiência
+- Sugerir compensar uma refeição com treino, ou montar dieta em cima de estimativa de calorias
+
+## 4. Saúde, alimentação e suplementos
+
+**Fazemos**
+- Avisar no fim que o conteúdo é informativo e não substitui profissional
+- Mandar para o médico quem tem doença, está grávida, toma remédio ou tem lesão
+- Citar a dose pela fonte ou pelo rótulo, sempre com o limite
+
+**Não fazemos**
+- Prometer efeito de suplemento ("queima gordura", "acelera o metabolismo")
+- Dizer que um alimento ou suplemento cura, trata ou previne doença
+- Indicar dieta restritiva, jejum prolongado ou corte total de um grupo de alimentos
+- Indicar dose acima do que a fonte ou o rótulo permitem
+
+## 5. Experiência pessoal
+
+**Fazemos**
+- Usar só frases que o Rodrigo contou
+- Sem resposta dele, o post sai sem a frase
+
+**Não fazemos**
+- Inventar experiência, depoimento ou história de leitor
+
+## 6. Afiliados e produtos
+
+**Fazemos**
+- Usar só link de afiliado real, do perfil FIT em CONTA (Mercado Livre)
+- Escolher produto ligado ao assunto do post, com foto do produto
+- Deixar o post sem produto quando não houver um que combine
+- Manter o aviso de afiliados no rodapé e nos termos
+
+**Não fazemos**
+- Link de exemplo ou link de terceiro
+- Preço fixo no texto, porque o preço muda
+- Frase de afiliado dentro do cartão do produto
+- Usar produto com anúncio pausado ou desconto que parece inflado
+- Recomendar produto que não conferimos na página
+
+## 7. Imagens e vídeos
+
+**Fazemos**
+- Fotos de bancos livres, imagens próprias ou o boneco 3D do Fit em Conta
+- Marcar "modificado por IA" no Pinterest nos pins com pessoa gerada por IA
+- Texto alternativo descrevendo o que se vê
+
+**Não fazemos**
+- Foto de pessoa real sem autorização
+- Imagem de "antes e depois" ou de corpo como meta
+- Imagem de marca ou de personagem protegido
+
+## 8. Revisão antes de publicar
+
+1. Reler procurando frase fraca, palavra vazia e promessa
+2. Conferir cada número e regra na fonte
+3. Conferir links, fotos e produtos
+4. O Rodrigo lê e aprova
+5. Só depois o post vai para o repositório, com a data marcada
+
+## 9. Depois de publicado
+
+- Erro de informação é corrigido assim que for encontrado
+- Mudanças grandes ficam anotadas no próprio post
+- Envios ao site são agrupados, para gastar menos deploys do Netlify
+
+## 10. A definir
+
+- Mostrar a data de atualização no fim de cada post?
+- Citar marca de suplemento no texto, ou só no cartão de produto?
+- Aceitar produto de afiliado de suplemento com marca desconhecida?
+
+---
+
+
 Frequência: segunda (alimentação), quarta (treino), sexta (suplemento). Publicação automática por volta das 7h.
 
 ## Já publicados (6)
