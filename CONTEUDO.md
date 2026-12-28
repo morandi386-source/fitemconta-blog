@@ -206,6 +206,9 @@ Não usar: relógio GPS (https://meli.la/1F76owo), anúncio pausado em 24/12.
 - Todo post novo leva **2 produtos de afiliado** dentro do texto (`achadinho` e `achadinho2`), com link real do perfil de afiliado.
 - Além disso, a **coluna lateral** de cada post mostra até 3 produtos da mesma categoria, sozinha, a partir de `src/data/achadinhos.ts`. Para entrar um produto novo, basta acrescentar uma linha lá (só com link real `meli.la` gerado e salvo em "Minhas recomendações").
 - Não repetir no lateral o produto que já aparece dentro do post (o site já evita isso).
+- **Cada página usa links de afiliado diferentes** (decisão do Rodrigo em 28/12/2026). Antes de escrever um post novo, escolher 2 produtos que ainda não estejam em nenhum outro post. Se não houver produto livre, gerar link novo no perfil de afiliado do Mercado Livre, salvar na lista do Rodrigo e acrescentar em `src/data/achadinhos.ts`. Nunca inventar link.
+- O build roda `scripts/verificar-afiliados.mjs`, que avisa (sem derrubar o build) quando um link aparece em mais de um post. Os 3 posts de alimentação que já repetem o link dos potes estão nesse aviso e devem ganhar produtos novos quando houver links.
+- A coluna lateral varia sozinha de uma página para outra.
 
 ## Vídeos de exercício
 - Boneco próprio do Fit em Conta, gerado em código. Pasta video-tools: r2.c desenha, ex.py tem as poses, film.py monta

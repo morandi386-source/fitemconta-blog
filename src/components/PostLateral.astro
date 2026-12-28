@@ -12,9 +12,13 @@ const { categoria, caminho, linksNoPost } = Astro.props;
 
 // Até 3 produtos da mesma categoria que ainda não aparecem dentro do post; completa com produtos gerais
 const livres = produtos.filter((p) => !linksNoPost.includes(p.link));
+// Cada página mostra uma seleção diferente: a ordem muda conforme o endereço do post
+const mistura = (txt: string) => [...txt].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+const variar = (lista: typeof produtos) =>
+  [...lista].sort((a, b) => mistura(caminho + a.link) - mistura(caminho + b.link));
 const sugeridos = [
-  ...livres.filter((p) => p.categorias[0] === categoria),
-  ...livres.filter((p) => p.categorias[0] !== categoria && p.categorias.includes(categoria)),
+  ...variar(livres.filter((p) => p.categorias[0] === categoria)),
+  ...variar(livres.filter((p) => p.categorias[0] !== categoria && p.categorias.includes(categoria))),
 ].slice(0, 3);
 
 const recentes = (await getPosts('treinos', 'alimentacao', 'suplementos'))
