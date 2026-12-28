@@ -6,8 +6,11 @@ interface Props {
   description: string;
   /** Usa a largura toda da tela (home) em vez da coluna central */
   wide?: boolean;
+  /** Imagem de pré-visualização ao compartilhar (caminho ou endereço completo) */
+  image?: string;
 }
-const { title, description, wide = false } = Astro.props;
+const { title, description, wide = false, image } = Astro.props;
+const ogImage = image ? new URL(image, Astro.site).href : undefined;
 
 // Botão Voltar: destino usado quando a pessoa chegou direto por um link (WhatsApp, Google...)
 const partes = Astro.url.pathname.split('/').filter(Boolean);
@@ -25,7 +28,10 @@ const voltarPara = partes.length > 1 && categorias.includes(partes[0]) ? `/${par
   <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
-  <meta property="og:type" content="website" />
+  <meta property="og:type" content={ogImage ? 'article' : 'website'} />
+  <meta property="og:site_name" content="Fit em Conta" />
+  {ogImage && <meta property="og:image" content={ogImage} />}
+  <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 import AchadinhoBanner from '../components/AchadinhoBanner.astro';
+import { getPosts } from '../lib/posts';
 
 const { frontmatter } = Astro.props;
 const { title, description, pubDate, categoria, achadinho, achadinho2, tags, image } = frontmatter;
@@ -20,8 +21,17 @@ const color = catColors[categoria] || '#0f6e56';
 const dataFormatada = new Date(pubDate).toLocaleDateString('pt-BR', {
   day: '2-digit', month: 'long', year: 'numeric',
 });
+
+// "Leia também": até 3 outros posts já publicados, começando pela mesma categoria
+const caminhoAtual = Astro.url.pathname.replace(/\/$/, '');
+const todos = (await getPosts('treinos', 'alimentacao', 'suplementos'))
+  .filter((p) => `/${p.collection}/${p.slug}` !== caminhoAtual);
+const leiaTambem = [
+  ...todos.filter((p) => p.collection === categoria),
+  ...todos.filter((p) => p.collection !== categoria),
+].slice(0, 3);
 ---
-<BaseLayout title={title} description={description}>
+<BaseLayout title={title} description={description} image={image}>
   <div class="main-col">
     {image && <img class="cover" src={image} alt={title} />}
     <div class="article-wrap">
@@ -36,6 +46,17 @@ const dataFormatada = new Date(pubDate).toLocaleDateString('pt-BR', {
       </article>
 
       {achadinho2 && <AchadinhoBanner {...achadinho2} />}
+
+      {leiaTambem.length > 0 && (
+        <nav class="leia-tambem" aria-label="Leia também">
+          <h2>Leia também</h2>
+          <ul>
+            {leiaTambem.map((p) => (
+              <li><a href={`/${p.collection}/${p.slug}`}>{p.data.title}</a></li>
+            ))}
+          </ul>
+        </nav>
+      )}
 
       {tags?.length > 0 && (
         <div class="tags">
@@ -124,6 +145,12 @@ const dataFormatada = new Date(pubDate).toLocaleDateString('pt-BR', {
   .prose :global(th) { background: #eef7f3; }
   @media (max-width: 640px) { .prose :global(table) { font-size: 14px; } .prose :global(th), .prose :global(td) { padding: 7px 8px; } }
   .prose :global(li) { font-size: 16px; margin-bottom: 8px; color: #2b2b2b; }
+  .leia-tambem { margin-top: 34px; border-top: 1px solid #ebebe6; padding-top: 22px; }
+  .leia-tambem h2 { font-family: 'Outfit', sans-serif; font-size: 18px; margin: 0 0 10px; color: #0f6e56; }
+  .leia-tambem ul { list-style: none; margin: 0; padding: 0; }
+  .leia-tambem li { margin: 0 0 8px; }
+  .leia-tambem a { color: #1a1a1a; text-decoration: none; font-weight: 500; border-bottom: 1px solid #cfe5dc; }
+  .leia-tambem a:hover { color: #0f6e56; }
   .tags {
     display: flex;
     gap: 8px;
