@@ -53,7 +53,7 @@ Faça este teste: escolha um elástico e tente 12 repetições. As três última
 
 <div class="ex">
 
-<video controls playsinline preload="none" width="540" height="960" poster="/video/remada-sentada.jpg" aria-label="Boneco animado fazendo a remada com elástico"><source src="/video/remada-sentada.mp4" type="video/mp4"></video>
+<video controls playsinline preload="none" width="540" height="960" poster="/video/remada-sentada.jpg" aria-label="Homem sentado no chão fazendo a remada com elástico, visto de lado"><source src="/video/remada-sentada.mp4" type="video/mp4"></video>
 
 ### 1. Remada (costas)
 
@@ -87,7 +87,7 @@ Faça este teste: escolha um elástico e tente 12 repetições. As três última
 
 <div class="ex">
 
-<video controls playsinline preload="none" width="540" height="960" poster="/video/rosca-com-elastico.jpg" aria-label="Boneco animado fazendo a rosca com elástico"><source src="/video/rosca-com-elastico.mp4" type="video/mp4"></video>
+<video controls playsinline preload="none" width="540" height="960" poster="/video/rosca-com-elastico.jpg" aria-label="Homem em pé fazendo a rosca com elástico, com os cotovelos colados na cintura"><source src="/video/rosca-com-elastico.mp4" type="video/mp4"></video>
 
 ### 3. Rosca (parte da frente do braço)
 
@@ -104,7 +104,7 @@ Faça este teste: escolha um elástico e tente 12 repetições. As três última
 
 <div class="ex">
 
-<video controls playsinline preload="none" width="540" height="960" poster="/video/triceps-acima-da-cabeca.jpg" aria-label="Boneco animado fazendo o tríceps acima da cabeça com elástico"><source src="/video/triceps-acima-da-cabeca.mp4" type="video/mp4"></video>
+<video controls playsinline preload="none" width="540" height="960" poster="/video/triceps-acima-da-cabeca.jpg" aria-label="Homem de lado fazendo o tríceps acima da cabeça com elástico"><source src="/video/triceps-acima-da-cabeca.mp4" type="video/mp4"></video>
 
 ### 4. Tríceps acima da cabeça (parte de trás do braço)
 
@@ -120,7 +120,7 @@ Faça este teste: escolha um elástico e tente 12 repetições. As três última
 
 <div class="ex">
 
-<video controls playsinline preload="none" width="540" height="960" poster="/video/flexao.jpg" aria-label="Boneco animado fazendo flexão com os joelhos apoiados"><source src="/video/flexao.mp4" type="video/mp4"></video>
+<video controls playsinline preload="none" width="540" height="960" poster="/video/flexao.jpg" aria-label="Homem fazendo flexão no chão, visto de lado"><source src="/video/flexao.mp4" type="video/mp4"></video>
 
 ### 5. Flexão (peito, ombro e tríceps)
 
