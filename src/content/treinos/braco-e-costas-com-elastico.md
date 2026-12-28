@@ -104,7 +104,7 @@ Faça este teste: escolha um elástico e tente 12 repetições. As três última
 
 <div class="ex">
 
-<video controls playsinline preload="none" width="540" height="960" poster="/video/triceps-acima-da-cabeca.jpg" aria-label="Homem de lado fazendo o tríceps acima da cabeça com elástico"><source src="/video/triceps-acima-da-cabeca.mp4" type="video/mp4"></video>
+<video controls playsinline preload="none" width="540" height="960" poster="/video/triceps-acima-da-cabeca.jpg" aria-label="Homem fazendo o tríceps acima da cabeça com elástico, com o cotovelo para cima"><source src="/video/triceps-acima-da-cabeca.mp4" type="video/mp4"></video>
 
 ### 4. Tríceps acima da cabeça (parte de trás do braço)
 
@@ -120,7 +120,7 @@ Faça este teste: escolha um elástico e tente 12 repetições. As três última
 
 <div class="ex">
 
-<video controls playsinline preload="none" width="540" height="960" poster="/video/flexao.jpg" aria-label="Homem fazendo flexão no chão, visto de lado"><source src="/video/flexao.mp4" type="video/mp4"></video>
+<video controls playsinline preload="none" width="540" height="960" poster="/video/flexao.jpg" aria-label="Homem fazendo flexão no chão"><source src="/video/flexao.mp4" type="video/mp4"></video>
 
 ### 5. Flexão (peito, ombro e tríceps)
 
