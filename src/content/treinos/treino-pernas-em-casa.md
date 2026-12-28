@@ -23,7 +23,7 @@ Cada exercício tem um vídeo curto, com a parte que mais trabalha em laranja, e
 
 ## Por que treinar pernas
 
-As pernas têm os maiores músculos do corpo: coxas, glúteos e panturrilhas. A Organização Mundial da Saúde recomenda que adultos façam exercícios de fortalecimento muscular, envolvendo os principais grupos de músculos, em dois ou mais dias por semana. Um treino de pernas em casa já cumpre boa parte disso.
+Coxas e glúteos reúnem alguns dos maiores músculos do corpo. A Organização Mundial da Saúde recomenda que adultos façam exercícios de fortalecimento muscular, envolvendo os principais grupos de músculos, em dois ou mais dias por semana. As pernas são um desses grupos. Costas, peito, ombros, braços e abdômen também entram na conta.
 
 Você usa as pernas o dia inteiro sem perceber. Cada degrau de escada, cada vez que levanta do sofá ou agacha para pegar algo no chão, cada sacola do mercado carregada até a porta de casa pede coxas, glúteos e panturrilhas. Com esses músculos fortes, o movimento sai com menos esforço. Com eles fracos, é ali que o cansaço aparece primeiro, e a escada começa a parecer mais longa do que é.
 
@@ -50,7 +50,7 @@ Use o número como referência e não como regra. O gasto real muda com a sua id
 3. Faça 10 agachamentos curtos, sem pressa
 4. Suba e desça na ponta dos pés, 15 vezes
 
-O aquecimento prepara as articulações e deixa o movimento mais solto. Em dias frios, faça duas vezes.
+O aquecimento já repete, em ritmo leve, os movimentos que vêm depois: marcha, giro de quadril, agachamento curto e ponta dos pés. Quando a primeira série começa, joelhos, quadril e tornozelos já saíram do lugar.
 
 ## Os 6 exercícios
 
@@ -192,7 +192,7 @@ Deixe pelo menos um dia de descanso entre dois treinos de perna.
 | 3 | 3 séries de cada, ainda sem salto |
 | 4 | As séries completas. Inclua o salto só se não tiver dor no joelho |
 
-Se uma semana for difícil, repita antes de avançar. Cada pessoa evolui em um ritmo.
+Se uma semana for difícil, repita antes de avançar. Terminar as séries com o movimento correto vale mais do que cumprir o calendário.
 
 ## Como saber se está na medida
 
