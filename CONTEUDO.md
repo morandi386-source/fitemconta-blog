@@ -209,6 +209,7 @@ Não usar: relógio GPS (https://meli.la/1F76owo), anúncio pausado em 24/12.
 - **Cada página usa links de afiliado diferentes** (decisão do Rodrigo em 28/12/2026). Antes de escrever um post novo, escolher 2 produtos que ainda não estejam em nenhum outro post. Se não houver produto livre, gerar link novo no perfil de afiliado do Mercado Livre, salvar na lista do Rodrigo e acrescentar em `src/data/achadinhos.ts`. Nunca inventar link.
 - O build roda `scripts/verificar-afiliados.mjs`, que avisa (sem derrubar o build) quando um link aparece em mais de um post. Os 3 posts de alimentação que já repetem o link dos potes estão nesse aviso e devem ganhar produtos novos quando houver links.
 - A coluna lateral varia sozinha de uma página para outra.
+- **Onde salvar os produtos (decisão do Rodrigo em 28/12/2026):** todo produto de afiliado que for pesquisado ou escolhido deve ser salvo na lista de afiliados **"Fit em Conta"** do Mercado Livre (Compras > Favoritos > Listas, pública, 27 produtos em 28/12). Antes de gerar link novo, olhar essa lista: pode já ter produto livre para o post.
 
 ## Vídeos de exercício
 - Boneco próprio do Fit em Conta, gerado em código. Pasta video-tools: r2.c desenha, ex.py tem as poses, film.py monta
