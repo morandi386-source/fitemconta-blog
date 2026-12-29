@@ -8,7 +8,7 @@ achadinho / achadinho2: ESCOLHER na lista "Fit em Conta" do Mercado Livre (nenhu
 tags: ["metas", "hábitos", "ano novo", "treino em casa"]
 ---
 
-No começo do ano muita gente faz uma lista de metas e deixa a lista numa gaveta. Um quadro de metas, também chamado de quadro de visão ou *vision board*, tenta resolver isso de um jeito simples: colocar as metas num lugar onde você as vê todo dia, como a porta da geladeira ou a parede ao lado do tapete de treino.
+No começo do ano muita gente faz uma lista de metas e deixa a lista numa gaveta. Um quadro de metas, também chamado de quadro de visão ou *vision board*, tenta resolver isso de um jeito simples: colocar as metas num lugar onde você as vê todo dia, no papel, como a porta da geladeira ou a parede ao lado do tapete de treino. Para funcionar, o quadro precisa ser algo que você enxerga e toca, e não só uma ideia na cabeça ou uma foto no celular.
 
 Neste texto você vai montar um quadro semanal com metas de **hábito**, que são coisas que você controla (treinar três vezes por semana), e não metas de peso ou de medida, que dependem de muita coisa fora do seu controle.
 
@@ -23,8 +23,19 @@ Para ter uma referência do que é um volume de exercício razoável para adulto
 1. **Escolha de uma a três metas.** Mais que isso vira lista de gaveta de novo.
 2. **Escreva cada meta com dia e lugar.** "Treino de elástico na sala, terça e quinta, antes do banho" é melhor que "treinar mais".
 3. **Deixe o gatilho pronto na véspera.** Por exemplo, o elástico em cima do tênis, o tênis perto da porta ou o tapete já aberto no canto da sala.
-4. **Coloque o quadro onde você passa todo dia.** Porta da geladeira, espelho do quarto ou perto do tapete.
+4. **Deixe o quadro à vista, no papel.** Porta da geladeira, espelho do quarto ou parede ao lado do tapete, em um lugar por onde você passa todo dia.
 5. **Revise no primeiro domingo de cada mês.** Se a meta ficou pesada, diminua. Ajustar a meta faz parte do processo.
+
+## O quadro precisa ser algo que você enxerga e toca
+
+Meta guardada só na cabeça some na primeira semana corrida. Meta guardada só no celular fica escondida atrás de outros aplicativos e só aparece quando você a procura, o que é justamente o que costuma não acontecer. O quadro funciona quando está **à vista, no papel, ao alcance da mão**:
+
+- Imprima a tabela ou desenhe com régua em uma folha de caderno.
+- Prenda na porta da geladeira com ímã, ou na parede ao lado do tapete, na altura dos olhos.
+- Deixe uma caneta amarrada ao lado com um barbante, para marcar na hora, ao terminar o treino, sem precisar procurar.
+- Se o quadro ficar escondido dentro de uma gaveta, ou só em foto no celular, mude de lugar.
+
+Marcar com a própria caneta, no fim do treino, é um pequeno fechamento: o dia cumprido fica registrado ali, onde você e quem mora com você podem ver.
 
 ## Exemplos de metas de hábito
 
