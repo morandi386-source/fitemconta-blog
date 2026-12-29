@@ -34,20 +34,23 @@ Para ter uma referência do que é um volume de exercício razoável para adulto
 - Alongar por cinco minutos antes de dormir, nos dias de treino.
 
 
-## Seu quadro da semana
+## Exemplo de uma semana preenchida
 
-Copie a tabela, imprima ou desenhe no papel. Escreva suas metas na primeira coluna e o tempo ou a marcação em cada dia.
+Este é um plano de semana escrito antes de começar, e não o resultado de ninguém. Ele parte de propósito de menos do que a referência da OMS, porque quem está começando ou tem pouco tempo não precisa chegar lá na primeira semana. A caminhada pode ser em qualquer horário do dia, e o treino de elástico é curto.
 
 | Meta | Seg | Ter | Qua | Qui | Sex | Sáb | Dom |
 |---|---|---|---|---|---|---|---|
-| Meta 1: | | | | | | | |
-| Meta 2: | | | | | | | |
-| Meta 3: | | | | | | | |
-| Meta 4: | | | | | | | |
+| Caminhada rápida (20 min, no horário que couber) | 20 min | | 20 min | | 20 min | | |
+| Treino de elástico na sala (20 min) | | 20 min | | 20 min | | | |
+| Alongar antes de dormir (5 min) | | 5 min | | 5 min | | 5 min | |
+
+Na semana do exemplo são 60 minutos de caminhada e 2 dias de fortalecimento. O fortalecimento já está no que a OMS recomenda (2 dias ou mais). A caminhada ainda está abaixo dos 150 minutos de referência, e tudo bem: dá para aumentar de pouco em pouco, conforme a rotina deixar. Quem não tem 20 minutos seguidos pode dividir em duas partes de 10.
+
+Domingo ficou livre de propósito, para descansar ou repor algo que não deu durante a semana.
 
 ## O que o quadro não faz
 
-Ele só ajuda você a lembrar do que decidiu. Se uma semana falhar, a tabela continua valendo na semana seguinte: é só voltar para a próxima linha em branco.
+Ele só ajuda você a lembrar do que decidiu. Se uma semana falhar, a tabela continua valendo na semana seguinte: é só seguir para a próxima.
 
 **Fonte:** [Diretrizes da OMS sobre atividade física, 2020](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity)
 
