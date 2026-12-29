@@ -221,3 +221,10 @@ Não usar: relógio GPS (https://meli.la/1F76owo), anúncio pausado em 24/12.
 3. Rodrigo lê e aprova. Só depois da aprovação o post vai para o repositório, com pubDate no dia marcado
 4. O GitHub publica sozinho no dia (.github/workflows/publicar.yml). Post com data futura não aparece no site
 5. Preparar 2 ou 3 pins por post
+
+
+## Pins, humor, frases e temas novos (decisão do Rodrigo em 29/12/2026)
+- **Memes com animais, cartuns e frases motivacionais: só nos Pins**, nunca no site. Cartum original, sem personagem de terceiros. Frase sempre com cena concreta do treino ou do alimento; nada de frase genérica. Ritmo: cerca de 1 pin engraçado para cada 3 ou 4 úteis.
+- **Quadro de metas / vision board e hábitos:** metas só de hábito, nunca de peso ou medida. Sempre lembrar que são dicas e conhecimento, não promessa de resultado.
+- **Pele, tônico e calos:** tratar com cautela, como alerta e informação, citando fonte de dermatologia. Sem recomendar adstringente como regra. Produtos de afiliado só os que fazem sentido (luva, creme para as mãos).
+- **Regra geral:** tudo com fontes conhecidas e citadas no texto, nada inventado, e o Rodrigo lê e altera antes de publicar. Rascunhos ficam na pasta `rascunhos/`, fora do site, até a aprovação.
