@@ -1,7 +1,7 @@
 ---
 title: "Quadro de metas de treino para 2027: como montar o seu usando hábitos"
 description: "Passo a passo para montar um quadro de metas de treino com hábitos que cabem na sua semana e como conferir o que a OMS recomenda."
-pubDate: 2027-01-02
+pubDate: 2027-01-06
 categoria: "treinos"
 image: "https://images.pexels.com/photos/760720/pexels-photo-760720.jpeg?auto=compress&cs=tinysrgb&w=1200"
 achadinho:
