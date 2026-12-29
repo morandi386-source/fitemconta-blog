@@ -10,7 +10,7 @@ tags: ["metas", "hábitos", "ano novo", "treino em casa"]
 
 No começo do ano muita gente faz uma lista de metas e deixa a lista numa gaveta. Um quadro de metas, também chamado de quadro de visão ou *vision board*, tenta resolver isso de um jeito simples: colocar as metas num lugar onde você as vê todo dia, como a porta da geladeira ou a parede ao lado do tapete de treino.
 
-Neste texto você vai montar um quadro com metas de **hábito**, que são coisas que você controla (treinar três vezes por semana), e não metas de peso ou de medida, que dependem de muita coisa fora do seu controle. Este conteúdo é uma ideia de organização, não uma promessa de resultado.
+Neste texto você vai montar um quadro semanal com metas de **hábito**, que são coisas que você controla (treinar três vezes por semana), e não metas de peso ou de medida, que dependem de muita coisa fora do seu controle. Este conteúdo é uma ideia de organização, não uma promessa de resultado.
 
 ## Por que metas de hábito
 
@@ -35,30 +35,31 @@ Para ter uma referência do que é um volume de exercício razoável para adulto
 
 Nenhuma dessas metas fala de peso. Isso é de propósito: o número na balança depende de alimentação, sono, genética e outros fatores, e ele não mede se você cumpriu o que se propôs.
 
-## Exemplo de quadro preenchido
+## Exemplo de uma semana preenchida
 
-Este exemplo mostra como escrever as metas, e não resultados de ninguém. Os números de tempo e frequência da primeira e da segunda linha seguem a recomendação da OMS para adultos; as demais são exemplos de hábito que você ajusta à sua rotina.
+Este é um plano de semana, escrito antes de começar, e não o resultado de ninguém. Ele segue o que a OMS recomenda para adultos: 150 minutos de atividade aeróbica moderada e fortalecimento muscular em 2 dias. Você ajusta os dias e os minutos à sua rotina.
 
-| Meta | Quando e onde | Gatilho na véspera | De onde vem o número |
-|---|---|---|---|
-| Atividade aeróbica moderada, como caminhada rápida | 30 minutos, 5 dias por semana, depois do almoço | Tênis perto da porta | OMS: 150 a 300 minutos por semana |
-| Fortalecimento muscular, como treino com elástico | 2 dias por semana, na sala, terça e quinta | Elástico em cima do tênis | OMS: 2 ou mais dias por semana |
-| Alongar antes de dormir | 5 minutos, nos dias de treino | Tapete aberto no quarto | Escolha pessoal, sem número de referência |
-| Levar o lanche de casa | 4 dos 5 dias de trabalho | Pote de vidro com fruta cortada na geladeira | Escolha pessoal, sem número de referência |
+| Meta | Seg | Ter | Qua | Qui | Sex | Sáb | Dom |
+|---|---|---|---|---|---|---|---|
+| Caminhada rápida depois do almoço | 30 min | 30 min | 30 min | 30 min | 30 min | | |
+| Treino de elástico na sala | | 30 min | | 30 min | | | |
+| Alongar antes de dormir | | 5 min | | 5 min | | | |
+| Lanche de casa | sim | sim | sim | sim | | | |
 
-Note que 30 minutos em 5 dias dá 150 minutos, que é o mínimo da faixa da OMS. Quem está começando pode partir de menos e aumentar aos poucos. Se você tem alguma condição de saúde ou está parado há muito tempo, converse com um profissional antes de definir esses números.
+Somando a linha da caminhada, são 5 vezes 30 minutos, ou seja, 150 minutos na semana. O elástico cobre os 2 dias de fortalecimento. O fim de semana ficou livre de propósito, para descansar e para repor o que não deu durante a semana.
 
-Depois de montar o quadro, você marca no marcador abaixo cada dia em que cumprir a meta.
+Quem está começando pode partir de menos e aumentar aos poucos. Se você tem alguma condição de saúde ou está parado há muito tempo, converse com um profissional antes de definir os números.
 
-## Marcador em branco das quatro primeiras semanas
+## Quadro da semana em branco
 
-Copie a tabela, imprima ou desenhe no papel, e marque cada dia em que cumprir a meta.
+Copie a tabela, imprima ou desenhe no papel. Escreva suas metas na primeira coluna e o tempo ou a marcação em cada dia.
 
-| Meta | Sem 1 | Sem 2 | Sem 3 | Sem 4 |
-|---|---|---|---|---|
-| Meta 1: ________ | | | | |
-| Meta 2: ________ | | | | |
-| Meta 3: ________ | | | | |
+| Meta | Seg | Ter | Qua | Qui | Sex | Sáb | Dom |
+|---|---|---|---|---|---|---|---|
+| Meta 1: | | | | | | | |
+| Meta 2: | | | | | | | |
+| Meta 3: | | | | | | | |
+| Meta 4: | | | | | | | |
 
 ## O que o quadro não faz
 
