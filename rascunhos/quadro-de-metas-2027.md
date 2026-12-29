@@ -37,19 +37,22 @@ Nenhuma dessas metas fala de peso. Isso é de propósito: o número na balança 
 
 ## Exemplo de quadro preenchido
 
-Veja como ficaria o quadro de alguém que escolheu três metas e cumpriu parte delas. Os números são inventados só para mostrar o uso. Cada X é um dia em que a meta foi cumprida, e um traço (-) é uma semana em que não deu. Faltar uma semana é normal e não invalida o resto.
+Este exemplo mostra como escrever as metas, e não resultados de ninguém. Os números de tempo e frequência da primeira e da segunda linha seguem a recomendação da OMS para adultos; as demais são exemplos de hábito que você ajusta à sua rotina.
 
-| Meta | Sem 1 | Sem 2 | Sem 3 | Sem 4 |
-|---|---|---|---|---|
-| Treino de elástico, terça e quinta, 30 min | XX | XX | X | XX |
-| Caminhada de 20 min depois do almoço, 2 vezes | X | XX | - | XX |
-| Lanche de casa em 4 dos 5 dias de trabalho | XXX | XXXX | XX | XXXX |
+| Meta | Quando e onde | Gatilho na véspera | De onde vem o número |
+|---|---|---|---|
+| Atividade aeróbica moderada, como caminhada rápida | 30 minutos, 5 dias por semana, depois do almoço | Tênis perto da porta | OMS: 150 a 300 minutos por semana |
+| Fortalecimento muscular, como treino com elástico | 2 dias por semana, na sala, terça e quinta | Elástico em cima do tênis | OMS: 2 ou mais dias por semana |
+| Alongar antes de dormir | 5 minutos, nos dias de treino | Tapete aberto no quarto | Escolha pessoal, sem número de referência |
+| Levar o lanche de casa | 4 dos 5 dias de trabalho | Pote de vidro com fruta cortada na geladeira | Escolha pessoal, sem número de referência |
 
-Na revisão do fim do mês, essa pessoa percebeu que a semana 3 foi a mais fraca em todas as metas. Em vez de aumentar a meta, ela manteve a mesma e deixou o elástico em cima do tênis na véspera. O quadro serve para isso: mostrar onde a rotina travou, sem julgar.
+Note que 30 minutos em 5 dias dá 150 minutos, que é o mínimo da faixa da OMS. Quem está começando pode partir de menos e aumentar aos poucos. Se você tem alguma condição de saúde ou está parado há muito tempo, converse com um profissional antes de definir esses números.
+
+Depois de montar o quadro, você marca no marcador abaixo cada dia em que cumprir a meta.
 
 ## Marcador em branco das quatro primeiras semanas
 
-Copie a tabela, imprima ou desenhe no papel, e marque um X em cada dia que cumprir a meta.
+Copie a tabela, imprima ou desenhe no papel, e marque cada dia em que cumprir a meta.
 
 | Meta | Sem 1 | Sem 2 | Sem 3 | Sem 4 |
 |---|---|---|---|---|
