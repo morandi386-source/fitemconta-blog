@@ -35,7 +35,19 @@ Para ter uma referência do que é um volume de exercício razoável para adulto
 
 Nenhuma dessas metas fala de peso. Isso é de propósito: o número na balança depende de alimentação, sono, genética e outros fatores, e ele não mede se você cumpriu o que se propôs.
 
-## Marcador das quatro primeiras semanas
+## Exemplo de quadro preenchido
+
+Veja como ficaria o quadro de alguém que escolheu três metas e cumpriu parte delas. Os números são inventados só para mostrar o uso. Cada X é um dia em que a meta foi cumprida, e um traço (-) é uma semana em que não deu. Faltar uma semana é normal e não invalida o resto.
+
+| Meta | Sem 1 | Sem 2 | Sem 3 | Sem 4 |
+|---|---|---|---|---|
+| Treino de elástico, terça e quinta, 30 min | XX | XX | X | XX |
+| Caminhada de 20 min depois do almoço, 2 vezes | X | XX | - | XX |
+| Lanche de casa em 4 dos 5 dias de trabalho | XXX | XXXX | XX | XXXX |
+
+Na revisão do fim do mês, essa pessoa percebeu que a semana 3 foi a mais fraca em todas as metas. Em vez de aumentar a meta, ela manteve a mesma e deixou o elástico em cima do tênis na véspera. O quadro serve para isso: mostrar onde a rotina travou, sem julgar.
+
+## Marcador em branco das quatro primeiras semanas
 
 Copie a tabela, imprima ou desenhe no papel, e marque um X em cada dia que cumprir a meta.
 
