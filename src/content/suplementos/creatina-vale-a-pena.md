@@ -3,7 +3,7 @@ title: "Creatina vale a pena? O que os estudos mostram, para quem e com que cuid
 description: "O que é a creatina, o que as pesquisas dizem sobre força e massa magra, a dose usada nos estudos, o ganho de peso por retenção de água e como escolher um produto regularizado."
 pubDate: 2026-12-23
 categoria: "suplementos"
-image: "https://images.pexels.com/photos/33921585/pexels-photo-33921585.jpeg?auto=compress&cs=tinysrgb&w=1200"
+image: "/img/creatina-capa.jpg"
 achadinho:
   nome: "Creatinas monoidratadas puras: compare 5 marcas"
   imagem: "https://images.pexels.com/photos/15120889/pexels-photo-15120889.jpeg?auto=compress&cs=tinysrgb&w=400"
