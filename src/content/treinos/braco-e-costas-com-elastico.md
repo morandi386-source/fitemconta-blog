@@ -17,29 +17,29 @@ achadinho2:
 tags: ["treino", "costas", "bracos", "casa"]
 ---
 
-Comprei um elástico para treinar em casa, e ele não ficou encostado: uso pelo menos duas vezes por semana. Ele cabe em uma gaveta e serve para trabalhar costas, braços, ombros e peito.
+O elástico de treino cabe em uma gaveta e trabalha costas, braços, ombros e peito. Com ele, dá para fazer em casa um treino de força para a parte de cima do corpo em cerca de 35 minutos, sem equipamento pesado.
 
-Neste post você aprende como o elástico funciona, como fazer cada exercício e como aumentar a dificuldade com o tempo.
+Neste post você vê o que esse treino traz, como o elástico funciona, como fazer cada um dos cinco exercícios e como aumentar a dificuldade em quatro semanas.
+
+## O que o treino com elástico traz
+
+- **Mais força e massa muscular.** Em um estudo japonês com adultos de 57 a 75 anos, 12 semanas de treino leve, com o peso do corpo e elástico, duas vezes por semana, aumentaram a massa muscular e a força. O resultado de cada pessoa pode variar.
+- **Mais força para o dia a dia.** A força vem do hábito de treinar duas vezes por semana e aparece nas tarefas comuns: levar as sacolas do mercado até a porta em uma só viagem (a rosca), guardar a panela na prateleira alta (o tríceps) e levantar do chão apoiando as mãos (a flexão). Quem treina com regularidade sente essas tarefas um pouco mais leves.
+- **Menos risco de doenças graves.** Uma revisão de 16 estudos que acompanharam pessoas por anos encontrou, entre quem faz de 30 a 60 minutos de fortalecimento muscular por semana, cerca de 10% a 20% menos risco de morrer por qualquer causa e de ter doença do coração, câncer e diabetes. São estudos de observação: mostram associação e não provam causa. O ganho não cresceu depois de uma hora por semana, e os dois treinos deste post, de 35 minutos, ficam nessa faixa.
+- **Menos sintomas de depressão.** Uma revisão de 33 testes, com 1.877 pessoas, viu que o treino de força reduziu sintomas de depressão, com efeito moderado. Ele ajuda, mas não substitui o acompanhamento de um profissional de saúde.
+- **Pode ajudar a reduzir a gordura do corpo.** Uma revisão de 15 estudos, com 669 adultos com sobrepeso ou obesidade, viu que o treino com elástico reduziu a gordura corporal. Gordura corporal não é o mesmo que o número na balança, e o resultado depende também da alimentação.
+- **É usado por fisioterapeutas.** O elástico faz parte de programas de fortalecimento e de reabilitação, e revisões de estudos avaliam esse uso, por exemplo, para a força do ombro. Quem está com lesão ou dor deve treinar só com a orientação do profissional.
+- **Parte da recomendação da OMS.** A Organização Mundial da Saúde recomenda que adultos façam atividades de fortalecimento muscular, com os principais grupos musculares, em 2 ou mais dias por semana. Este treino cobre costas, braços, ombros e peito. Para as pernas, o [treino de pernas em casa](/treinos/treino-pernas-em-casa) completa.
+- **Fácil de manter.** São cerca de 35 minutos, duas vezes por semana. O elástico cabe na gaveta ou na mala de viagem, e cada cor tem uma resistência: dá para começar leve e trocar por um mais forte quando o movimento ficar fácil.
 
 ## Como o elástico trabalha o músculo
 
-Com um halter, o peso é o mesmo do começo ao fim do movimento. Com o elástico, a resistência cresce conforme ele estica: o começo é mais leve e o final é mais pesado.
+Ao esticar, o elástico oferece cada vez mais resistência: o começo do movimento é leve e o final é o mais pesado.
 
 Na prática, isso vira duas regras:
 
 - **O final do movimento é a parte mais importante.** Segure um segundo ali antes de voltar.
 - **A volta precisa ser devagar.** Se você solta de uma vez, o elástico puxa seu braço e o músculo quase não trabalha. Conte até três na volta.
-
-## Por que vale a pena treinar com elástico
-
-- **Menos risco de doenças graves, segundo estudos que acompanharam pessoas por anos.** Uma revisão de 16 estudos concluiu que quem faz de 30 a 60 minutos de fortalecimento muscular por semana tem cerca de 10% a 20% menos risco de morrer por qualquer causa e de desenvolver doença do coração, câncer e diabetes. Isso vale mesmo contando o efeito de caminhada e de outros exercícios. São estudos de observação, que mostram associação e não provam causa, e o ganho não cresceu depois de uma hora por semana. Os dois treinos deste post, de 35 minutos, ficam bem nessa faixa.
-- **Menos sintomas de depressão.** Uma revisão de 33 testes com 1.877 pessoas viu que o treino de força reduziu sintomas de depressão, com efeito moderado. Ele ajuda, mas não substitui o acompanhamento de um profissional de saúde.
-- **Mais força e massa muscular, sem máquinas nem halteres.** Em um estudo japonês com adultos de 57 a 75 anos, 12 semanas de treino leve com o peso do corpo e elástico, duas vezes por semana, aumentaram a massa muscular e a força. O resultado de cada pessoa pode variar.
-- **Pode ajudar a reduzir a gordura do corpo.** Uma revisão de 15 estudos, com 669 adultos com sobrepeso ou obesidade, viu que o treino com elástico reduziu a gordura corporal. Gordura corporal não é o mesmo que o número na balança, e o resultado depende também da alimentação.
-- **É usado por fisioterapeutas.** O elástico faz parte de programas de fortalecimento e de reabilitação, e revisões de estudos avaliam o seu uso, por exemplo, para a força do ombro. Quem está com lesão ou dor deve treinar só com a orientação do profissional.
-- **Mais força para o dia a dia.** A força vem do hábito de treinar duas vezes por semana, e aparece nas tarefas comuns: levar as sacolas do mercado até a porta em uma só viagem (a rosca), guardar a panela na prateleira alta (o tríceps) e levantar do chão apoiando as mãos (a flexão). Quem treina com regularidade sente essas tarefas um pouco mais leves.
-- **Parte da recomendação da OMS.** A Organização Mundial da Saúde recomenda que adultos façam atividades de fortalecimento muscular, com os principais grupos musculares, em 2 ou mais dias por semana. Este treino cobre costas, braços, ombros e peito. Para as pernas, o [treino de pernas em casa](/treinos/treino-pernas-em-casa) completa.
-- **Fácil de manter.** Cerca de 35 minutos, duas vezes por semana. O elástico cabe em uma gaveta ou na mala de viagem, e cada cor tem uma resistência, então dá para começar leve e trocar por um mais forte quando o movimento ficar fácil.
 
 ## Como escolher a intensidade
 
