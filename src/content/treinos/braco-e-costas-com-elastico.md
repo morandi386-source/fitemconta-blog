@@ -30,6 +30,16 @@ Na prática, isso vira duas regras:
 - **O final do movimento é a parte mais importante.** Segure um segundo ali antes de voltar.
 - **A volta precisa ser devagar.** Se você solta de uma vez, o elástico puxa seu braço e o músculo quase não trabalha. Conte até três na volta.
 
+## O que esse treino traz
+
+**Força parecida com a de quem usa halteres.** Uma revisão que reuniu oito estudos comparou o treino com elástico e o treino com pesos convencionais, como halteres e máquinas. Nenhum dos dois levou vantagem no ganho de força dos braços nem das pernas. Para quem treina em casa, isso significa que um elástico de poucos reais não é um treino de segunda linha.
+
+**Os gestos do dia a dia ficam mais fáceis.** A remada é o movimento de puxar uma porta pesada ou o carrinho de compras para perto do corpo. A rosca é carregar a sacola no antebraço. O tríceps acima da cabeça é guardar uma caixa na prateleira alta. Quando esses músculos ficam mais fortes, essas tarefas pedem menos esforço.
+
+**Ele cumpre parte da recomendação da OMS.** A Organização Mundial da Saúde recomenda que adultos façam atividades de fortalecimento muscular, com os principais grupos musculares, em 2 ou mais dias por semana. Este treino cobre costas, braços, ombros e peito. Para as pernas, o treino de pernas em casa complementa: [veja aqui](/treinos/treino-pernas-em-casa).
+
+**Ele cabe na rotina.** São cerca de 35 minutos, duas vezes por semana, em um canto da sala e com um material que cabe em uma gaveta.
+
 ## Como escolher a intensidade
 
 Nos kits, cada cor ou largura tem uma resistência. Quanto mais largo, mais difícil.
@@ -120,8 +130,6 @@ Faça este teste: escolha um elástico e tente 12 repetições. As três última
 
 <div class="ex">
 
-<video controls playsinline preload="none" width="540" height="960" poster="/video/flexao.jpg" aria-label="Homem fazendo flexão no chão"><source src="/video/flexao.mp4" type="video/mp4"></video>
-
 ### 5. Flexão (peito, ombro e tríceps)
 
 **3 séries de 8 repetições**
@@ -145,6 +153,18 @@ Descanse de 45 a 60 segundos entre as séries. O treino leva cerca de 35 minutos
 
 Faça duas vezes por semana, com pelo menos dois dias entre um treino e outro. Terça e sexta, por exemplo.
 
+## Quantas calorias esse treino gasta
+
+Fica entre 120 e 165 kcal, em média, para os 35 minutos, incluindo os descansos. A estimativa usa o valor que o Compêndio de Atividades Físicas dá para treino de força com vários exercícios, de 8 a 15 repetições: 3,5 METs. MET é uma medida de intensidade: 1 MET é o gasto do corpo em repouso, então 3,5 METs significa gastar cerca de 3,5 vezes mais energia do que parado. A conta é: METs × seu peso em kg × horas de treino.
+
+| Seu peso | Gasto estimado em 35 minutos |
+|---|---|
+| 60 kg | cerca de 120 kcal |
+| 70 kg | cerca de 145 kcal |
+| 80 kg | cerca de 165 kcal |
+
+É uma referência, e não uma regra. O gasto muda com a sua idade, com a força do elástico e com o tempo de descanso. Com pausas longas, ele tende a ser menor. Por isso o treino vale mais pela força que ele constrói do que pelas calorias. Não use essa conta para montar dieta nem compense o treino comendo menos.
+
 ## Como evoluir em 4 semanas
 
 | Semana | O que fazer |
@@ -166,5 +186,7 @@ Anote o elástico e as repetições no celular. Assim você enxerga a evolução
 ## Quando parar
 
 Músculo cansado e um pouco dolorido no dia seguinte é esperado. Dor aguda, estalo com dor, formigamento ou dor no ombro que continua depois do treino não são. Nesses casos, pare e procure um médico ou fisioterapeuta.
+
+**Fontes:** [Lopes e cols., 2019: treino com elástico e com pesos convencionais, revisão e metanálise](https://pmc.ncbi.nlm.nih.gov/articles/PMC6383082) · [Diretrizes de atividade física da OMS, 2020](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity) · [Compêndio de Atividades Físicas, código 02054](https://pacompendium.com/conditioning-exercise)
 
 *Este conteúdo é informativo e não substitui a orientação de um profissional de educação física. Se você tem lesão ou está parado há muito tempo, converse com um médico antes de começar.*
