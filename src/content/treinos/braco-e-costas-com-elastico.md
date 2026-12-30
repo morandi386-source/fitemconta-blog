@@ -23,16 +23,15 @@ Neste post você aprende como o elástico funciona, como fazer cada exercício e
 
 ## Benefícios do treino com elástico
 
-Além de caber em uma gaveta, o elástico tem benefícios que a ciência já estudou:
+O elástico tem benefícios que a ciência já estudou:
 
-- **Fortalecimento muscular sem máquinas nem halteres.** A resistência cresce conforme o elástico estica, e costas, braços, ombros e peito trabalham em casa.
-- **Estímulo ao ganho de massa muscular.** Em um estudo com adultos de 57 a 75 anos, 12 semanas de treino leve, com elástico e peso do corpo, duas vezes por semana, aumentaram a massa muscular e a força. O resultado de cada pessoa pode variar.
-- **Menos risco de doenças.** Uma revisão de 16 estudos encontrou, em quem faz de 30 a 60 minutos de fortalecimento muscular por semana, cerca de 10% a 20% menos risco de morrer por qualquer causa e de ter doença do coração, câncer e diabetes. São estudos de observação, que mostram associação e não provam causa. Os dois treinos deste post, de 35 minutos cada, ficam nessa faixa.
-- **Menos sintomas de depressão.** Uma revisão de 33 testes, com 1.877 pessoas, viu que o treino de força reduziu sintomas de depressão, com efeito moderado.
-- **Redução da gordura corporal.** Uma revisão de 15 estudos, com 669 adultos com sobrepeso ou obesidade, viu que o treino com elástico reduziu a gordura do corpo. Gordura corporal não é o mesmo que o número na balança, e o resultado depende também da alimentação.
-- **Uso na fisioterapia.** Fisioterapeutas usam o elástico em programas de fortalecimento e de reabilitação.
-- **Parte da recomendação da OMS.** A Organização Mundial da Saúde recomenda fortalecimento muscular dos principais grupos em 2 ou mais dias por semana. Este treino cobre costas, braços, ombros e peito, e o [treino de pernas em casa](/treinos/treino-pernas-em-casa) completa o resto.
-- **Praticidade para treinar em casa ou em viagens.** Cabe na gaveta e na mala, dispensa academia, e cada cor tem uma resistência: dá para começar leve e trocar por um mais forte depois.
+- **Costas, braços, ombros e peito mais fortes.** Os cinco exercícios trabalham esses músculos em casa, com um material que cabe na gaveta.
+- **Estímulo ao ganho de massa muscular.** A resistência cresce conforme o elástico estica, e estudos mostram aumento de massa e de força em quem treina com regularidade.
+- **Redução da gordura corporal.** Estudos com adultos com sobrepeso mostram redução da gordura do corpo, junto com alimentação equilibrada.
+- **Menos risco de doenças.** De 30 a 60 minutos de fortalecimento por semana estão associados a cerca de 10% a 20% menos risco de doença do coração, câncer e diabetes.
+- **Menos sintomas de depressão.** Uma revisão de ensaios clínicos viu redução dos sintomas com o treino de força.
+- **Presente na fisioterapia.** Fisioterapeutas usam o elástico em programas de fortalecimento e de reabilitação, e revisões de estudos avaliam o seu uso, por exemplo, para a força do ombro.
+- **Praticidade para treinar em casa ou em viagens.** Cabe na mala, dispensa academia e tem resistências diferentes para evoluir.
 
 ## Como o elástico trabalha o músculo
 
