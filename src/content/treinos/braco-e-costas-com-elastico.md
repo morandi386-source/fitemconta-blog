@@ -32,9 +32,9 @@ Na prática, isso vira duas regras:
 
 ## O que esse treino traz
 
-**Força parecida com a de quem usa halteres.** Uma revisão que reuniu oito estudos comparou o treino com elástico e o treino com pesos convencionais, como halteres e máquinas. Nenhum dos dois levou vantagem no ganho de força dos braços nem das pernas. Para quem treina em casa, isso significa que um elástico de poucos reais não é um treino de segunda linha.
+**Força para a parte de cima do corpo.** O elástico oferece resistência que cresce conforme ele estica, e isso faz costas, braços, ombros e peito trabalharem. Ele cabe em uma gaveta e dispensa equipamento pesado.
 
-**Os gestos do dia a dia ficam mais fáceis.** A remada é o movimento de puxar uma porta pesada ou o carrinho de compras para perto do corpo. A rosca é carregar a sacola no antebraço. O tríceps acima da cabeça é guardar uma caixa na prateleira alta. Quando esses músculos ficam mais fortes, essas tarefas pedem menos esforço.
+**Os gestos do dia a dia ficam mais fáceis.** A remada é o movimento de trazer o galão de água do chão para perto do corpo. A rosca é carregar a sacola do mercado com o braço dobrado. O tríceps acima da cabeça é guardar a panela na prateleira alta. Quando esses músculos ficam mais fortes, essas tarefas pedem menos esforço.
 
 **Ele cumpre parte da recomendação da OMS.** A Organização Mundial da Saúde recomenda que adultos façam atividades de fortalecimento muscular, com os principais grupos musculares, em 2 ou mais dias por semana. Este treino cobre costas, braços, ombros e peito. Para as pernas, o treino de pernas em casa complementa: [veja aqui](/treinos/treino-pernas-em-casa).
 
@@ -187,6 +187,6 @@ Anote o elástico e as repetições no celular. Assim você enxerga a evolução
 
 Músculo cansado e um pouco dolorido no dia seguinte é esperado. Dor aguda, estalo com dor, formigamento ou dor no ombro que continua depois do treino não são. Nesses casos, pare e procure um médico ou fisioterapeuta.
 
-**Fontes:** [Lopes e cols., 2019: treino com elástico e com pesos convencionais, revisão e metanálise](https://pmc.ncbi.nlm.nih.gov/articles/PMC6383082) · [Diretrizes de atividade física da OMS, 2020](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity) · [Compêndio de Atividades Físicas, código 02054](https://pacompendium.com/conditioning-exercise)
+**Fontes:** [Diretrizes de atividade física da OMS, 2020](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity) · [Compêndio de Atividades Físicas, código 02054](https://pacompendium.com/conditioning-exercise)
 
 *Este conteúdo é informativo e não substitui a orientação de um profissional de educação física. Se você tem lesão ou está parado há muito tempo, converse com um médico antes de começar.*
