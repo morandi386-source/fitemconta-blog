@@ -6,7 +6,7 @@ categoria: "suplementos"
 image: "/img/creatina-capa.jpg"
 achadinho:
   nome: "Creatinas monoidratadas puras: compare 5 marcas"
-  imagem: "https://images.pexels.com/photos/15120889/pexels-photo-15120889.jpeg?auto=compress&cs=tinysrgb&w=400"
+  imagem: "/img/creatina-quadro.jpg"
   link: "https://meli.la/1H79kQX"
   icone: "ti-flask"
 tags: ["suplementos", "creatina", "musculação", "força"]
