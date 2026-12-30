@@ -3,7 +3,7 @@ title: "Creatina vale a pena? O que os estudos mostram, para quem e com que cuid
 description: "O que é a creatina, o que as pesquisas dizem sobre força e massa magra, a dose usada nos estudos, o ganho de peso por retenção de água e como escolher um produto regularizado."
 pubDate: 2026-12-23
 categoria: "suplementos"
-image: "https://d8j0ntlcm91z4.cloudfront.net/user_3HyibEUcOxFINCyibJvVlUIYGK7/hf_20261223_204234_d0de6e57-4dce-4715-8c95-7895b544c96e.574763b80b49d69b6c6eb1a67fe597ec11af98614f22c1b738ab1b7c2a85f6c8.png"
+image: "https://images.pexels.com/photos/33921585/pexels-photo-33921585.jpeg?auto=compress&cs=tinysrgb&w=1200"
 achadinho:
   nome: "Creatina Dark Lab Pure, 300 g, só creatina monoidratada"
   link: "https://meli.la/18H3T5X"
