@@ -17,24 +17,26 @@ achadinho2:
 tags: ["treino", "costas", "bracos", "casa"]
 ---
 
-O elástico de treino cabe em uma gaveta e trabalha costas, braços, ombros e peito. Com ele, dá para fazer em casa um treino de força para a parte de cima do corpo em cerca de 35 minutos, sem equipamento pesado.
+Comprei um elástico para treinar em casa, e ele não ficou encostado: uso pelo menos duas vezes por semana. Ele cabe em uma gaveta e serve para trabalhar costas, braços, ombros e peito.
 
-Neste post você vê o que esse treino traz, como o elástico funciona, como fazer cada um dos cinco exercícios e como aumentar a dificuldade em quatro semanas.
+Neste post você aprende como o elástico funciona, como fazer cada exercício e como aumentar a dificuldade com o tempo.
 
-## O que o treino com elástico traz
+## Benefícios do treino com elástico
 
-- **Mais força e massa muscular.** Em um estudo japonês com adultos de 57 a 75 anos, 12 semanas de treino leve, com o peso do corpo e elástico, duas vezes por semana, aumentaram a massa muscular e a força. O resultado de cada pessoa pode variar.
-- **Mais força para o dia a dia.** A força vem do hábito de treinar duas vezes por semana e aparece nas tarefas comuns: levar as sacolas do mercado até a porta em uma só viagem (a rosca), guardar a panela na prateleira alta (o tríceps) e levantar do chão apoiando as mãos (a flexão). Quem treina com regularidade sente essas tarefas um pouco mais leves.
-- **Menos risco de doenças graves.** Uma revisão de 16 estudos que acompanharam pessoas por anos encontrou, entre quem faz de 30 a 60 minutos de fortalecimento muscular por semana, cerca de 10% a 20% menos risco de morrer por qualquer causa e de ter doença do coração, câncer e diabetes. São estudos de observação: mostram associação e não provam causa. O ganho não cresceu depois de uma hora por semana, e os dois treinos deste post, de 35 minutos, ficam nessa faixa.
-- **Menos sintomas de depressão.** Uma revisão de 33 testes, com 1.877 pessoas, viu que o treino de força reduziu sintomas de depressão, com efeito moderado. Ele ajuda, mas não substitui o acompanhamento de um profissional de saúde.
-- **Pode ajudar a reduzir a gordura do corpo.** Uma revisão de 15 estudos, com 669 adultos com sobrepeso ou obesidade, viu que o treino com elástico reduziu a gordura corporal. Gordura corporal não é o mesmo que o número na balança, e o resultado depende também da alimentação.
-- **É usado por fisioterapeutas.** O elástico faz parte de programas de fortalecimento e de reabilitação, e revisões de estudos avaliam esse uso, por exemplo, para a força do ombro. Quem está com lesão ou dor deve treinar só com a orientação do profissional.
-- **Parte da recomendação da OMS.** A Organização Mundial da Saúde recomenda que adultos façam atividades de fortalecimento muscular, com os principais grupos musculares, em 2 ou mais dias por semana. Este treino cobre costas, braços, ombros e peito. Para as pernas, o [treino de pernas em casa](/treinos/treino-pernas-em-casa) completa.
-- **Fácil de manter.** São cerca de 35 minutos, duas vezes por semana. O elástico cabe na gaveta ou na mala de viagem, e cada cor tem uma resistência: dá para começar leve e trocar por um mais forte quando o movimento ficar fácil.
+Além de caber em uma gaveta, o elástico tem benefícios que a ciência já estudou:
+
+- **Fortalecimento muscular sem máquinas nem halteres.** A resistência cresce conforme o elástico estica, e costas, braços, ombros e peito trabalham em casa.
+- **Estímulo ao ganho de massa muscular.** Em um estudo com adultos de 57 a 75 anos, 12 semanas de treino leve, com elástico e peso do corpo, duas vezes por semana, aumentaram a massa muscular e a força. O resultado de cada pessoa pode variar.
+- **Menos risco de doenças.** Uma revisão de 16 estudos encontrou, em quem faz de 30 a 60 minutos de fortalecimento muscular por semana, cerca de 10% a 20% menos risco de morrer por qualquer causa e de ter doença do coração, câncer e diabetes. São estudos de observação, que mostram associação e não provam causa. Os dois treinos deste post, de 35 minutos cada, ficam nessa faixa.
+- **Menos sintomas de depressão.** Uma revisão de 33 testes, com 1.877 pessoas, viu que o treino de força reduziu sintomas de depressão, com efeito moderado.
+- **Redução da gordura corporal.** Uma revisão de 15 estudos, com 669 adultos com sobrepeso ou obesidade, viu que o treino com elástico reduziu a gordura do corpo. Gordura corporal não é o mesmo que o número na balança, e o resultado depende também da alimentação.
+- **Uso na fisioterapia.** Fisioterapeutas usam o elástico em programas de fortalecimento e de reabilitação.
+- **Parte da recomendação da OMS.** A Organização Mundial da Saúde recomenda fortalecimento muscular dos principais grupos em 2 ou mais dias por semana. Este treino cobre costas, braços, ombros e peito, e o [treino de pernas em casa](/treinos/treino-pernas-em-casa) completa o resto.
+- **Praticidade para treinar em casa ou em viagens.** Cabe na gaveta e na mala, dispensa academia, e cada cor tem uma resistência: dá para começar leve e trocar por um mais forte depois.
 
 ## Como o elástico trabalha o músculo
 
-Ao esticar, o elástico oferece cada vez mais resistência: o começo do movimento é leve e o final é o mais pesado.
+Com um halter, o peso é o mesmo do começo ao fim do movimento. Com o elástico, a resistência cresce conforme ele estica: o começo é mais leve e o final é mais pesado.
 
 Na prática, isso vira duas regras:
 
@@ -166,7 +168,7 @@ Fica entre 120 e 165 kcal, em média, para os 35 minutos, incluindo os descansos
 
 É uma referência, e não uma regra. O gasto muda com a sua idade, com a força do elástico e com o tempo de descanso. Com pausas longas, ele tende a ser menor. Por isso o treino vale mais pela força que ele constrói do que pelas calorias.
 
-E a balança? O treino pode contribuir para perder peso quando vem junto com uma alimentação equilibrada. Sozinho, com cerca de 70 minutos por semana, o efeito costuma ser pequeno: a literatura médica aponta que menos de 150 minutos semanais de atividade têm efeito mínimo no peso. Como o treino de força também aumenta a massa muscular, o número na balança pode não mudar mesmo quando o corpo está mudando. Se o seu objetivo é o peso, converse com um nutricionista.
+E a balança? O treino pode contribuir para perder peso quando vem junto com uma alimentação equilibrada. Sozinho, com cerca de 70 minutos por semana, o efeito costuma ser pequeno: a literatura médica aponta que menos de 150 minutos semanais de atividade têm efeito mínimo no peso. Como o treino de força também aumenta a massa muscular, o número na balança pode não mudar mesmo quando o corpo está mudando.
 
 Não use essa conta de calorias para montar dieta nem compense o treino comendo menos.
 
@@ -192,6 +194,6 @@ Anote o elástico e as repetições no celular. Assim você enxerga a evolução
 
 Músculo cansado e um pouco dolorido no dia seguinte é esperado. Dor aguda, estalo com dor, formigamento ou dor no ombro que continua depois do treino não são. Nesses casos, pare e procure um médico ou fisioterapeuta.
 
-**Fontes:** [Ozaki e cols., 2020: treino de baixa carga com peso do corpo e elástico em adultos mais velhos](https://pubmed.ncbi.nlm.nih.gov/33239946/) · [Momma e cols., 2022: atividades de fortalecimento muscular e risco de doenças e mortalidade, revisão de 16 estudos](https://pubmed.ncbi.nlm.nih.gov/35228201/) · [Gordon e cols., 2018: treino de força e sintomas de depressão, revisão de 33 estudos](https://pubmed.ncbi.nlm.nih.gov/29800984/) · [Liu e cols., 2022: formas de treino de resistência, composição corporal e força em adultos com sobrepeso, revisão de 15 estudos](https://pmc.ncbi.nlm.nih.gov/articles/PMC8895240) · [Seguin e cols., 2022: treino com elástico para a força do ombro, revisão de 24 estudos](https://pmc.ncbi.nlm.nih.gov/articles/PMC8879764) · [Posicionamento do Colégio Americano de Medicina do Esporte sobre atividade física e peso, 2009](https://pubmed.ncbi.nlm.nih.gov/19127177/) · [Diretrizes de atividade física da OMS, 2020](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity) · [Compêndio de Atividades Físicas, código 02054](https://pacompendium.com/conditioning-exercise)
+**Fontes:** [Ozaki e cols., 2020: treino de baixa carga com peso do corpo e elástico em adultos mais velhos](https://pubmed.ncbi.nlm.nih.gov/33239946/) · [Momma e cols., 2022: fortalecimento muscular e risco de doenças e mortalidade](https://pubmed.ncbi.nlm.nih.gov/35228201/) · [Gordon e cols., 2018: treino de força e sintomas de depressão](https://pubmed.ncbi.nlm.nih.gov/29800984/) · [Liu e cols., 2022: treino de resistência e composição corporal em adultos com sobrepeso](https://pmc.ncbi.nlm.nih.gov/articles/PMC8895240) · [Seguin e cols., 2022: treino com elástico para a força do ombro](https://pmc.ncbi.nlm.nih.gov/articles/PMC8879764) · [Posicionamento do Colégio Americano de Medicina do Esporte sobre atividade física e peso, 2009](https://pubmed.ncbi.nlm.nih.gov/19127177/) · [Diretrizes de atividade física da OMS, 2020](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity) · [Compêndio de Atividades Físicas, código 02054](https://pacompendium.com/conditioning-exercise)
 
 *Este conteúdo é informativo e não substitui a orientação de um profissional de educação física. Se você tem lesão ou está parado há muito tempo, converse com um médico antes de começar.*
