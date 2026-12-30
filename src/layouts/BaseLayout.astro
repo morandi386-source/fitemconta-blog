@@ -77,6 +77,36 @@ const voltarPara = partes.length > 1 && categorias.includes(partes[0]) ? `/${par
       text-decoration: none;
     }
     .voltar:hover { background: #1d9e75; color: #fff; }
+    .aviso-cookies {
+      position: fixed;
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      z-index: 50;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 16px 18px;
+      background: #fff;
+      border: 1px solid #d6d6cf;
+      border-radius: 12px;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.14);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .aviso-cookies[hidden] { display: none; }
+    .aviso-cookies p { margin: 0 0 12px; }
+    .aviso-cookies .acoes { display: flex; gap: 10px; flex-wrap: wrap; }
+    .aviso-cookies button {
+      font: inherit;
+      font-weight: 600;
+      padding: 9px 20px;
+      border: 2px solid #1d9e75;
+      border-radius: 9px;
+      background: #fff;
+      color: #0f6e56;
+      cursor: pointer;
+    }
+    .aviso-cookies button:hover { background: #1d9e75; color: #fff; }
     footer {
       max-width: 1080px;
       margin: 0 auto;
@@ -103,6 +133,53 @@ const voltarPara = partes.length > 1 && categorias.includes(partes[0]) ? `/${par
     <p>Os conteúdos são informativos e não prometem resultado nem prazo. O peso na balança depende de alimentação, sono, genética e outros fatores, por isso o site fala de hábitos e não de quilos. Se você tem alguma condição de saúde, converse com um profissional antes de treinar.</p>
     <p><a href="/sobre">Sobre</a> · <a href="/politica-de-privacidade">Política de privacidade</a> · <a href="/termos">Termos de uso</a> · <a href="mailto:fitemconta@gmail.com">Contato: fitemconta@gmail.com</a></p>
   </footer>
+  <div class="aviso-cookies" id="aviso-cookies" role="dialog" aria-label="Aviso de cookies" hidden>
+    <p>Usamos o Google Analytics para contar as visitas e entender quais páginas ajudam mais. Ele só é ligado se você aceitar. Veja os detalhes na <a href="/politica-de-privacidade">política de privacidade</a>.</p>
+    <div class="acoes">
+      <button type="button" id="cookies-aceitar">Aceitar</button>
+      <button type="button" id="cookies-recusar">Recusar</button>
+    </div>
+  </div>
+  <script>
+    // Google Analytics: só carrega depois que a pessoa aceita
+    const GA_ID = 'G-ETT9Q1PNT7';
+    const CHAVE = 'fitemconta_cookies';
+    const aviso = document.getElementById('aviso-cookies');
+
+    function lerEscolha() {
+      try { return localStorage.getItem(CHAVE); } catch (e) { return null; }
+    }
+    function guardarEscolha(valor: string) {
+      try { localStorage.setItem(CHAVE, valor); } catch (e) {}
+    }
+    function ligarAnalytics() {
+      if (document.getElementById('ga-script')) return;
+      const w = window as any;
+      w.dataLayer = w.dataLayer || [];
+      w.gtag = function () { w.dataLayer.push(arguments); };
+      w.gtag('js', new Date());
+      w.gtag('config', GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
+      const s = document.createElement('script');
+      s.id = 'ga-script';
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+      document.head.appendChild(s);
+    }
+
+    const escolha = lerEscolha();
+    if (escolha === 'aceito') ligarAnalytics();
+    else if (escolha !== 'recusado' && aviso) aviso.hidden = false;
+
+    document.getElementById('cookies-aceitar')?.addEventListener('click', () => {
+      guardarEscolha('aceito');
+      if (aviso) aviso.hidden = true;
+      ligarAnalytics();
+    });
+    document.getElementById('cookies-recusar')?.addEventListener('click', () => {
+      guardarEscolha('recusado');
+      if (aviso) aviso.hidden = true;
+    });
+  </script>
   <script>
     // Se veio de outra página do site, volta exatamente para onde estava
     document.querySelector('.voltar')?.addEventListener('click', (e) => {
