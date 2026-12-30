@@ -5,8 +5,8 @@ pubDate: 2026-12-23
 categoria: "suplementos"
 image: "https://images.pexels.com/photos/33921585/pexels-photo-33921585.jpeg?auto=compress&cs=tinysrgb&w=1200"
 achadinho:
-  nome: "Creatina Dark Lab Pure, 300 g, só creatina monoidratada"
-  link: "https://meli.la/18H3T5X"
+  nome: "Creatinas monoidratadas puras: compare 5 marcas"
+  link: "https://meli.la/1H79kQX"
   icone: "ti-flask"
 tags: ["suplementos", "creatina", "musculação", "força"]
 ---
