@@ -30,14 +30,14 @@ Na prática, isso vira duas regras:
 - **O final do movimento é a parte mais importante.** Segure um segundo ali antes de voltar.
 - **A volta precisa ser devagar.** Se você solta de uma vez, o elástico puxa seu braço e o músculo quase não trabalha. Conte até três na volta.
 
-## O que o treino com elástico traz
+## Por que vale a pena treinar com elástico
 
-- **Fortalecimento muscular sem máquinas.** O elástico oferece uma resistência que cresce conforme ele estica, e isso faz costas, braços, ombros e peito trabalharem em casa, sem equipamento pesado.
-- **Estímulo para ganhar massa muscular.** Um estudo japonês com adultos de 57 a 75 anos testou um treino de baixa carga, com o peso do corpo e elástico, duas vezes por semana, durante 12 semanas. O resultado foi aumento de massa muscular e de força. Como o estudo foi feito com adultos mais velhos, o resultado de cada pessoa pode variar.
-- **Resistência que você ajusta.** Cada cor ou largura do elástico tem uma força diferente. Dá para começar leve e trocar por um mais forte quando o movimento ficar fácil.
+- **Menos risco de doenças graves, segundo estudos que acompanharam pessoas por anos.** Uma revisão de 16 estudos concluiu que quem faz de 30 a 60 minutos de fortalecimento muscular por semana tem cerca de 10% a 20% menos risco de morrer por qualquer causa e de desenvolver doença do coração, câncer e diabetes. Isso vale mesmo contando o efeito de caminhada e de outros exercícios. São estudos de observação, que mostram associação e não provam causa, e o ganho não cresceu depois de uma hora por semana. Os dois treinos deste post, de 35 minutos, ficam bem nessa faixa.
+- **Menos sintomas de depressão.** Uma revisão de 33 testes com 1.877 pessoas viu que o treino de força reduziu sintomas de depressão, com efeito moderado. Ele ajuda, mas não substitui o acompanhamento de um profissional de saúde.
+- **Mais massa muscular e força.** Em um estudo japonês com adultos de 57 a 75 anos, 12 semanas de treino leve com o peso do corpo e elástico, duas vezes por semana, aumentaram a massa muscular e a força. O resultado de cada pessoa pode variar.
 - **Gestos do dia a dia mais fáceis.** A remada é o movimento de trazer o galão de água do chão para perto do corpo. A rosca é carregar a sacola do mercado com o braço dobrado. O tríceps acima da cabeça é guardar a panela na prateleira alta.
 - **Parte da recomendação da OMS.** A Organização Mundial da Saúde recomenda que adultos façam atividades de fortalecimento muscular, com os principais grupos musculares, em 2 ou mais dias por semana. Este treino cobre costas, braços, ombros e peito. Para as pernas, o [treino de pernas em casa](/treinos/treino-pernas-em-casa) completa.
-- **Praticidade.** Cerca de 35 minutos, duas vezes por semana. O elástico cabe em uma gaveta ou na mala de viagem, e o treino cabe em um canto da sala.
+- **Fácil de manter.** Cerca de 35 minutos, duas vezes por semana. O elástico cabe em uma gaveta ou na mala de viagem, e cada cor tem uma resistência, então dá para começar leve e trocar por um mais forte quando o movimento ficar fácil.
 
 ## Como escolher a intensidade
 
@@ -190,6 +190,6 @@ Anote o elástico e as repetições no celular. Assim você enxerga a evolução
 
 Músculo cansado e um pouco dolorido no dia seguinte é esperado. Dor aguda, estalo com dor, formigamento ou dor no ombro que continua depois do treino não são. Nesses casos, pare e procure um médico ou fisioterapeuta.
 
-**Fontes:** [Ozaki e cols., 2020: treino de baixa carga com peso do corpo e elástico em adultos mais velhos](https://pubmed.ncbi.nlm.nih.gov/33239946/) · [Posicionamento do Colégio Americano de Medicina do Esporte sobre atividade física e peso, 2009](https://pubmed.ncbi.nlm.nih.gov/19127177/) · [Diretrizes de atividade física da OMS, 2020](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity) · [Compêndio de Atividades Físicas, código 02054](https://pacompendium.com/conditioning-exercise)
+**Fontes:** [Ozaki e cols., 2020: treino de baixa carga com peso do corpo e elástico em adultos mais velhos](https://pubmed.ncbi.nlm.nih.gov/33239946/) · [Momma e cols., 2022: atividades de fortalecimento muscular e risco de doenças e mortalidade, revisão de 16 estudos](https://pubmed.ncbi.nlm.nih.gov/35228201/) · [Gordon e cols., 2018: treino de força e sintomas de depressão, revisão de 33 estudos](https://pubmed.ncbi.nlm.nih.gov/29800984/) · [Posicionamento do Colégio Americano de Medicina do Esporte sobre atividade física e peso, 2009](https://pubmed.ncbi.nlm.nih.gov/19127177/) · [Diretrizes de atividade física da OMS, 2020](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity) · [Compêndio de Atividades Físicas, código 02054](https://pacompendium.com/conditioning-exercise)
 
 *Este conteúdo é informativo e não substitui a orientação de um profissional de educação física. Se você tem lesão ou está parado há muito tempo, converse com um médico antes de começar.*
