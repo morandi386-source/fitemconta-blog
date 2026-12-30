@@ -30,15 +30,14 @@ Na prática, isso vira duas regras:
 - **O final do movimento é a parte mais importante.** Segure um segundo ali antes de voltar.
 - **A volta precisa ser devagar.** Se você solta de uma vez, o elástico puxa seu braço e o músculo quase não trabalha. Conte até três na volta.
 
-## O que esse treino traz
+## O que o treino com elástico traz
 
-**Força para a parte de cima do corpo.** O elástico oferece resistência que cresce conforme ele estica, e isso faz costas, braços, ombros e peito trabalharem. Ele cabe em uma gaveta e dispensa equipamento pesado.
-
-**Os gestos do dia a dia ficam mais fáceis.** A remada é o movimento de trazer o galão de água do chão para perto do corpo. A rosca é carregar a sacola do mercado com o braço dobrado. O tríceps acima da cabeça é guardar a panela na prateleira alta. Quando esses músculos ficam mais fortes, essas tarefas pedem menos esforço.
-
-**Ele cumpre parte da recomendação da OMS.** A Organização Mundial da Saúde recomenda que adultos façam atividades de fortalecimento muscular, com os principais grupos musculares, em 2 ou mais dias por semana. Este treino cobre costas, braços, ombros e peito. Para as pernas, o treino de pernas em casa complementa: [veja aqui](/treinos/treino-pernas-em-casa).
-
-**Ele cabe na rotina.** São cerca de 35 minutos, duas vezes por semana, em um canto da sala e com um material que cabe em uma gaveta.
+- **Fortalecimento muscular sem máquinas.** O elástico oferece uma resistência que cresce conforme ele estica, e isso faz costas, braços, ombros e peito trabalharem em casa, sem equipamento pesado.
+- **Estímulo para ganhar massa muscular.** Um estudo japonês com adultos de 57 a 75 anos testou um treino de baixa carga, com o peso do corpo e elástico, duas vezes por semana, durante 12 semanas. O resultado foi aumento de massa muscular e de força. Como o estudo foi feito com adultos mais velhos, o resultado de cada pessoa pode variar.
+- **Resistência que você ajusta.** Cada cor ou largura do elástico tem uma força diferente. Dá para começar leve e trocar por um mais forte quando o movimento ficar fácil.
+- **Gestos do dia a dia mais fáceis.** A remada é o movimento de trazer o galão de água do chão para perto do corpo. A rosca é carregar a sacola do mercado com o braço dobrado. O tríceps acima da cabeça é guardar a panela na prateleira alta.
+- **Parte da recomendação da OMS.** A Organização Mundial da Saúde recomenda que adultos façam atividades de fortalecimento muscular, com os principais grupos musculares, em 2 ou mais dias por semana. Este treino cobre costas, braços, ombros e peito. Para as pernas, o [treino de pernas em casa](/treinos/treino-pernas-em-casa) completa.
+- **Praticidade.** Cerca de 35 minutos, duas vezes por semana. O elástico cabe em uma gaveta ou na mala de viagem, e o treino cabe em um canto da sala.
 
 ## Como escolher a intensidade
 
@@ -187,6 +186,6 @@ Anote o elástico e as repetições no celular. Assim você enxerga a evolução
 
 Músculo cansado e um pouco dolorido no dia seguinte é esperado. Dor aguda, estalo com dor, formigamento ou dor no ombro que continua depois do treino não são. Nesses casos, pare e procure um médico ou fisioterapeuta.
 
-**Fontes:** [Diretrizes de atividade física da OMS, 2020](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity) · [Compêndio de Atividades Físicas, código 02054](https://pacompendium.com/conditioning-exercise)
+**Fontes:** [Ozaki e cols., 2020: treino de baixa carga com peso do corpo e elástico em adultos mais velhos](https://pubmed.ncbi.nlm.nih.gov/33239946/) · [Diretrizes de atividade física da OMS, 2020](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity) · [Compêndio de Atividades Físicas, código 02054](https://pacompendium.com/conditioning-exercise)
 
 *Este conteúdo é informativo e não substitui a orientação de um profissional de educação física. Se você tem lesão ou está parado há muito tempo, converse com um médico antes de começar.*
