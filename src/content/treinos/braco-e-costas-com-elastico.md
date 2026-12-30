@@ -30,7 +30,7 @@ O elástico tem benefícios que a ciência já estudou:
 - **Redução da gordura corporal.** Estudos com adultos com sobrepeso mostram redução da gordura do corpo, junto com alimentação equilibrada.
 - **Menos risco de doenças.** De 30 a 60 minutos de fortalecimento por semana estão associados a cerca de 10% a 20% menos risco de doença do coração, câncer e diabetes.
 - **Menos sintomas de depressão.** Uma revisão de ensaios clínicos viu redução dos sintomas com o treino de força.
-- **Presente na fisioterapia.** Fisioterapeutas usam o elástico em programas de fortalecimento e de reabilitação, e revisões de estudos avaliam o seu uso, por exemplo, para a força do ombro.
+- **Presente na fisioterapia.** Fisioterapeutas usam o elástico em programas de fortalecimento e de reabilitação.
 - **Praticidade para treinar em casa ou em viagens.** Cabe na mala, dispensa academia e tem resistências diferentes para evoluir.
 
 ## Como o elástico trabalha o músculo
