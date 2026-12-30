@@ -35,6 +35,7 @@ Regras de tudo o que se escreve e publica. Valem acima das seções abaixo quand
 - Lembrar que cada corpo responde de um jeito
 - Indicar profissional de saúde quando couber
 - Em treino, oferecer sempre a versão mais leve e dizer quando parar
+- Falar de peso com honestidade quando o assunto surgir: dizer que o treino, junto com alimentação equilibrada, pode contribuir para perder peso, e que sozinho, com poucos minutos por semana, o efeito costuma ser pequeno. Sempre com fonte (ACSM, 2009), sem número de quilos e sem prazo
 
 **Não fazemos**
 - Dizer que emagrecer é fácil, simples ou rápido

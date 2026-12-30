@@ -162,7 +162,11 @@ Fica entre 120 e 165 kcal, em média, para os 35 minutos, incluindo os descansos
 | 70 kg | cerca de 145 kcal |
 | 80 kg | cerca de 165 kcal |
 
-É uma referência, e não uma regra. O gasto muda com a sua idade, com a força do elástico e com o tempo de descanso. Com pausas longas, ele tende a ser menor. Por isso o treino vale mais pela força que ele constrói do que pelas calorias. Não use essa conta para montar dieta nem compense o treino comendo menos.
+É uma referência, e não uma regra. O gasto muda com a sua idade, com a força do elástico e com o tempo de descanso. Com pausas longas, ele tende a ser menor. Por isso o treino vale mais pela força que ele constrói do que pelas calorias.
+
+E a balança? O treino pode contribuir para perder peso quando vem junto com uma alimentação equilibrada. Sozinho, com cerca de 70 minutos por semana, o efeito costuma ser pequeno: a literatura médica aponta que menos de 150 minutos semanais de atividade têm efeito mínimo no peso. Como o treino de força também aumenta a massa muscular, o número na balança pode não mudar mesmo quando o corpo está mudando. Se o seu objetivo é o peso, converse com um nutricionista.
+
+Não use essa conta de calorias para montar dieta nem compense o treino comendo menos.
 
 ## Como evoluir em 4 semanas
 
@@ -186,6 +190,6 @@ Anote o elástico e as repetições no celular. Assim você enxerga a evolução
 
 Músculo cansado e um pouco dolorido no dia seguinte é esperado. Dor aguda, estalo com dor, formigamento ou dor no ombro que continua depois do treino não são. Nesses casos, pare e procure um médico ou fisioterapeuta.
 
-**Fontes:** [Ozaki e cols., 2020: treino de baixa carga com peso do corpo e elástico em adultos mais velhos](https://pubmed.ncbi.nlm.nih.gov/33239946/) · [Diretrizes de atividade física da OMS, 2020](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity) · [Compêndio de Atividades Físicas, código 02054](https://pacompendium.com/conditioning-exercise)
+**Fontes:** [Ozaki e cols., 2020: treino de baixa carga com peso do corpo e elástico em adultos mais velhos](https://pubmed.ncbi.nlm.nih.gov/33239946/) · [Posicionamento do Colégio Americano de Medicina do Esporte sobre atividade física e peso, 2009](https://pubmed.ncbi.nlm.nih.gov/19127177/) · [Diretrizes de atividade física da OMS, 2020](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity) · [Compêndio de Atividades Físicas, código 02054](https://pacompendium.com/conditioning-exercise)
 
 *Este conteúdo é informativo e não substitui a orientação de um profissional de educação física. Se você tem lesão ou está parado há muito tempo, converse com um médico antes de começar.*
