@@ -9,11 +9,6 @@ achadinho:
   link: "https://meli.la/2XLRdnr"
   imagem: "/img/achados/faixa_elastica.jpg"
   icone: "ti-barbell"
-achadinho2:
-  nome: "Kit de halteres ajustáveis de 15 kg, com barra e anilhas"
-  link: "https://meli.la/1Z7pEMB"
-  imagem: "https://http2.mlstatic.com/D_NQ_NP_731781-MLA99488412046_112025-O.webp"
-  icone: "ti-barbell"
 tags: ["treino", "costas", "bracos", "casa"]
 ---
 
